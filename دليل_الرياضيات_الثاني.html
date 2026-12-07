@@ -1,207 +1,161 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل الماث الشامل • الصف الثاني الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #ec4899;
-      --primary-dark: #9d174d;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math · Primary 2 · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Fredoka:wght@400;600;700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الثاني الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الثاني_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الثاني</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="cloud" style="top:40%;animation-duration:95s;animation-delay:-30s;font-size:40px">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الثاني_الابتدائي.html">🌼 بوابة الثاني</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج الماث المعتمد • الصف الثاني</div>
-    <h1 class="hero-title">دليل الرياضيات التفاعلي الشامل (Math Primary 2)</h1>
-    <p class="hero-sub">الفصول التسعة كاملة: من الرسوم البيانية حتى الحساب الذهني، بالصور التوضيحية من كتاب المعاصر وروابط الشرح والملخصات.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 1: Graphs and Charts</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Bar graphs, pictographs, frequency tables, tally marks, scale of 1s and 2s, comparing data.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch1_bar_graph_fruits.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch1_pictograph_reading.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch1_tally_chart.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter1_Graphs_and_Charts.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter1_Graphs_and_Charts.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 2: Vertical Addition</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Vertical addition algorithms, number lines, making 10 strategy, doubles and doubles plus 1.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch2_ten_frames.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch2_number_bonds.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter2_Vertical_Addition.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter2_Vertical_Addition.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 3: Vertical Subtraction</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Vertical subtraction, fact families, counting down strategy, inverse relationship with addition.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch3_base_ten_blocks.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter3_Vertical_Subtraction.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter3_Vertical_Subtraction.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 4: Time and Duration</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Telling time on analog and digital clocks (o'clock, half past, quarter past), elapsed time calculations.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch5_analog_digital_clocks.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter4_Time_and_Duration.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter4_Time_and_Duration.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 5: Units of Length</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 5</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Measuring lengths, units: Meter (m), Centimeter (cm), Millimeter (mm), conversions (1m = 100cm).</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch5_ruler_centimeters.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter5_Units_of_Length.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter5_Units_of_Length.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 6: Numbers Bigger than 100</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 6</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">3-digit numbers, place value (Hundreds, Tens, Ones), comparing (378 < 397) and ordering numbers.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch3_base_ten_blocks.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch3_comparing_numbers.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter6_Numbers_Bigger_than_100.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter6_Numbers_Bigger_than_100.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 7: Units of Capacity</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 7</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Measuring liquid volume, units: Liter (L), Deciliter (dL), Milliliter (mL), real-world volume benchmarks.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter7_Units_of_Capacity.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter7_Units_of_Capacity.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 8: Vertical Add & Subtraction</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 8</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Advanced vertical addition with carrying and subtraction with borrowing across hundreds, tens, and ones.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الثاني_الابتدائي/images/chapters/ch6_addition_regrouping_model.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter8_Vertical_Addition_and_Subtraction.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter8_Vertical_Addition_and_Subtraction.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 9: Mental Math Strategies</span><span class="en" style="font-size:13px; color:var(--primary);">Math • Ch 9</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Associative property (e.g. (2+8)+11 = 21), friendly numbers, decomposing numbers for lightning calculations.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter9_Mental_Math_Strategies.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Chapter9_Mental_Math_Strategies.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الثاني_الابتدائي/Monthly_Exams_Math_PRIM2.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Final_Term_Exams_Math_PRIM2.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Final_Revision_Math_PRIM2.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_Math_الثاني_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="hero" style="background:linear-gradient(135deg,#0369a1,#38bdf8 60%,#bae6fd)">
+  <div class="badge">Math Primary 2 · Term 1 · Ministry Book (لغات)</div>
+  <h1>Math Adventure 2 🚀</h1>
+  <p>Chapters in the same order as the Ministry Math book for language schools: graphs and charts, vertical addition, vertical subtraction, time and duration, units of length, numbers bigger than 100, units of capacity, vertical addition and subtraction, and mental math strategies.<span style="display:block;font-size:14px;opacity:.9;margin-top:6px">بالعربي: فصول الماث بالإنجليزي بنفس ترتيب الكتاب، والشرح والتدريبات كلها إنجليزي.</span></p>
+  <div class="mascot">🐬</div>
+</div>
+<div class="map"><a class="node" href="#ch1">Ch 1</a><a class="node" href="#ch2">Ch 2</a><a class="node" href="#ch3">Ch 3</a><a class="node" href="#ch4">Ch 4</a></div><div class="card blend-en" id="ch1">
+  <h2>📐 Chapter 1 · Graphs and Charts <span style="font-size:14px;color:#667085">· page 4</span></h2>
+  <div class="sub">بالعربي: الرسم البياني والجدول: نعدّ ونرتّب الأعداد ونجيب: مين الأكثر ومين الأقل.</div>
+  <div class="chips"><button class="chip" data-say="item" data-lang="en-US">عنصر = <span class="en">item</span> 🔊</button><button class="chip" data-say="graph" data-lang="en-US">رسم بياني = <span class="en">graph</span> 🔊</button><button class="chip" data-say="chart" data-lang="en-US">جدول = <span class="en">chart</span> 🔊</button><button class="chip" data-say="survey" data-lang="en-US">استطلاع = <span class="en">survey</span> 🔊</button><button class="chip" data-say="most" data-lang="en-US">الأكثر = <span class="en">most</span> 🔊</button><button class="chip" data-say="fewest" data-lang="en-US">الأقل = <span class="en">fewest</span> 🔊</button><button class="chip" data-say="total" data-lang="en-US">المجموع = <span class="en">total</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 Lesson breakdown (same order as the book)</div>
+  <ol class="blend-sess"><li>1-1 Graphs and Charts: mark each item, colour the boxes from the bottom, draw circles for a graph and write the numbers in a chart (book p4-7)</li><li>1-2 Let&#x27;s Read Graphs and Charts: read the graph to see more or less, read the chart for the exact number, and find how many more by subtracting (book p8-11)</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
+      <ul><li>A graph and a chart show the same numbers in two ways: the graph uses circles we draw from the bottom up, the chart uses digits.</li><li>We mark every picture once, so nothing is counted twice and nothing is missed.</li><li>When all the circles are drawn, we check the total: the circles must equal the number of pictures.</li><li>The graph answers &#x27;which is more?&#x27; with one look. The chart answers &#x27;exactly how many?&#x27; with one look.</li><li>How many more asks for a difference, so we subtract the smaller number from the bigger one.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 Worked example, step by step</div>
+      <div class="ex"><b>Worked example: Vehicle survey</b><div>What we need: The class counted vehicles: car 8, motorcycle 6, train 4, airplane 5, boat 4. Find the total, and how many more cars than trains.</div><div>Step 1: draw one circle for each vehicle, starting from the bottom row.</div><div>Step 2: check the circles add up: 8 + 6 + 4 + 5 + 4 = 27, and there were 27 pictures.</div><div>Step 3: write the numbers in the chart under each vehicle name.</div><div>Step 4: how many more cars than trains: 8 - 4 = 4.</div><div>Answer: Total 27 vehicles. There are 4 more cars than trains.</div></div>
+      <div class="try">🎯 Your turn: Count the fruits in your kitchen in two groups, draw a circle for each one from the bottom, then write the numbers in a small chart.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
+<div class="qz" data-answer="0" data-star="g2m1-0">
+  <div class="q">🧠 In a graph we draw the circles starting from the ...</div><div class="opts"><button class="opt" data-v="0">bottom</button><button class="opt" data-v="1">top</button><button class="opt" data-v="2">the right side</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2m1-1">
+  <div class="q">🧠 A chart is better than a graph when we want ...</div><div class="opts"><button class="opt" data-v="0">only to see which is more</button><button class="opt" data-v="1">to draw pictures</button><button class="opt" data-v="2">the exact number of each item</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m1-2">
+  <div class="q">🧠 Dogs 6, cats 3. How many animals in total?</div><div class="opts"><button class="opt" data-v="0">8</button><button class="opt" data-v="1">9</button><button class="opt" data-v="2">10</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2m1-3">
+  <div class="q">🧠 Favorite colours: red 6, blue 10, yellow 4, green 6, purple 2. Which colour is the most liked?</div><div class="opts"><button class="opt" data-v="0">red</button><button class="opt" data-v="1">green</button><button class="opt" data-v="2">blue</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2m1-4">
+  <div class="q">🧠 Green 6, yellow 4. How many more like green than yellow?</div><div class="opts"><button class="opt" data-v="0">2</button><button class="opt" data-v="1">3</button><button class="opt" data-v="2">10</button></div><div class="fb"></div>
+</div>
+</div>
+</div><div class="card blend-en" id="ch2">
+  <h2>📐 Chapter 2 · Vertical Addition (Part 1) <span style="font-size:14px;color:#667085">· page 16</span></h2>
+  <div class="sub">بالعربي: الجمع الرأسي: نكتب الأعداد تحت بعض، نجمع الآحاد الأول وبعدين العشرات.</div>
+  <div class="chips"><button class="chip" data-say="vertical method" data-lang="en-US">الطريقة الرأسية = <span class="en">vertical method</span> 🔊</button><button class="chip" data-say="ones place" data-lang="en-US">منزلة الآحاد = <span class="en">ones place</span> 🔊</button><button class="chip" data-say="tens place" data-lang="en-US">منزلة العشرات = <span class="en">tens place</span> 🔊</button><button class="chip" data-say="add" data-lang="en-US">نجمع = <span class="en">add</span> 🔊</button><button class="chip" data-say="total" data-lang="en-US">المجموع = <span class="en">total</span> 🔊</button><button class="chip" data-say="mathematical sentence" data-lang="en-US">الجملة الرياضية = <span class="en">mathematical sentence</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 Lesson breakdown (same order as the book)</div>
+  <ol class="blend-sess"><li>2-1 Vertical Addition (Part 1): write the numbers one under the other lining up the place values, calculate the ones place first, then the tens place (book p16-19)</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
+      <ul><li>Vertical method means we write the numbers in a column: tens under tens, ones under ones.</li><li>We always start with the ones place, because that is how the book does it, then we move to the tens place.</li><li>The answer keeps its place: the digit we get in the ones column is the ones of the answer, and the digit in the tens column is the tens.</li><li>In a word problem, &#x27;how many in total&#x27; means addition. We write the mathematical sentence, then the answer with its unit.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 Worked example, step by step</div>
+      <div class="ex"><b>Worked example: 42 + 15</b><div>What we need: Add 42 and 15 using the vertical method.</div><div>Step 1: write 42 and under it 15, so 2 is above 5 and 4 is above 1.</div><div>Step 2: calculate the ones place: 2 + 5 = 7.</div><div>Step 3: calculate the tens place: 4 + 1 = 5.</div><div>Step 4: read the answer from the two columns: 5 tens and 7 ones.</div><div>Answer: 42 + 15 = 57</div></div>
+      <div class="try">🎯 Your turn: Write 21 + 37 in a column and add the ones first, then the tens. Then try 46 + 50.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
+<div class="qz" data-answer="0" data-star="g2m2-0">
+  <div class="q">🧠 In vertical addition we start by calculating the ...</div><div class="opts"><button class="opt" data-v="0">ones place</button><button class="opt" data-v="1">tens place</button><button class="opt" data-v="2">the answer</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2m2-1">
+  <div class="q">🧠 21 + 37 = ?</div><div class="opts"><button class="opt" data-v="0">48</button><button class="opt" data-v="1">68</button><button class="opt" data-v="2">58</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m2-2">
+  <div class="q">🧠 46 + 50 = ?</div><div class="opts"><button class="opt" data-v="0">86</button><button class="opt" data-v="1">96</button><button class="opt" data-v="2">91</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2m2-3">
+  <div class="q">🧠 Hany has 40 sheets of paper and gets 20 more. How many in total?</div><div class="opts"><button class="opt" data-v="0">50</button><button class="opt" data-v="1">70</button><button class="opt" data-v="2">60</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m2-4">
+  <div class="q">🧠 In 42 + 15, which two digits do we add first?</div><div class="opts"><button class="opt" data-v="0">4 and 1</button><button class="opt" data-v="1">2 and 5</button><button class="opt" data-v="2">2 and 1</button></div><div class="fb"></div>
+</div>
+</div>
+</div><div class="card blend-en" id="ch3">
+  <h2>📐 Chapter 3 · Vertical Subtraction (Part 1) <span style="font-size:14px;color:#667085">· page 30</span></h2>
+  <div class="sub">بالعربي: الطرح الرأسي: نطرح الآحاد الأول وبعدين العشرات، والفرق بين عددين.</div>
+  <div class="chips"><button class="chip" data-say="subtract" data-lang="en-US">نطرح = <span class="en">subtract</span> 🔊</button><button class="chip" data-say="difference" data-lang="en-US">الفرق = <span class="en">difference</span> 🔊</button><button class="chip" data-say="how many more" data-lang="en-US">كام أكتر = <span class="en">how many more</span> 🔊</button><button class="chip" data-say="left" data-lang="en-US">الباقي = <span class="en">left</span> 🔊</button><button class="chip" data-say="ones place" data-lang="en-US">منزلة الآحاد = <span class="en">ones place</span> 🔊</button><button class="chip" data-say="tens place" data-lang="en-US">منزلة العشرات = <span class="en">tens place</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 Lesson breakdown (same order as the book)</div>
+  <ol class="blend-sess"><li>3-1 Vertical Subtraction (Part 1): write the numbers one under the other, calculate the ones place first, then the tens place (book p30-33)</li><li>Word problems: questions that ask how many more, the difference, or what is left use subtraction (book p31)</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
+      <ul><li>Vertical subtraction works exactly like vertical addition: line up tens under tens and ones under ones.</li><li>We start from the ones place, then move to the tens place.</li><li>In the picture the tens rods and ones cubes show why: we take away from the ones first, then from the tens.</li><li>How many more, the difference, and what is left all mean one thing: we subtract the smaller number from the bigger one.</li><li>The answer must carry its unit: 14 sheets, not just 14.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 Worked example, step by step</div>
+      <div class="ex"><b>Worked example: 48 - 13</b><div>What we need: Subtract 13 from 48 using the vertical method.</div><div>Step 1: write 48 and under it 13, so 8 is above 3 and 4 is above 1.</div><div>Step 2: calculate the ones place: 8 - 3 = 5.</div><div>Step 3: calculate the tens place: 4 - 1 = 3.</div><div>Step 4: read the answer: 3 tens and 5 ones.</div><div>Answer: 48 - 13 = 35</div></div>
+      <div class="try">🎯 Your turn: Maryam has 39 sheets and her sister has 25. Write the sentence 39 - 25 in a column and find how many more sheets Maryam has.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
+<div class="qz" data-answer="0" data-star="g2m3-0">
+  <div class="q">🧠 Maryam has 39 sheets, her sister has 25. How many more does Maryam have?</div><div class="opts"><button class="opt" data-v="0">14</button><button class="opt" data-v="1">24</button><button class="opt" data-v="2">64</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m3-1">
+  <div class="q">🧠 36 - 24 = ?</div><div class="opts"><button class="opt" data-v="0">22</button><button class="opt" data-v="1">12</button><button class="opt" data-v="2">14</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2m3-2">
+  <div class="q">🧠 89 - 65 = ?</div><div class="opts"><button class="opt" data-v="0">24</button><button class="opt" data-v="1">34</button><button class="opt" data-v="2">26</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m3-3">
+  <div class="q">🧠 In vertical subtraction we start with the ...</div><div class="opts"><button class="opt" data-v="0">tens place</button><button class="opt" data-v="1">ones place</button><button class="opt" data-v="2">answer</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m3-4">
+  <div class="q">🧠 A question that asks &#x27;what is left&#x27; uses ...</div><div class="opts"><button class="opt" data-v="0">addition</button><button class="opt" data-v="1">subtraction</button><button class="opt" data-v="2">nothing</button></div><div class="fb"></div>
+</div>
+</div>
+</div><div class="card blend-en" id="ch4">
+  <h2>📐 Chapter 4 · Time and Duration (Part 1) <span style="font-size:14px;color:#667085">· page 48</span></h2>
+  <div class="sub">بالعربي: الوقت والمدة: الساعة والدقيقة، والفرق بين وقتين اسمه مدة.</div>
+  <div class="chips"><button class="chip" data-say="duration" data-lang="en-US">المدة = <span class="en">duration</span> 🔊</button><button class="chip" data-say="minute" data-lang="en-US">دقيقة = <span class="en">minute</span> 🔊</button><button class="chip" data-say="hour" data-lang="en-US">ساعة = <span class="en">hour</span> 🔊</button><button class="chip" data-say="clock" data-lang="en-US">ساعة (الجهاز) = <span class="en">clock</span> 🔊</button><button class="chip" data-say="long hand" data-lang="en-US">العقرب الطويل = <span class="en">long hand</span> 🔊</button><button class="chip" data-say="time" data-lang="en-US">الوقت = <span class="en">time</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 Lesson breakdown (same order as the book)</div>
+  <ol class="blend-sess"><li>4-1 Time and Duration (Part 1): duration is the interval between one time and another; the long hand moves 1 minute per scale unit and 1 hour per full rotation; 1 hour = 60 minutes (book p48-51)</li><li>Questions on a timeline: how many minutes from waking up until leaving home, and until arriving at the park (book p48-49)</li><li>Converting: 1 hour 20 minutes = 80 minutes, and 90 minutes = 1 hour 30 minutes (book p49)</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
+      <ul><li>The clock tells us the time now. The duration tells us how long something took.</li><li>The long hand moves one small unit for every minute, and a whole turn is one hour, which is 60 minutes.</li><li>To find a duration we count the minutes between the two times, and if it is a whole hour we can just say 1 hour.</li><li>After the hour we add minutes: 30 minutes after 5:00 is 5:30. Before the hour we take minutes away: 15 minutes before 5:00 is 4:45.</li><li>To change hours into minutes we multiply by 60 and add the extra minutes: 1 hour 20 minutes = 60 + 20 = 80 minutes.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 Worked example, step by step</div>
+      <div class="ex"><b>Worked example: A morning timeline</b><div>What we need: Waking up at 8:00, leaving home at 8:45, arriving at the park at 9:00. How long from waking up until leaving home, and until arriving at the park?</div><div>Step 1: from 8:00 to 8:45 the long hand moved 45 minutes, so the duration is 45 minutes.</div><div>Step 2: from 8:00 to 9:00 the long hand made a full turn, so the duration is 1 hour.</div><div>Step 3: change it to minutes if we want: 1 hour = 60 minutes.</div><div>Answer: 45 minutes to leave home, and 1 hour (60 minutes) to arrive at the park.</div></div>
+      <div class="try">🎯 Your turn: Look at the clock now and write the time. Then write the time 30 minutes later and the time 15 minutes before.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
+<div class="qz" data-answer="0" data-star="g2m4-0">
+  <div class="q">🧠 The time between two times is called the ...</div><div class="opts"><button class="opt" data-v="0">duration</button><button class="opt" data-v="1">minute</button><button class="opt" data-v="2">clock</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m4-1">
+  <div class="q">🧠 1 hour = ... minutes</div><div class="opts"><button class="opt" data-v="0">30</button><button class="opt" data-v="1">60</button><button class="opt" data-v="2">100</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2m4-2">
+  <div class="q">🧠 The time 30 minutes after 5:00 is ...</div><div class="opts"><button class="opt" data-v="0">5:30</button><button class="opt" data-v="1">4:30</button><button class="opt" data-v="2">6:30</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2m4-3">
+  <div class="q">🧠 The time 15 minutes before 5:00 is ...</div><div class="opts"><button class="opt" data-v="0">5:15</button><button class="opt" data-v="1">4:45</button><button class="opt" data-v="2">4:15</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2m4-4">
+  <div class="q">🧠 90 minutes = ...</div><div class="opts"><button class="opt" data-v="0">1 hour 30 minutes</button><button class="opt" data-v="1">9 hours</button><button class="opt" data-v="2">1 hour 90 minutes</button></div><div class="fb"></div>
+</div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 </body>
 </html>
