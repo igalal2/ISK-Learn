@@ -104,3 +104,5 @@ footer{text-align:center;font-size:13px;color:#667085;padding:30px 0}
 .blend-en ol.blend-sess li{padding-right:0;padding-left:26px}
 .blend ol.blend-sess li::before{content:'▸';position:absolute;right:0;color:#d97706;font-weight:900}
 .blend-en ol.blend-sess li::before{content:'▸';left:0;right:auto}
+.qz-en .q{direction:ltr;text-align:left}
+.qz-en .opts{direction:ltr}
