@@ -1,148 +1,331 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل اللغة العربية الشامل • الصف الثاني الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #8b5cf6;
-      --primary-dark: #6d28d9;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عربي الصف الثاني · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+</style>
 </head>
 <body>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الثاني_الابتدائي.html">🚪 بوابة الثاني</a>
+  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#065f46,#059669 60%,#6ee7b7)">
+  <div class="badge">عربي الصف الثاني · الترم الأول · كتاب الوزارة</div>
+  <h1>عربي الصف الثاني ✍️</h1>
+  <p>الوحدة الأولى من كتاب اللغة العربية للصف الثاني الابتدائي بنفس ترتيبه: يوم جميل، كلماتي الجميلة، أحب أصدقائي، ونشيد الطفل المهذب، ومعاهم المفرد والمثنى وأسماء الإشارة وتقطيع الكلمات.
+  <span style="display:block;font-size:14px;opacity:.9;margin-top:6px">كل درس فيه نص الكتاب، والشرح بكلامنا، ومثال محلول، وتدريب بالنجوم.</span></p>
+  <div class="mascot">🐣</div>
+</div>
+<div class="map"><a class="node" href="#u1">الوحدة</a><a class="node" href="#d1">د 1</a><a class="node" href="#d2">د 2</a><a class="node" href="#n1">مفرد ومثنى</a><a class="node" href="#n2">مقاطع</a><a class="node" href="#d3">د 3</a><a class="node" href="#n3">إشارة</a><a class="node" href="#n4">نشيد</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn">
 
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الثاني الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الثاني_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الثاني</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
-  </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج اللغة العربية المعتمد • الصف الثاني</div>
-    <h1 class="hero-title">دليل اللغة العربية التفاعلي الشامل</h1>
-    <p class="hero-sub">الوحدات الثلاث كاملة: من أكون؟، طعامي الصحي، والرياضة والتكنولوجيا، بالنصوص والقواعد وروابط الشرح.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الأولى: من أكون؟</span><span class="en" style="font-size:13px; color:var(--primary);">عربي • الوحدة 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">يومي المدرسي، أسماء الإشارة (هذا/هذه/هؤلاء)، ضمائر المتكلم (أنا/نحن) وضمائر المخاطب (أنتَ/أنتِ).</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u1_story_yawm_jameel.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u1_grammar_mufrad_muthanna.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u1_phonics_syllables_tahlil.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit1_Who_Am_I.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit1_Who_Am_I.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الثانية: طعامي الصحي</span><span class="en" style="font-size:13px; color:var(--primary);">عربي • الوحدة 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طعامي الصحي، ظرف الزمان والمكان، اللام الشمسية واللام القمرية، نشيد البطل الصغير، وقصة غزال في ورطة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u2_healthy_food_plate.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u2_lam_shamsiya_qamariya.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u2_story_ghazal_in_trouble.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit2_My_Healthy_Food.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit2_My_Healthy_Food.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الثالثة: الرياضة والتكنولوجيا</span><span class="en" style="font-size:13px; color:var(--primary);">عربي • الوحدة 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">الرياضة لنا، قصة حسام والكمبيوتر، أسلوب الأمر والنهي، الأسماء الموصولة (الذي والتي)، ونشيد رياضتي.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u3_sports_and_champions.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الثاني_الابتدائي/images/ar2_u3_amr_and_nahy_grammar.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit3_Sports_and_Technology.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Unit3_Sports_and_Technology.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Monthly_Exams_Arabic_PRIM2.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Final_Term_Exams_Arabic_PRIM2.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Final_Revision_Arabic_PRIM2.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
+<div class="card" id="u1">
+  <h2>🤝 الوحدة الأولى · المعاملة الطيبة</h2>
+  <div class="sub">أربع دروس: يوم جميل، كلماتي الجميلة، أحب أصدقائي، ونشيد الطفل المهذب. ومعاهم المفرد والمثنى، وأسماء الإشارة، وتقطيع الكلمات.</div>
+  <div class="blend">
+  <div class="blend-head">🧩 الوحدة كاملة زي ما هي في الكتاب <span class="src-tag">منهج الوزارة</span></div>
+  <div class="blend-sec">📚 ترتيب دروس الوحدة (صفحات الكتاب)</div>
+  <ol class="blend-sess"><li>الدرس الأول (استماع): يوم جميل — ص9</li><li>الدرس الثاني (قراءة): كلماتي الجميلة — ص11، والأساليب: المفرد والمثنى ص17، والقواعد الإملائية: تحليل الكلمات إلى مقاطع صوتية ص19، والتحدث: كلمات تسعد الآخرين ص20، والكتابة: وصف صورة ص21</li><li>الدرس الثالث (قراءة): أحب أصدقائي — ص24، والأساليب: أسماء الإشارة ص30، والتحدث: صديقنا الجديد ص33</li><li>الدرس الرابع (نشيد): الطفل المهذب — ص37</li><li>تقييم الوحدة الأولى — ص41، واقرأ مع الأسرة: القطة والكلب — ص43</li></ol>
+  <div class="tip">💡 الوحدة كلها عن الكلام الحلو: شكرًا، من فضلك، آسف. الطفل بيتعلم إن الكلمة الطيبة تسعد الناس.</div>
   </div>
 </div>
+<div class="card" id="d1">
+  <h2>👂 الدرس الأول (استماع) · يوم جميل</h2>
+  <div class="sub">نسمع النص، ونفهم، ونرتب أحداثه. (كتاب الوزارة ص9)</div>
+  <div class="chips"><button class="chip" data-say="يوم جميل" data-lang="ar-EG">يوم جميل 🔊</button><button class="chip" data-say="أستمع" data-lang="ar-EG">أستمع 🔊</button><button class="chip" data-say="أرتّب الأحداث" data-lang="ar-EG">أرتّب الأحداث 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>المعلم يقرأ النص مرة واحدة بصوت واضح.</li><li>نسمع تاني ونجاوب: مين في النص؟ فين؟ عمل إيه؟</li><li>نرتّب أحداث النص: إيه اللي حصل الأول، وبعدين، وفي الآخر.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>الاستماع مهارة: نسمع من غير ما نقاطع.</li><li>بعد السماع نسأل: مين؟ فين؟ إيه اللي حصل؟</li><li>الترتيب معناه: الأول، ثم، وأخيرًا.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>نرتب أحداث حكاية</b><div>الحكاية: «صحيت الصبح، وغسلت وشي، وفطرت، ورحت المدرسة».</div><div>Step 1: إيه أول حاجة؟ صحيت الصبح.</div><div>Step 2: بعدها إيه؟ غسلت وشي.</div><div>Step 3: وبعدها؟ فطرت.</div><div>Step 4: وفي الآخر؟ رحت المدرسة.</div><div>الإجابة: صحيت ← غسلت وشي ← فطرت ← رحت المدرسة.</div></div>
+      <div class="try">🎯 احكِ لولدك حكاية قصيرة من 4 أحداث، وخليه يرتبها بصوته.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2ar1-0">
+  <div class="q">نسمع النص الأول وبعدين نجاوب. إيه أول حاجة نعملها؟</div><div class="opts"><button class="opt" data-v="0">نقاطع</button><button class="opt" data-v="1">نسمع بتركيز</button><button class="opt" data-v="2">نتكلم مع زميلنا</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar1-1">
+  <div class="q">الترتيب الصح: الأول ثم ...</div><div class="opts"><button class="opt" data-v="0">أخيرًا</button><button class="opt" data-v="1">بعد كده</button><button class="opt" data-v="2">فجأة</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d2">
+  <h2>📖 الدرس الثاني (قراءة) · كلماتي الجميلة</h2>
+  <div class="sub">نص عن ليلى وسلمى ويوسف، وكلمات مهذبة تسعد الناس. (ص11-16)</div>
+  <div class="chips"><button class="chip" data-say="حقيبة" data-lang="ar-EG">حقيبة 🔊</button><button class="chip" data-say="حقائب" data-lang="ar-EG">حقائب 🔊</button><button class="chip" data-say="جميلة" data-lang="ar-EG">جميلة 🔊</button><button class="chip" data-say="قبيحة" data-lang="ar-EG">قبيحة 🔊</button><button class="chip" data-say="تُسعد" data-lang="ar-EG">تُسعد 🔊</button><button class="chip" data-say="تُحزن" data-lang="ar-EG">تُحزن 🔊</button><button class="chip" data-say="شكرًا" data-lang="ar-EG">شكرًا 🔊</button><button class="chip" data-say="من فضلك" data-lang="ar-EG">من فضلك 🔊</button><button class="chip" data-say="آسف" data-lang="ar-EG">آسف 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>حضرت ليلى اليوم وهي تحمل حقيبتها. قالت سلمى: حقيبتك جميلة يا ليلى.</li><li>ابتسمت ليلى وقالت: شكرًا يا سلمى.</li><li>أثناء الحصة سقط قلم يوسف. قالت ليلى: هل تريد أن أحضره لك؟</li><li>قال يوسف: نعم. فأخذت ليلى القلم وأعطته له. قال يوسف: شكرًا لك.</li><li>المفردات الجديدة: حقيبة (الجمع: حقائب)، جميلة (المضاد: قبيحة)، تُسعد (تُفرح، ومضادها تُحزن)، تزين (تُجمّل).</li><li>نشاط: نكمل الجمل، ونكوّن من الحروف كلمات: أقلام (مفرد: قلم)، كلمة (جمع: كلمات).</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>الكلمة الطيبة بتفرّح القلب: شكرًا، من فضلك، آسف.</li><li>المفرد واحد، والجمع أكتر من اتنين: حقيبة ← حقائب، تلميذ ← تلاميذ.</li><li>المضاد عكس الكلمة: جميلة × قبيحة، تُسعد × تُحزن.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>أكمل بالمضاد</b><div>الجملة: منظر الحديقة ........</div><div>Step 1: المطلوب مضاد «جميل».</div><div>Step 2: عكس جميل = قبيح.</div><div>Step 3: نظبط الجملة: منظر الحديقة قبيح.</div><div>الإجابة: قبيح.</div></div>
+      <div class="try">🎯 قول 3 كلمات مهذبة تستخدمها في البيت كل يوم.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2ar2-0">
+  <div class="q">ما جمع كلمة «حقيبة»؟</div><div class="opts"><button class="opt" data-v="0">حقيبات</button><button class="opt" data-v="1">حقائب</button><button class="opt" data-v="2">حقيبتان</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar2-1">
+  <div class="q">ما مضاد «جميلة»؟</div><div class="opts"><button class="opt" data-v="0">قبيحة</button><button class="opt" data-v="1">كبيرة</button><button class="opt" data-v="2">جديدة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar2-2">
+  <div class="q">«تُسعد» معناها ...</div><div class="opts"><button class="opt" data-v="0">تُفرح</button><button class="opt" data-v="1">تُحزن</button><button class="opt" data-v="2">تُغضب</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar2-3">
+  <div class="q">«التلاميذ» مفردها ...</div><div class="opts"><button class="opt" data-v="0">التلميذ</button><button class="opt" data-v="1">التلميذة</button><button class="opt" data-v="2">تلامذة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar2-4">
+  <div class="q">الكلمة اللي نقولها لما حد يساعدنا:</div><div class="opts"><button class="opt" data-v="0">آسف</button><button class="opt" data-v="1">شكرًا</button><button class="opt" data-v="2">من فضلك</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="n1">
+  <h2>🔤 الأساليب والتراكيب · المفرد والمثنى</h2>
+  <div class="sub">الواحد والمثنى (اتنين). (ص17-18)</div>
+  <div class="chips"><button class="chip" data-say="كتاب" data-lang="ar-EG">كتاب 🔊</button><button class="chip" data-say="كتابان" data-lang="ar-EG">كتابان 🔊</button><button class="chip" data-say="قلم" data-lang="ar-EG">قلم 🔊</button><button class="chip" data-say="قلمان" data-lang="ar-EG">قلمان 🔊</button><button class="chip" data-say="ولد" data-lang="ar-EG">ولد 🔊</button><button class="chip" data-say="ولدان" data-lang="ar-EG">ولدان 🔊</button><button class="chip" data-say="عين" data-lang="ar-EG">عين 🔊</button><button class="chip" data-say="عينان" data-lang="ar-EG">عينان 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>كتاب + كتاب = كتابان، كتابين.</li><li>قلم + قلم = قلمان، قلمين.</li><li>ولد + ولد = ولدان، ولدين.</li><li>فأر + فأر = فأران، فأرين.</li><li>نشاط: نحوّل للمثنى: وردة ← وردتان، حقيبة ← حقيبتان، جنيه ← جنيهان.</li><li>نشاط: نكتب المثنى: يد ← يدان، أذن ← أذنان، عين ← عينان.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>المفرد: واحد. المثنى: اتنين.</li><li>للتثنية بنضيف «ان» أو «ين» على آخر الكلمة.</li><li>لو الكلمة آخرها تاء مربوطة، بنفتحها ونضيف: وردة ← وردتان.</li><li>ولو آخرها هاء، الهاء بتفضل زي ما هي: وجه ← وجهان.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>حوّل للمثنى</b><div>الكلمة: معلمة</div><div>Step 1: الكلمة آخرها تاء مربوطة.</div><div>Step 2: نفتح التاء ونضيف «ان».</div><div>Step 3: معلمة ← معلمتان.</div><div>الإجابة: معلمتان.</div></div>
+      <div class="try">🎯 هات حاجتين من أوضتك وقولهم بالمثنى: قلمان، كتابان.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g2ar3-0">
+  <div class="q">مثنى «قلم» هو ...</div><div class="opts"><button class="opt" data-v="0">قلمان</button><button class="opt" data-v="1">قلمون</button><button class="opt" data-v="2">أقلام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar3-1">
+  <div class="q">عند التثنية نضيف في آخر الكلمة ...</div><div class="opts"><button class="opt" data-v="0">ان أو ين</button><button class="opt" data-v="1">ون أو ين</button><button class="opt" data-v="2">ات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar3-2">
+  <div class="q">مثنى «عين» هو ...</div><div class="opts"><button class="opt" data-v="0">عينان</button><button class="opt" data-v="1">عيون</button><button class="opt" data-v="2">عينات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar3-3">
+  <div class="q">«كتابين» نوعها ...</div><div class="opts"><button class="opt" data-v="0">مفرد</button><button class="opt" data-v="1">مثنى</button><button class="opt" data-v="2">جمع</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar3-4">
+  <div class="q">مثنى «وردة» هو ...</div><div class="opts"><button class="opt" data-v="0">وردتان</button><button class="opt" data-v="1">وردتان</button><button class="opt" data-v="2">ورود</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="n2">
+  <h2>✂️ القواعد الإملائية · تحليل الكلمات إلى مقاطع صوتية</h2>
+  <div class="sub">نقطّع الكلمة لمقاطع صغيرة نسمعها. (ص19)</div>
+  <div class="chips"><button class="chip" data-say="مقطع صوتي" data-lang="ar-EG">مقطع صوتي 🔊</button><button class="chip" data-say="تفاحة" data-lang="ar-EG">تفاحة 🔊</button><button class="chip" data-say="القرية" data-lang="ar-EG">القرية 🔊</button><button class="chip" data-say="الرياضة" data-lang="ar-EG">الرياضة 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>الرياضة: ال / رِ / يا / ضَ / ة.</li><li>تفاحة: تُفْ / فا / حَ / ة.</li><li>القرية: ال / قَرْ / يَ / ة.</li><li>نشاط: أكمل المقاطع: الكرة، ألعاب، فاكهة، التمرين.</li><li>نشاط: نجمع المقاطع: مَرْ / كَ / ز = مركز، وال / عُطْ / لَ / ة = العطلة.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>المقطع الصوتي = حرف متحرك لوحده (مثل: جَ)، أو حرف متحرك + حرف ساكن (مثل: قِرْ).</li><li>الحرف المشدد = حرفين: قَّ = قْ + قَ.</li><li>بنقطّع بالسمع: نقول الكلمة بالراحة ونقف عند كل مقطع.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>قطّع الكلمة</b><div>الكلمة: تفاحة</div><div>Step 1: قولها بالراحة: تُفْ - فا - حَ - ة.</div><div>Step 2: أول مقطع تُفْ (متحرك + ساكن).</div><div>Step 3: بعدها فا، وبعدها حَ، وفي الآخر ة.</div><div>الإجابة: تُفْ / فا / حَ / ة.</div></div>
+      <div class="try">🎯 قطّع اسمك أنت بصوت عالي، وعدّ المقاطع.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g2ar4-0">
+  <div class="q">تحليل «تفاحة» هو ...</div><div class="opts"><button class="opt" data-v="0">تُفْ / فا / حَ / ة</button><button class="opt" data-v="1">تَ / فا / حَ</button><button class="opt" data-v="2">تُف / فاح / ة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar4-1">
+  <div class="q">المقطع «قِرْ» يتكون من ...</div><div class="opts"><button class="opt" data-v="0">حرف متحرك فقط</button><button class="opt" data-v="1">حرف متحرك + حرف ساكن</button><button class="opt" data-v="2">حرفين ساكنين</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar4-2">
+  <div class="q">تحليل «القرية» يبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ال</button><button class="opt" data-v="1">قَ</button><button class="opt" data-v="2">ري</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d3">
+  <h2>📖 الدرس الثالث (قراءة) · أحب أصدقائي</h2>
+  <div class="sub">أحمد بيحكي عن زميل جديد اسمه شريف. (ص24-29)</div>
+  <div class="chips"><button class="chip" data-say="زميل" data-lang="ar-EG">زميل 🔊</button><button class="chip" data-say="جديد" data-lang="ar-EG">جديد 🔊</button><button class="chip" data-say="بارع" data-lang="ar-EG">بارع 🔊</button><button class="chip" data-say="رسم" data-lang="ar-EG">رسم 🔊</button><button class="chip" data-say="شجرة" data-lang="ar-EG">شجرة 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>صباح الخير.. أنا أحمد، سأحكي لكم ما حدث في المدرسة اليوم.</li><li>دخلنا الفصل، فوجدنا زميلاً جديدًا يجلس وحده في ركن الفصل.</li><li>قالت المعلمة: هذا شريف زميلكم الجديد، رحبوا به.</li><li>قلنا بصوت واحد: أهلًا بك يا شريف.</li><li>اقتربت من شريف وتحدثت معه، وعرفت أنه بارع في الرسم مثلي.</li><li>رسمنا معًا شجرة جميلة، أوراقها كثيرة.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>الصديق الجديد محتاج ترحيب: أهلًا بك.</li><li>اللي بيقعد لوحده محتاج حد يقرّب منه ويتكلم معاه.</li><li>بنلاقي حاجات مشتركة بينا وبين أصحابنا: الرسم، الكورة، القراءة.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>مين شريف؟</b><div>السؤال: مين شريف وإيه اللي بيعمله كويس؟</div><div>Step 1: نقرأ النص ونلاقي الاسم.</div><div>Step 2: شريف هو الزميل الجديد.</div><div>Step 3: المعلمة قالت إنه زميلكم الجديد.</div><div>Step 4: أحمد عرف إنه بارع في الرسم.</div><div>الإجابة: شريف زميل جديد، وبارع في الرسم.</div></div>
+      <div class="try">🎯 اسأل ولدك: مين صاحبك المفضل وليه؟</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2ar5-0">
+  <div class="q">مين الزميل الجديد في القصة؟</div><div class="opts"><button class="opt" data-v="0">أحمد</button><button class="opt" data-v="1">شريف</button><button class="opt" data-v="2">يوسف</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar5-1">
+  <div class="q">فيم كان شريف بارعًا؟</div><div class="opts"><button class="opt" data-v="0">الرسم</button><button class="opt" data-v="1">الغنا</button><button class="opt" data-v="2">الكورة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar5-2">
+  <div class="q">ماذا رسم أحمد وشريف معًا؟</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">شجرة جميلة</button><button class="opt" data-v="2">سيارة</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="n3">
+  <h2>👉 الأساليب والتراكيب · أسماء الإشارة</h2>
+  <div class="sub">هذا، هذه، هذان، هاتان، هؤلاء. (ص30-31)</div>
+  <div class="chips"><button class="chip" data-say="هذا" data-lang="ar-EG">هذا 🔊</button><button class="chip" data-say="هذه" data-lang="ar-EG">هذه 🔊</button><button class="chip" data-say="هذان" data-lang="ar-EG">هذان 🔊</button><button class="chip" data-say="هاتان" data-lang="ar-EG">هاتان 🔊</button><button class="chip" data-say="هؤلاء" data-lang="ar-EG">هؤلاء 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>للمفرد المذكر: هذا طبيب.</li><li>للمثنى المذكر: هذان طبيبان.</li><li>لجمع المذكر: هؤلاء أطباء.</li><li>للمفرد المؤنث: هذه طبيبة.</li><li>للمثنى المؤنث: هاتان طبيبتان.</li><li>لجمع المؤنث: هؤلاء طبيبات.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <ul><li>هذا لمفرد مذكر، وهذه لمفرد مؤنث.</li><li>هذان لمثنى مذكر، وهاتان لمثنى مؤنث.</li><li>هؤلاء للجمع، وبنستخدمها للعاقل، و«هذه» للجمع غير العاقل.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>اختار اسم الإشارة</b><div>الجملة: ....... ولد نشيط.</div><div>Step 1: الاسم «ولد» مفرد مذكر.</div><div>Step 2: المفرد المذكر = هذا.</div><div>الإجابة: هذا ولد نشيط.</div></div>
+      <div class="try">🎯 أشِر لحاجات في الأوضة وقول: هذا كتاب، هذه شنطة، هذان قلمان.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2ar6-0">
+  <div class="q">نشير للمفرد المؤنث بـ ...</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button><button class="opt" data-v="2">هؤلاء</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar6-1">
+  <div class="q">نشير للمثنى المذكر بـ ...</div><div class="opts"><button class="opt" data-v="0">هذان</button><button class="opt" data-v="1">هاتان</button><button class="opt" data-v="2">هؤلاء</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2ar6-2">
+  <div class="q">نشير للجمع بـ ...</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button><button class="opt" data-v="2">هؤلاء</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2ar6-3">
+  <div class="q">«هاتان» للمثنى ...</div><div class="opts"><button class="opt" data-v="0">المذكر</button><button class="opt" data-v="1">المؤنث</button><button class="opt" data-v="2">الجمع</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="n4">
+  <h2>🎵 الدرس الرابع · نشيد الطفل المهذب</h2>
+  <div class="sub">نشيد الوحدة (ص37)، وتقييم الوحدة الأولى (ص41).</div>
+  <div class="blend">
+  <div class="blend-sec">📚 إيه اللي في الدرس</div>
+  <ol class="blend-sess"><li>نشيد الطفل المهذب — ص37، وتقييمه ص40.</li><li>تقييم الوحدة الأولى — ص41: أسئلة على القراءة والمفرد والمثنى وأسماء الإشارة والمقاطع.</li><li>اقرأ مع الأسرة: القطة والكلب — ص43، حكاية للقراءة في البيت مع الأسرة.</li></ol>
+  <div class="tip">🎵 النشيد بنقوله بصوت جميل مع تصفيق، وبعدين نجاوب على تقييم الوحدة.</div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g2ar7-0">
+  <div class="q">الوحدة الأولى اسمها ...</div><div class="opts"><button class="opt" data-v="0">المعاملة الطيبة</button><button class="opt" data-v="1">عادات صحية</button><button class="opt" data-v="2">الرياضة والتكنولوجيا</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2ar7-1">
+  <div class="q">من الكلمات المهذبة:</div><div class="opts"><button class="opt" data-v="0">آسف</button><button class="opt" data-v="1">اجلس</button><button class="opt" data-v="2">اسكت</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+</div>
 
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="tabpane" id="pane-assess">
+<div class="card">
+  <h2>🎯 تقييم سريع · الوحدة الأولى</h2>
+  <div class="sub">عشرة أسئلة على الوحدة. جاوب كلهم، وشوف نتيجتك في الآخر.</div>
+  <div class="blend">
+    <div class="blend-sec">📝 جاوب العشرة وبعدين اضغط الزرار</div>
+    <div class="qz" data-answer="0" data-star="g2aa-0">
+  <div class="q">ما جمع «تلميذ»؟</div><div class="opts"><button class="opt" data-v="0">تلاميذ</button><button class="opt" data-v="1">تلميذان</button><button class="opt" data-v="2">تلميذات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2aa-1">
+  <div class="q">مثنى «حقيبة» هو ...</div><div class="opts"><button class="opt" data-v="0">حقيبتان</button><button class="opt" data-v="1">حقائب</button><button class="opt" data-v="2">حقيبات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2aa-2">
+  <div class="q">ما مضاد «تُسعد»؟</div><div class="opts"><button class="opt" data-v="0">تُفرح</button><button class="opt" data-v="1">تُحزن</button><button class="opt" data-v="2">تُجمّل</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2aa-3">
+  <div class="q">اسم الإشارة للمثنى المؤنث ...</div><div class="opts"><button class="opt" data-v="0">هذان</button><button class="opt" data-v="1">هاتان</button><button class="opt" data-v="2">هؤلاء</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2aa-4">
+  <div class="q">تحليل «الرياضة» يبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ال</button><button class="opt" data-v="1">رِ</button><button class="opt" data-v="2">ضَ</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2aa-5">
+  <div class="q">«هؤلاء» نستخدمها مع ...</div><div class="opts"><button class="opt" data-v="0">المفرد</button><button class="opt" data-v="1">المثنى</button><button class="opt" data-v="2">الجمع</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2aa-6">
+  <div class="q">المقطع «جَ» يتكون من ...</div><div class="opts"><button class="opt" data-v="0">حرف متحرك</button><button class="opt" data-v="1">حرف ساكن</button><button class="opt" data-v="2">حرفين ساكنين</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2aa-7">
+  <div class="q">مثنى «ولد» هو ...</div><div class="opts"><button class="opt" data-v="0">ولدان</button><button class="opt" data-v="1">أولاد</button><button class="opt" data-v="2">ولدين</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2aa-8">
+  <div class="q">الكلمة اللي بنقولها لما نغلط:</div><div class="opts"><button class="opt" data-v="0">شكرًا</button><button class="opt" data-v="1">آسف</button><button class="opt" data-v="2">من فضلك</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2aa-9">
+  <div class="q">في قصة «أحب أصدقائي» الزميل الجديد كان بارعًا في ...</div><div class="opts"><button class="opt" data-v="0">الرسم</button><button class="opt" data-v="1">الحساب</button><button class="opt" data-v="2">الغنا</button></div><div class="fb"></div>
+</div>
+    <div style="text-align:center;margin-top:16px"><button id="scoreBtn" class="tabbtn on" style="font-size:16px;padding:12px 26px">شوف نتيجتي ✅</button></div>
+    <div id="scoreBox" style="display:none;margin-top:14px;text-align:center;font-weight:900;font-size:18px;color:#065f46;background:#ecfdf5;border-radius:16px;padding:16px"></div>
+  </div>
+</div>
+</div>
+
+<div class="tabpane" id="pane-exams">
+<div class="card">
+  <h2>📝 الامتحانات</h2>
+  <div class="sub">الامتحانات اللي عندنا فعلاً على العربي للصف الثاني، كلها مفتوحة في نفس الموقع.</div>
+  <div class="examgrid"><a class="examcard" href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Monthly_Exams_Arabic_PRIM2.html"><div class="exem">🗓️</div><div class="ext">امتحانات الشهور</div><div class="exs">أسئلة على كل شهر على حدة، بنفس شكل ورقة الامتحان.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Final_Term_Exams_Arabic_PRIM2.html"><div class="exem">📝</div><div class="ext">امتحان نهاية الترم</div><div class="exs">امتحان كامل على الترم الأول.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_اللغة_العربية_الثاني_الابتدائي/Final_Revision_Arabic_PRIM2.html"><div class="exem">⭐</div><div class="ext">المراجعة النهائية</div><div class="exs">مراجعة سريعة قبل الامتحان: أهم الأفكار والأسئلة.</div><div class="exg">افتح ←</div></a></div>
+  <div class="tip">مفيش عندنا لحد دلوقتي امتحانات المحافظات ولا نماذج الوزارة للعربي الصف الثاني. اللي موجود هو اللي فوق، وأول ما تيجي الأوراق هتتضاف هنا.</div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' — فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
