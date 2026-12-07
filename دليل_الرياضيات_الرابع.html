@@ -1,212 +1,439 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل الماث الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #ec4899;
-      --primary-dark: #9d174d;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ماث الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+details.ansbox{background:#f1f5f9;border-radius:14px;padding:10px 14px;margin:10px 0;font-weight:700;color:#0f172a}
+details.ansbox summary{cursor:pointer;font-weight:900;color:#0284c7}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec,.card .opts{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
 </head>
 <body>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
+  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#9d174d,#ec4899 60%,#fbcfe8)">
+  <div class="badge">Math · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>ماث الصف الرابع 🔢</h1>
+  <p>الثمانية وحدات كلها بالترتيب: القيمة المكانية، الجمع والطرح، القياس، المحيط والمساحة، المقارنة بالضرب، العوامل، الضرب والقسمة، وترتيب العمليات.
+  <span style="display:block;font-size:14px;opacity:.9;margin-top:6px">كل وحدة: الشرح بكلامنا، ومثال محلول، وتدريب بالنجوم، وصفحة وحدة كاملة، ونموذج امتحان على نمط المحافظات.</span></p>
+  <div class="mascot">🔢</div>
+</div>
+<div class="map"><a class="node" href="#u0">Units</a><a class="node" href="#u1">1</a><a class="node" href="#u2">2</a><a class="node" href="#u3">3</a><a class="node" href="#u4">4</a><a class="node" href="#u5">5</a><a class="node" href="#u6">6</a><a class="node" href="#u7">7</a><a class="node" href="#u8">8</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn">
 
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
+<div class="card" id="u0">
+  <h2>🔢 Math · Grade 4 · Term 1</h2>
+  <div class="sub">Eight units of the ministry math book, in order. Every unit has a card here, a full interactive unit page, and questions in the governorate-style paper.</div>
+  <div class="blend">
+  <div class="blend-head">🧩 كل الوحدات في مكان واحد <span class="src-tag">منهج الوزارة</span></div>
+  <div class="blend-sec">📚 Units (Term 1)</div>
+  <ol class="blend-sess"><li>Unit 1: Place Value — digits, big numbers to billions, changing values, rounding.</li><li>Unit 2: Addition and Subtraction Strategies — properties, mental math, bar model.</li><li>Unit 3: Concepts of Measurement — length, mass, capacity, time.</li><li>Unit 4: Area and Perimeter — rectangle, square, complex figures.</li><li>Unit 5: Multiplication and Comparisons — times as many, equations, properties.</li><li>Unit 6: Factors and Multiples — factors, prime and composite, G.C.F.</li><li>Unit 7: Multiplication and Division Algorithms — strategies, division concepts.</li><li>Unit 8: Order of Operations — the rules, multi-step story problems.</li></ol>
+  <div class="tip">💡 طريقة المذاكرة: افهم الفكرة، شوف المثال المحلول، وبعدين حل الأسئلة وخد النجوم. وفي تاب الامتحانات فيه نموذج على نمط امتحانات المحافظات.</div>
+  </div>
+</div>
+<div class="card" id="u1">
+  <h2>1️⃣ Unit 1 · Place Value</h2>
+  <div class="sub">الأرقام والقيمة المكانية والتقريب. (Unit 1)</div>
+  <div class="chips"><button class="chip" data-say="Place value" data-lang="en-US">Place value 🔊</button><button class="chip" data-say="Rounding" data-lang="en-US">Rounding 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Digit vs numeral vs number.</li><li>Really big numbers up to billions.</li><li>Changing values: each place is 10 times the place on its right.</li><li>Rounding numbers to the nearest ten, hundred, thousand.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>A <b>digit</b> is one symbol from 0 to 9. A <b>numeral</b> is the digits written together, like 4,305. A <b>number</b> is the value they name.</p><p>In 4,305, the 4 is in the <b>thousands</b> place, so its value is 4,000. Move one place to the left and the value is <b>10 times</b> bigger; move one place to the right and it is 10 times smaller.</p><p><b>Rounding</b>: look at the digit on the right of the place you are rounding to. If it is 5 or more, round up. If it is less than 5, keep the digit as it is and put zeros after it.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>Round 6,478 to the nearest hundred.</div><div>The hundreds digit is 4. The digit on its right is 7, and 7 is 5 or more, so round up: 6,478 ≈ 6,500.</div></div>
+      <div class="try">🎯 Write the value of the digit 8 in 5,842,109 and say which place it is in.</div>
     </div>
   </div>
-</nav>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m1-0">
+  <div class="q">The value of the digit 7 in 5,712 is ...</div><div class="opts"><button class="opt" data-v="0">7</button><button class="opt" data-v="1">700</button><button class="opt" data-v="2">70</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m1-1">
+  <div class="q">Each place is ... the place on its right.</div><div class="opts"><button class="opt" data-v="0">10 times</button><button class="opt" data-v="1">100 times</button><button class="opt" data-v="2">the same as</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m1-2">
+  <div class="q">6,478 rounded to the nearest hundred is ...</div><div class="opts"><button class="opt" data-v="0">6,400</button><button class="opt" data-v="1">6,500</button><button class="opt" data-v="2">7,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m1-3">
+  <div class="q">In 3,905,214 the digit in the hundred thousands place is ...</div><div class="opts"><button class="opt" data-v="0">9</button><button class="opt" data-v="1">0</button><button class="opt" data-v="2">3</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u2">
+  <h2>➕ Unit 2 · Addition and Subtraction Strategies</h2>
+  <div class="sub">خواص الجمع والحساب الذهني. (Unit 2)</div>
+  <div class="chips"><button class="chip" data-say="Commutative" data-lang="en-US">Commutative 🔊</button><button class="chip" data-say="Mental math" data-lang="en-US">Mental math 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Properties of addition: commutative, associative, identity.</li><li>Mental math strategies: make a friendly number, break apart.</li><li>The bar model for comparison and part-whole problems.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>Commutative</b>: 38 + 47 = 47 + 38, the order does not change the sum. <b>Associative</b>: (12 + 8) + 25 = 12 + (8 + 25). <b>Identity</b>: adding 0 changes nothing.</p><p><b>Mental math</b> trick: 398 + 257. Add 2 to make 400, then take the 2 back: 400 + 257 = 657, and 657 − 2 = <b>655</b>.</p><p>The <b>bar model</b> draws the numbers as bars, so you can see which bar is longer and which is missing.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>Use mental math: 597 + 246.</div><div>597 is 3 away from 600. 600 + 246 = 846. Then 846 − 3 = 843.</div></div>
+      <div class="try">🎯 Solve with a trick: 199 + 465.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g4m2-0">
+  <div class="q">38 + 47 = 47 + 38 is the ... property.</div><div class="opts"><button class="opt" data-v="0">commutative</button><button class="opt" data-v="1">identity</button><button class="opt" data-v="2">associative</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m2-1">
+  <div class="q">(12 + 8) + 25 = 12 + (8 + 25) is the ... property.</div><div class="opts"><button class="opt" data-v="0">commutative</button><button class="opt" data-v="1">associative</button><button class="opt" data-v="2">identity</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m2-2">
+  <div class="q">398 + 257 = ...</div><div class="opts"><button class="opt" data-v="0">645</button><button class="opt" data-v="1">655</button><button class="opt" data-v="2">665</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m2-3">
+  <div class="q">Adding 0 to a number ...</div><div class="opts"><button class="opt" data-v="0">doubles it</button><button class="opt" data-v="1">changes nothing</button><button class="opt" data-v="2">makes it 10</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u3">
+  <h2>📏 Unit 3 · Concepts of Measurement</h2>
+  <div class="sub">وحدات الطول والكتلة والسعة والوقت. (Unit 3)</div>
+  <div class="chips"><button class="chip" data-say="Length" data-lang="en-US">Length 🔊</button><button class="chip" data-say="Capacity" data-lang="en-US">Capacity 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Metric units of length: mm, cm, m, km.</li><li>Metric units of mass: g, kg.</li><li>Metric units of capacity: mL, L.</li><li>Units of time: seconds, minutes, hours, days.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>Length</b>: 10 mm = 1 cm, 100 cm = 1 m, 1,000 m = 1 km. <b>Mass</b>: 1,000 g = 1 kg. <b>Capacity</b>: 1,000 mL = 1 L. <b>Time</b>: 60 seconds = 1 minute, 60 minutes = 1 hour, 24 hours = 1 day.</p><p>To change a bigger unit to a smaller one, <b>multiply</b>. To change a smaller unit to a bigger one, <b>divide</b>.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>How many metres are in 3 km 250 m?</div><div>3 km = 3 × 1,000 = 3,000 m. Add 250 m: 3,250 m.</div></div>
+      <div class="try">🎯 How many millilitres are in 2 L 300 mL?</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m3-0">
+  <div class="q">1 km = ... metres</div><div class="opts"><button class="opt" data-v="0">100</button><button class="opt" data-v="1">1,000</button><button class="opt" data-v="2">10,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m3-1">
+  <div class="q">2 kg = ... grams</div><div class="opts"><button class="opt" data-v="0">200</button><button class="opt" data-v="1">2,000</button><button class="opt" data-v="2">20,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m3-2">
+  <div class="q">1 hour = ... minutes</div><div class="opts"><button class="opt" data-v="0">30</button><button class="opt" data-v="1">60</button><button class="opt" data-v="2">100</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m3-3">
+  <div class="q">To change metres to centimetres we ...</div><div class="opts"><button class="opt" data-v="0">multiply by 100</button><button class="opt" data-v="1">divide by 100</button><button class="opt" data-v="2">multiply by 10</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u4">
+  <h2>🔲 Unit 4 · Area and Perimeter</h2>
+  <div class="sub">المحيط والمساحة. (Unit 4)</div>
+  <div class="chips"><button class="chip" data-say="Perimeter" data-lang="en-US">Perimeter 🔊</button><button class="chip" data-say="Area" data-lang="en-US">Area 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Rectangle formulas for perimeter and area.</li><li>Square formulas.</li><li>Complex figures made of two rectangles.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>Perimeter</b> is the distance all the way round. <b>Area</b> is the space inside, measured in square units.</p><p>Rectangle: P = 2 × (length + width), A = length × width. Square: P = 4 × side, A = side × side.</p><p>For a <b>complex figure</b>, cut it into two rectangles, find each area, then add them.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>A rectangle is 8 cm long and 5 cm wide.</div><div>P = 2 × (8 + 5) = 2 × 13 = 26 cm. A = 8 × 5 = 40 cm².</div></div>
+      <div class="try">🎯 A square has a perimeter of 24 cm. What is its side length, and its area?</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m4-0">
+  <div class="q">The perimeter of a rectangle 7 cm by 3 cm is ...</div><div class="opts"><button class="opt" data-v="0">10 cm</button><button class="opt" data-v="1">20 cm</button><button class="opt" data-v="2">21 cm</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m4-1">
+  <div class="q">The area of a square with side 6 cm is ...</div><div class="opts"><button class="opt" data-v="0">24 cm²</button><button class="opt" data-v="1">36 cm²</button><button class="opt" data-v="2">12 cm²</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m4-2">
+  <div class="q">Area is measured in ...</div><div class="opts"><button class="opt" data-v="0">cm</button><button class="opt" data-v="1">square units</button><button class="opt" data-v="2">degrees</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m4-3">
+  <div class="q">A square with perimeter 24 cm has a side of ...</div><div class="opts"><button class="opt" data-v="0">4 cm</button><button class="opt" data-v="1">6 cm</button><button class="opt" data-v="2">8 cm</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u5">
+  <h2>✖️ Unit 5 · Multiplication and Comparisons</h2>
+  <div class="sub">المقارنة بالضرب. (Unit 5)</div>
+  <div class="chips"><button class="chip" data-say="Times as many" data-lang="en-US">Times as many 🔊</button><button class="chip" data-say="Equation" data-lang="en-US">Equation 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Multiplicative comparisons: times as many as.</li><li>Solving comparison equations.</li><li>Properties of multiplication.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>Multiplicative comparison</b>: if Ali has 4 marbles and Sara has 3 times as many, Sara has 4 × 3 = <b>12</b>.</p><p>An equation like 6 × n = 42 asks: 6 times what gives 42? Divide to find out: n = 42 ÷ 6 = <b>7</b>.</p><p>Multiplication is <b>commutative</b> (4 × 9 = 9 × 4) and <b>associative</b>, and multiplying by 1 changes nothing.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>A pencil costs 7 pounds. A book costs 4 times as much.</div><div>The book costs 7 × 4 = 28 pounds.</div></div>
+      <div class="try">🎯 Omar is 9 years old. His father is 4 times as old. How old is his father?</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m5-0">
+  <div class="q">Sara has 3 times as many as Ali's 4 marbles. Sara has ...</div><div class="opts"><button class="opt" data-v="0">7</button><button class="opt" data-v="1">12</button><button class="opt" data-v="2">16</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m5-1">
+  <div class="q">6 × n = 42, so n = ...</div><div class="opts"><button class="opt" data-v="0">6</button><button class="opt" data-v="1">7</button><button class="opt" data-v="2">8</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m5-2">
+  <div class="q">4 × 9 = 9 × 4 is the ... property.</div><div class="opts"><button class="opt" data-v="0">commutative</button><button class="opt" data-v="1">identity</button><button class="opt" data-v="2">associative</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m5-3">
+  <div class="q">A book costs 4 times a 7-pound pencil. The book costs ...</div><div class="opts"><button class="opt" data-v="0">11 pounds</button><button class="opt" data-v="1">28 pounds</button><button class="opt" data-v="2">21 pounds</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u6">
+  <h2>🔢 Unit 6 · Factors and Multiples</h2>
+  <div class="sub">العوامل والأعداد الأولية. (Unit 6)</div>
+  <div class="chips"><button class="chip" data-say="Factor" data-lang="en-US">Factor 🔊</button><button class="chip" data-say="Prime" data-lang="en-US">Prime 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Factors of whole numbers.</li><li>Prime and composite numbers.</li><li>Greatest common factor (G.C.F).</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>Factors</b> are the numbers that divide a number exactly, with no remainder. Factors of 12: 1, 2, 3, 4, 6, 12.</p><p>A <b>prime</b> number has exactly two factors: 1 and itself (2, 3, 5, 7, 11...). A <b>composite</b> number has more than two factors (4, 6, 8, 9...). The number 1 is neither.</p><p>The <b>G.C.F</b> is the biggest number that divides both numbers exactly.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>Find the G.C.F of 12 and 18.</div><div>Factors of 12: 1,2,3,4,6,12. Factors of 18: 1,2,3,6,9,18. The biggest shared one is 6.</div></div>
+      <div class="try">🎯 Write all the factors of 20 and say whether 20 is prime or composite.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m6-0">
+  <div class="q">Which number is prime?</div><div class="opts"><button class="opt" data-v="0">9</button><button class="opt" data-v="1">11</button><button class="opt" data-v="2">15</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m6-1">
+  <div class="q">The factors of 12 are ...</div><div class="opts"><button class="opt" data-v="0">1,2,3,4,6,12</button><button class="opt" data-v="1">1,2,6,12</button><button class="opt" data-v="2">2,3,4,6</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m6-2">
+  <div class="q">The G.C.F of 12 and 18 is ...</div><div class="opts"><button class="opt" data-v="0">3</button><button class="opt" data-v="1">6</button><button class="opt" data-v="2">9</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4m6-3">
+  <div class="q">The number 1 is ...</div><div class="opts"><button class="opt" data-v="0">prime</button><button class="opt" data-v="1">composite</button><button class="opt" data-v="2">neither</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u7">
+  <h2>➗ Unit 7 · Multiplication and Division Algorithms</h2>
+  <div class="sub">استراتيجيات الضرب والقسمة. (Unit 7)</div>
+  <div class="chips"><button class="chip" data-say="Long division" data-lang="en-US">Long division 🔊</button><button class="chip" data-say="Remainder" data-lang="en-US">Remainder 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>Multiplication strategies for bigger numbers.</li><li>Division concepts: sharing and grouping.</li><li>Remainders in division.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>To multiply 24 × 13, break 13 into 10 + 3: 24 × 10 = 240, 24 × 3 = 72, and 240 + 72 = <b>312</b>.</p><p><b>Division</b> is sharing into equal groups. 84 ÷ 4 asks how many in each group when 84 is split into 4 equal groups: 21.</p><p>Sometimes there is a <b>remainder</b>: 47 ÷ 5 = 9 remainder 2, because 9 × 5 = 45 and 2 are left.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>35 × 12</div><div>35 × 10 = 350, 35 × 2 = 70, total 420.</div></div>
+      <div class="try">🎯 Work out 96 ÷ 8 and say if there is a remainder.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g4m7-0">
+  <div class="q">24 × 13 = ...</div><div class="opts"><button class="opt" data-v="0">302</button><button class="opt" data-v="1">312</button><button class="opt" data-v="2">322</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m7-1">
+  <div class="q">47 ÷ 5 = ...</div><div class="opts"><button class="opt" data-v="0">9 remainder 2</button><button class="opt" data-v="1">8 remainder 7</button><button class="opt" data-v="2">9 remainder 5</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m7-2">
+  <div class="q">84 ÷ 4 = ...</div><div class="opts"><button class="opt" data-v="0">21</button><button class="opt" data-v="1">22</button><button class="opt" data-v="2">24</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m7-3">
+  <div class="q">The remainder must always be ...</div><div class="opts"><button class="opt" data-v="0">bigger than the divisor</button><button class="opt" data-v="1">smaller than the divisor</button><button class="opt" data-v="2">equal to the divisor</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="u8">
+  <h2>🧮 Unit 8 · Order of Operations</h2>
+  <div class="sub">ترتيب العمليات الحسابية. (Unit 8)</div>
+  <div class="chips"><button class="chip" data-say="Order of operations" data-lang="en-US">Order of operations 🔊</button><button class="chip" data-say="Parentheses" data-lang="en-US">Parentheses 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the unit covers (book order)</div>
+  <ol class="blend-sess"><li>The order of operations rules.</li><li>Multi-step story problems.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>The golden rules: do what is inside <b>parentheses</b> first, then <b>multiply and divide</b> from left to right, then <b>add and subtract</b> from left to right.</p><p>So 6 + 2 × 5 = 6 + 10 = <b>16</b>, not 40. But (6 + 2) × 5 = 8 × 5 = <b>40</b>.</p><p>In a <b>multi-step story problem</b>, write the steps as one expression and follow the same rules.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال محلول</div>
+      <div class="ex"><b>Example</b><div>20 − 3 × 4 + 2</div><div>Multiply first: 3 × 4 = 12. Then 20 − 12 + 2 = 8 + 2 = 10.</div></div>
+      <div class="try">🎯 Work out (15 − 7) × 3 and explain which step came first.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g4m8-0">
+  <div class="q">6 + 2 × 5 = ...</div><div class="opts"><button class="opt" data-v="0">16</button><button class="opt" data-v="1">40</button><button class="opt" data-v="2">13</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m8-1">
+  <div class="q">(6 + 2) × 5 = ...</div><div class="opts"><button class="opt" data-v="0">16</button><button class="opt" data-v="1">40</button><button class="opt" data-v="2">30</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4m8-2">
+  <div class="q">Which comes first in 20 − 3 × 4?</div><div class="opts"><button class="opt" data-v="0">the subtraction</button><button class="opt" data-v="1">the multiplication</button><button class="opt" data-v="2">either one</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4m8-3">
+  <div class="q">20 − 3 × 4 + 2 = ...</div><div class="opts"><button class="opt" data-v="0">10</button><button class="opt" data-v="1">70</button><button class="opt" data-v="2">14</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+</div>
 
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج الماث المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل الرياضيات التفاعلي الشامل (Math Primary 4)</h1>
-    <p class="hero-sub">الوحدات الثمانية كاملة: القيمة المكانية حتى ترتيب العمليات، بالصور التوضيحية من كتاب المعاصر وروابط الشرح والملخصات.</p>
+<div class="tabpane" id="pane-assess">
+<div class="card">
+  <h2>🎯 تقييم سريع · الترم الأول</h2>
+  <div class="sub">اثنا عشر سؤالًا على الوحدات الثمانية. جاوب كلهم، وشوف نتيجتك في الآخر.</div>
+  <div class="blend">
+    <div class="blend-sec">📝 جاوب الأسئلة وبعدين اضغط الزرار</div>
+    <div class="qz" data-answer="1" data-star="g4ma-0">
+  <div class="q">The value of the digit 5 in 3,528 is ...</div><div class="opts"><button class="opt" data-v="0">5</button><button class="opt" data-v="1">500</button><button class="opt" data-v="2">5,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-1">
+  <div class="q">7,362 rounded to the nearest hundred is ...</div><div class="opts"><button class="opt" data-v="0">7,300</button><button class="opt" data-v="1">7,400</button><button class="opt" data-v="2">7,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4ma-2">
+  <div class="q">(15 + 5) + 20 = 15 + (5 + 20) is the ... property.</div><div class="opts"><button class="opt" data-v="0">associative</button><button class="opt" data-v="1">commutative</button><button class="opt" data-v="2">identity</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-3">
+  <div class="q">1 m = ... cm</div><div class="opts"><button class="opt" data-v="0">10</button><button class="opt" data-v="1">100</button><button class="opt" data-v="2">1,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-4">
+  <div class="q">3 L = ... mL</div><div class="opts"><button class="opt" data-v="0">300</button><button class="opt" data-v="1">3,000</button><button class="opt" data-v="2">30,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-5">
+  <div class="q">A rectangle 9 cm by 4 cm has an area of ...</div><div class="opts"><button class="opt" data-v="0">13 cm²</button><button class="opt" data-v="1">36 cm²</button><button class="opt" data-v="2">26 cm²</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4ma-6">
+  <div class="q">A square with side 5 cm has a perimeter of ...</div><div class="opts"><button class="opt" data-v="0">20 cm</button><button class="opt" data-v="1">25 cm</button><button class="opt" data-v="2">10 cm</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-7">
+  <div class="q">If 4 times a number is 32, the number is ...</div><div class="opts"><button class="opt" data-v="0">6</button><button class="opt" data-v="1">8</button><button class="opt" data-v="2">9</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4ma-8">
+  <div class="q">Which number is composite?</div><div class="opts"><button class="opt" data-v="0">7</button><button class="opt" data-v="1">13</button><button class="opt" data-v="2">15</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-9">
+  <div class="q">The G.C.F of 8 and 12 is ...</div><div class="opts"><button class="opt" data-v="0">2</button><button class="opt" data-v="1">4</button><button class="opt" data-v="2">6</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4ma-10">
+  <div class="q">24 ÷ 6 = ...</div><div class="opts"><button class="opt" data-v="0">3</button><button class="opt" data-v="1">4</button><button class="opt" data-v="2">6</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4ma-11">
+  <div class="q">8 + 4 × 2 = ...</div><div class="opts"><button class="opt" data-v="0">16</button><button class="opt" data-v="1">24</button><button class="opt" data-v="2">12</button></div><div class="fb"></div>
+</div>
+    <div style="text-align:center;margin-top:16px"><button id="scoreBtn" class="tabbtn on" style="font-size:16px;padding:12px 26px">شوف نتيجتي ✅</button></div>
+    <div id="scoreBox" style="display:none;margin-top:14px;text-align:center;font-weight:900;font-size:18px;color:#065f46;background:#ecfdf5;border-radius:16px;padding:16px"></div>
   </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 1: Place Value</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">القيمة المكانية، الألوف والملايين والمليارات، والصيغة الممتدة والقياسية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit1_place_value_chart.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/math_place_value_millions.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit1_PlaceValue.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit1_PlaceValue.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
+</div>
+</div>
+
+<div class="tabpane" id="pane-exams">
+
+<div class="card" id="ministry">
+  <h2>🏛️ المواد الرسمية من الوزارة · ماث الصف الرابع</h2>
+  <div class="sub">الملفات دي منشورة رسميًا من وزارة التربية والتعليم، وبتفتح من موقع الوزارة مباشرة.</div>
+  <div class="blend">
+    <div class="examgrid">
+      <a class="examcard" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/Book_of_Performance_and_Evaluations/Math_ar_prim4_t1_Assmt.pdf" target="_blank" rel="noopener"><div class="exem">📘</div><div class="ext">كتاب الأداءات والتقييمات (ماث عربي)</div><div class="exs">الترم الأول، منشور من الوزارة.</div><div class="exg">افتح الملف ←</div></a>
+      <a class="examcard" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/Book_of_Performance_and_Evaluations/Math_fr_prim4_t1_Assmt.pdf" target="_blank" rel="noopener"><div class="exem">📘</div><div class="ext">كتاب الأداءات والتقييمات (Math français)</div><div class="exs">الترم الأول، النسخة الفرنسية.</div><div class="exg">افتح الملف ←</div></a>
+      <a class="examcard" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Math_prim_1_2_3_4_5_6.pdf" target="_blank" rel="noopener"><div class="exem">📋</div><div class="ext">مواصفات الورقة الامتحانية</div><div class="exs">مواصفات امتحان الماث للصفوف 1-6.</div><div class="exg">افتح الملف ←</div></a>
     </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 2: Addition & Subtraction</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">استراتيجيات الجمع والطرح، خواص الجمع، وحل المعادلات بالنموذج الشريطي.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit2_bar_model_tape.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/math_bar_model_equation.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit2_Addition_Subtraction_Strategies.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit2_Addition_Subtraction_Strategies.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 3: Measurement</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">وحدات الطول والكتلة والسعة والوقت، والتحويلات المترية المتدرجة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit3_metric_length_units.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit3_elapsed_time_clock.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit3_Concepts_of_Measurement.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit3_Concepts_of_Measurement.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 4: Area & Perimeter</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">محيط ومساحة المستطيل والمربع، والأشكال الهندسية المركبة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit4_perimeter_area_rules.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/math_area_perimeter_comparison.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit4_Area_and_Perimeter.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit4_Area_and_Perimeter.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 5: Multiplication Comparisons</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 5</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">المقارنات باستخدام الضرب، معادلات المقارنة، وتطبيقاتها الحياتية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit5_multiplication_comparison.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit5_Multiplication_Comparisons.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit5_Multiplication_Comparisons.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 6: Factors & Multiples</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 6</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">العوامل والمضاعفات، الأعداد الأولية وغير الأولية، والعامل المشترك الأكبر (GCF).</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit6_factors_rainbow_tree.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit6_Factors_and_Multiples.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit6_Factors_and_Multiples.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 7: Multiplication Algorithms</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 7</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">نموذج مساحة المستطيل، التوزيع، والخوارزمية المعيارية للضرب والقسمة المطولة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit7_area_model_multiplication.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/math_area_model_multiplication.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit7_Multiplication_Division_Algorithms.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit7_Multiplication_Division_Algorithms.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 8: Order of Operations</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 8</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">هرم أولويات العمليات الحسابية: الأقواس، الضرب والقسمة، الجمع والطرح.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/moasser/unit8_order_of_operations.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Math_الرابع_الابتدائي/images/math_order_of_operations.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit8_Order_of_Operations.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Unit8_Order_of_Operations.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_Math_الرابع_الابتدائي/Monthly_Exams_Math_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Final_Term_Exams_Math_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Final_Revision_Math_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_Math_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
+    <div class="tip">الوزارة بتنشر ماث الصف الرابع بالعربي والفرنساوي بس، مفيش نسخة إنجليزي رسمية. ومفيش امتحانات محافظات ولا نماذج وزارة منشورة للصف الرابع، فالنموذج اللي تحت مكتوب عندنا على نفس النمط ومش ورقة رسمية.</div>
   </div>
 </div>
 
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+
+<div class="card" id="govpaper">
+  <h2>🏆 نماذج على نمط امتحانات المحافظات · ماث الصف الرابع</h2>
+  <div class="sub">الورقة دي مكتوبة بكلامنا على نفس نمط الامتحانات اللي في الكتب الخارجية: ٦ أسئلة اختيار من متعدد، وبعدين أسئلة قصيرة، وبعدين مسائل كلامية من حياة الطفل. دي مش ورقة محافظات أصلية.</div>
+  <div class="blend">
+  <div class="blend-sec">Part 1 · Choose the correct answer</div>
+  <div class="qz" data-answer="1" data-star="g4mp-0">
+  <div class="q">The value of the digit 4 in 6,402,715 is ...</div><div class="opts"><button class="opt" data-v="0">4,000</button><button class="opt" data-v="1">400,000</button><button class="opt" data-v="2">4,000,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4mp-1">
+  <div class="q">5,897 rounded to the nearest thousand is ...</div><div class="opts"><button class="opt" data-v="0">5,000</button><button class="opt" data-v="1">5,900</button><button class="opt" data-v="2">6,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4mp-2">
+  <div class="q">Which number is prime?</div><div class="opts"><button class="opt" data-v="0">21</button><button class="opt" data-v="1">23</button><button class="opt" data-v="2">27</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4mp-3">
+  <div class="q">A rectangle is 12 cm long and 6 cm wide. Its perimeter is ...</div><div class="opts"><button class="opt" data-v="0">18 cm</button><button class="opt" data-v="1">36 cm</button><button class="opt" data-v="2">72 cm</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4mp-4">
+  <div class="q">2 kg 500 g = ... grams</div><div class="opts"><button class="opt" data-v="0">2,500</button><button class="opt" data-v="1">250</button><button class="opt" data-v="2">25,000</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4mp-5">
+  <div class="q">18 + 6 ÷ 2 = ...</div><div class="opts"><button class="opt" data-v="0">12</button><button class="opt" data-v="1">21</button><button class="opt" data-v="2">24</button></div><div class="fb"></div>
+</div>
+  <div class="blend-sec">Part 2 · Answer the following</div>
+  <div class="ex">
+    <div><b>1.</b> Write the number that is 1,000 more than 48,750. ____</div>
+    <div><b>2.</b> Write all the factors of 24. ____</div>
+    <div><b>3.</b> A square has a perimeter of 32 cm. Find its side length and its area.</div>
+  </div>
+  <details class="ansbox"><summary>شوف الإجابة</summary><div>1) 49,750 &nbsp;·&nbsp; 2) 1, 2, 3, 4, 6, 8, 12, 24 &nbsp;·&nbsp; 3) side = 32 ÷ 4 = 8 cm, area = 8 × 8 = 64 cm²</div></details>
+  <div class="blend-sec">Part 3 · Word problems</div>
+  <div class="ex">
+    <div><b>1.</b> A baker makes 24 trays of bread. Each tray holds 15 loaves. How many loaves does he make?</div>
+    <div><b>2.</b> Mariam buys 3 books for 45 pounds each. She pays with a 200-pound note. How much change does she get?</div>
+  </div>
+  <details class="ansbox"><summary>شوف الإجابة</summary><div>1) 24 × 15 = 360 loaves &nbsp;·&nbsp; 2) 3 × 45 = 135 pounds, change = 200 − 135 = 65 pounds</div></details>
+  <div class="tip">💡 النمط: اختيار من متعدد، وبعده أسئلة قصيرة، وفي الآخر مسائل كلامية. حلّ الجزء الأول وخد النجوم، وبعدين ناقش الباقي مع حد كبير.</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>📝 الامتحانات والمراجعة</h2>
+  <div class="sub">صفحة كاملة لكل وحدة، ومعاها امتحانات الشهور ونهاية الترم والمراجعة النهائية.</div>
+  <div class="examgrid"><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit1_PlaceValue.html"><div class="exem">1️⃣</div><div class="ext">Unit 1 · Place Value</div><div class="exs">شرح تفاعلي + أسئلة على القيمة المكانية والتقريب.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit2_Addition_Subtraction_Strategies.html"><div class="exem">➕</div><div class="ext">Unit 2 · Addition & Subtraction</div><div class="exs">خواص الجمع والحساب الذهني.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit3_Concepts_of_Measurement.html"><div class="exem">📏</div><div class="ext">Unit 3 · Measurement</div><div class="exs">الطول والكتلة والسعة والوقت.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit4_Area_and_Perimeter.html"><div class="exem">🔲</div><div class="ext">Unit 4 · Area & Perimeter</div><div class="exs">المحيط والمساحة والأشكال المركبة.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit5_Multiplication_Comparisons.html"><div class="exem">✖️</div><div class="ext">Unit 5 · Multiplication & Comparisons</div><div class="exs">المقارنة بالضرب.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit6_Factors_and_Multiples.html"><div class="exem">🔢</div><div class="ext">Unit 6 · Factors & Multiples</div><div class="exs">العوامل والأعداد الأولية.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit7_Multiplication_Division_Algorithms.html"><div class="exem">➗</div><div class="ext">Unit 7 · Multiplication & Division</div><div class="exs">استراتيجيات الضرب والقسمة.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Unit8_Order_of_Operations.html"><div class="exem">🧮</div><div class="ext">Unit 8 · Order of Operations</div><div class="exs">ترتيب العمليات والمسائل متعددة الخطوات.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Monthly_Exams_Math_PRIM4.html"><div class="exem">🗓️</div><div class="ext">امتحانات الشهور</div><div class="exs">امتحانات شهور مع الحل.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Final_Term_Exams_Math_PRIM4.html"><div class="exem">📝</div><div class="ext">امتحان نهاية الترم</div><div class="exs">امتحان كامل على الترم الأول مع الحل.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_Math_الرابع_الابتدائي/Final_Revision_Math_PRIM4.html"><div class="exem">⭐</div><div class="ext">المراجعة النهائية</div><div class="exs">مراجعة شاملة ليلة الامتحان.</div><div class="exg">افتح ←</div></a></div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' ، كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
