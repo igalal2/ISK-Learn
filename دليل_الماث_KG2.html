@@ -1,352 +1,227 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Math KG2: Comprehensive Curriculum (منهج الماث لرياض الأطفال)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #d97706;
-      --primary-dark: #92400e;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text: #0f172a;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Cairo', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding-bottom: 80px;
-    }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    
-    /* NAV STRIP */
-    .nav-bar {
-      background: rgba(255,255,255,0.98);
-      backdrop-filter: blur(10px);
-      border-bottom: 2px solid var(--border);
-      position: sticky; top: 0; z-index: 1000;
-      padding: 12px 20px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-    }
-    .nav-inner {
-      max-width: 1040px; margin: 0 auto;
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 10px;
-    }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn-nav {
-      text-decoration: none; padding: 6px 14px; border-radius: 20px;
-      font-size: 12.5px; font-weight: 800; transition: all 0.2s;
-    }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-
-    /* HERO HEADER */
-    .hero-box {
-      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
-      color: white;
-      border-radius: 24px;
-      padding: 35px 28px;
-      margin: 20px 0 30px;
-      box-shadow: var(--shadow);
-      position: relative;
-      overflow: hidden;
-    }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3);
-      padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800;
-      margin-bottom: 12px; backdrop-filter: blur(6px);
-    }
-    .hero-title { font-size: 26px; font-weight: 900; line-height: 1.3; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 820px; line-height: 1.6; }
-
-    /* CONTENT SECTIONS */
-    .content-card {
-      background: white;
-      border-radius: 20px;
-      border: 1.5px solid var(--border);
-      padding: 26px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow);
-      transition: all 0.25s ease;
-    }
-    .content-card:hover { border-color: var(--primary); }
-    .card-title {
-      font-size: 19px; font-weight: 900; color: var(--primary-dark);
-      display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
-      border-bottom: 2px solid #f1f5f9; padding-bottom: 10px;
-    }
-
-    /* EDUCATIONAL IMAGE BOX */
-    .edu-img-wrap {
-      background: #f8fafc;
-      border: 1.5px solid #cbd5e1;
-      border-radius: 16px;
-      overflow: hidden;
-      margin: 18px 0;
-      text-align: center;
-      transition: all 0.3s ease;
-    }
-    .edu-img-wrap:hover {
-      border-color: var(--primary);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-      transform: translateY(-2px);
-    }
-    .edu-img-wrap img {
-      max-width: 100%;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-      max-height: 480px;
-      object-fit: contain;
-    }
-    .edu-img-caption {
-      background: #ffffff;
-      padding: 10px 16px;
-      font-size: 13px;
-      font-weight: 800;
-      color: #334155;
-      border-top: 1px solid #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    /* VOCAB / INFO GRID */
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 14px;
-      margin: 16px 0;
-    }
-    .info-pill {
-      background: #f8fafc;
-      border: 1.5px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-      text-align: center;
-      transition: all 0.2s;
-    }
-    .info-pill:hover {
-      background: white;
-      border-color: var(--primary);
-      transform: translateY(-3px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.05);
-    }
-    .info-icon { font-size: 32px; margin-bottom: 6px; }
-    .info-title { font-size: 15px; font-weight: 900; color: #0f172a; margin-bottom: 2px; }
-    .info-desc { font-size: 12.5px; color: var(--text-muted); font-weight: 700; }
-
-    /* AUDIO BUTTON */
-    .audio-btn {
-      background: #fef3c7;
-      color: #b45309;
-      border: 1px solid #fde68a;
-      border-radius: 20px;
-      padding: 4px 12px;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 800;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      margin: 4px;
-      transition: all 0.2s;
-    }
-    .audio-btn:hover { background: #fde047; transform: scale(1.05); }
-
-    /* EXAM & MODEL ANSWER ACCORDION */
-    .exam-question {
-      background: #f8fafc;
-      border: 1.5px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      margin-bottom: 14px;
-    }
-    .q-head { font-size: 15px; font-weight: 900; color: #0f172a; margin-bottom: 10px; }
-    .q-options { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
-    .q-opt {
-      background: white; border: 1px solid #cbd5e1;
-      padding: 8px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
-      cursor: pointer; transition: 0.2s;
-    }
-    .q-opt:hover { background: #eff6ff; border-color: #93c5fd; }
-    .btn-reveal {
-      background: var(--primary);
-      color: white;
-      border: none;
-      padding: 6px 14px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 800;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 8px;
-    }
-    .btn-reveal:hover { opacity: 0.9; }
-    .model-answer {
-      display: none;
-      margin-top: 10px;
-      padding: 12px 16px;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      border-radius: 10px;
-      color: #065f46;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    @media (max-width: 768px) {
-      .hero-title { font-size: 21px; }
-      .info-grid { grid-template-columns: 1fr 1fr; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ماث KG2 · دروس تفاعلية · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Fredoka:wght@400;600;700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand">
-      <span>🎓</span>
-      <span>منظومة رياض الأطفال KG2 • Math</span>
-    </a>
-    <div class="nav-links">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="ملخصات_رياض_الأطفال_KG2/Index.html" class="btn-nav btn-portal">📋 فهرس رياض الأطفال KG2</a>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="cloud" style="top:42%;animation-duration:95s;animation-delay:-30s;font-size:40px">🎈</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_رياض_الأطفال_KG2.html">🧸 بوابة KG2</a>
+  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#be185d,#f472b6 60%,#fbcfe8)">
+  <div class="badge">Math KG2 · Ministry Book · ست فصول</div>
+  <h1>Math KG2 🧸</h1>
+  <p>ست فصول من كتاب الماث لرياض الأطفال، بنفس ترتيبه: العدّ من 1 لـ 5 والأشكال والمكان، الأرقام والمقارنة، من 6 لـ 10 والرسم البياني، التصنيف وتكوين 5، من 11 لـ 20، والطول والتقل والبيانات.
+  <span style="display:block;font-size:14px;opacity:.9;margin-top:6px">كل فصل فيه كلمات نسمعها، شرح بالعربي السهل، مثال محلول، وتدريب بالنجوم.</span></p>
+  <div class="mascot">🐣</div>
+</div>
+<div class="map"><a class="node" href="#ch1">ف 1</a><a class="node" href="#ch2">ف 2</a><a class="node" href="#ch3">ف 3</a><a class="node" href="#ch4">ف 4</a><a class="node" href="#ch5">ف 5</a><a class="node" href="#ch6">ف 6</a></div><div class="card blend-en" id="ch1">
+  <h2>🧩 الفصل 1 · Counting 1 to 5, Shapes &amp; Positions</h2>
+  <div class="sub">نعدّ من 1 لـ 5، ونعرف الأشكال (دايرة، مربع، مثلث) وفين الحاجة: فوق/تحت/قدام/ورا.</div>
+  <div class="chips"><button class="chip" data-say="one" data-lang="en-US">واحد = <span class="en">one</span> 🔊</button><button class="chip" data-say="two" data-lang="en-US">اتنين = <span class="en">two</span> 🔊</button><button class="chip" data-say="three" data-lang="en-US">تلاتة = <span class="en">three</span> 🔊</button><button class="chip" data-say="four" data-lang="en-US">أربعة = <span class="en">four</span> 🔊</button><button class="chip" data-say="five" data-lang="en-US">خمسة = <span class="en">five</span> 🔊</button><button class="chip" data-say="circle" data-lang="en-US">دايرة = <span class="en">circle</span> 🔊</button><button class="chip" data-say="square" data-lang="en-US">مربع = <span class="en">square</span> 🔊</button><button class="chip" data-say="triangle" data-lang="en-US">مثلث = <span class="en">triangle</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Count 1 to 5 and touch each thing once (book ch.1)</li><li>This is a circle, this is a square, this is a triangle: a triangle has 3 sides and 3 corners</li><li>Find the same: circle the two that are the same</li><li>Positions: above, below, in front of, behind</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>نعدّ بالصباع: كل حاجة نلمسها مرة واحدة.</li><li>المثلث عنده 3 أضلاع و3 أركان. المربع 4 أضلاع متساوية. الدايرة ملهاش أركان.</li><li>نلاقي الحاجات اللي زي بعض: نفس الشكل ونفس اللون.</li><li>فوق وتحت وقدام وورا: نقولها وإحنا واقفين جنب الطفل.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>Find the triangle</b><div>عندنا أشكال كتير، عايزين نلاقي المثلث ونعدّ ضلوعه.</div><div>Step 1: بص على كل شكل وعدّ ضلوعه.</div><div>Step 2: اللي عنده 3 ضلوع هو المثلث.</div><div>Step 3: عدّ الأركان: 3 أركان.</div><div>Step 4: لوّن المثلث باللون اللي تحبه.</div><div>الإجابة: المثلث عنده 3 أضلاع و3 أركان.</div></div>
+      <div class="try">🎯 جرّب بنفسك: هات 3 أقلام واعمل بيهم مثلث على الطرابيزة، وعدّ الضلوع بصوت عالي.</div>
     </div>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ Math KG2 • Chapters 1-6 • المعاصر كاملاً</div>
-    <h1 class="hero-title">Math KG2: Comprehensive Curriculum (منهج الماث لرياض الأطفال)</h1>
-    <p class="hero-sub">جميع فصول كتاب المعاصر ماث KG2 الستة بالشرح المصور والمسائل العملية ونماذج العد</p>
-  </div>
-
-<div class="content-card">
-  <div class="card-title"><span>🔢</span><span>Chapter 1: Counting 1 to 5, Shapes & Positions (الأرقام 1-5 والأشكال والمفاهيم)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch1_count_numbers_1_to_3.png" alt="Counting 1 to 3">
-    <div class="edu-img-caption"><span>📸</span><span>كتاب المعاصر ماث: عد الأرقام 1 و 2 و 3 ومطابقتها بالرسوم</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch1_shapes_circle_square_triangle.png" alt="Shapes">
-    <div class="edu-img-caption"><span>📸</span><span>الأشكال الهندسية: الدائرة (Circle)، المربع (Square)، المثلث (Triangle)</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch1_positions_above_below.png" alt="Positions Above and Below">
-    <div class="edu-img-caption"><span>📸</span><span>المفاهيم المكانية: Above (فوق / أعلى) • Below (تحت / أسفل)</span></div>
-  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="2" data-star="kg2m1-0">
+  <div class="q">🧠 How many sides does a triangle have?</div><div class="opts"><button class="opt" data-v="0">4</button><button class="opt" data-v="1">2</button><button class="opt" data-v="2">3</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m1-1">
+  <div class="q">🧠 Which one is round?</div><div class="opts"><button class="opt" data-v="0">triangle</button><button class="opt" data-v="1">circle</button><button class="opt" data-v="2">square</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m1-2">
+  <div class="q">🧠 Count: 🍎🍎🍎 — how many apples?</div><div class="opts"><button class="opt" data-v="0">2</button><button class="opt" data-v="1">3</button><button class="opt" data-v="2">4</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m1-3">
+  <div class="q">🧠 Where is the ball if it is under the chair?</div><div class="opts"><button class="opt" data-v="0">below</button><button class="opt" data-v="1">on</button><button class="opt" data-v="2">above</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m1-4">
+  <div class="q">🧠 Which shape has 4 equal sides?</div><div class="opts"><button class="opt" data-v="0">square</button><button class="opt" data-v="1">triangle</button><button class="opt" data-v="2">circle</button></div><div class="fb"></div>
 </div>
-
-<div class="content-card">
-  <div class="card-title"><span>📐</span><span>Chapter 2: Numbers 0 to 5, Number Words & Comparing (الأرقام والمقارنة)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch2_number_words_one_to_five.png" alt="Number words">
-    <div class="edu-img-caption"><span>📸</span><span>كتابة الأرقام بالكلمات: one, two, three, four, five</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch2_comparing_more_less_equal.png" alt="Comparing">
-    <div class="edu-img-caption"><span>📸</span><span>المقارنة: More (أكثر) • Less (أقل) • Equal (يساوي)</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch2_number_line_0_to_5.png" alt="Number line">
-    <div class="edu-img-caption"><span>📸</span><span>تمثيل الأعداد على خط الأعداد (Number Line)</span></div>
-  </div>
 </div>
-
-<div class="content-card">
-  <div class="card-title"><span>📊</span><span>Chapter 3: Numbers 6 to 10 & Picture Graphs (الأرقام 6-10 والرسم البياني)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch3_counting_6_to_10.png" alt="Counting 6 to 10">
-    <div class="edu-img-caption"><span>📸</span><span>كتاب المعاصر: عد وتمثيل الأعداد 6، 7، 8، 9، 10</span></div>
+</div><div class="card blend-en" id="ch2">
+  <h2>🧩 الفصل 2 · Numbers 0 to 5, Number Words &amp; Comparing</h2>
+  <div class="sub">الأرقام من 0 لـ 5، واسم كل رقم بالكلمات، ومين أكبر ومين أصغر.</div>
+  <div class="chips"><button class="chip" data-say="zero" data-lang="en-US">صفر = <span class="en">zero</span> 🔊</button><button class="chip" data-say="one" data-lang="en-US">واحد = <span class="en">one</span> 🔊</button><button class="chip" data-say="two" data-lang="en-US">اتنين = <span class="en">two</span> 🔊</button><button class="chip" data-say="three" data-lang="en-US">تلاتة = <span class="en">three</span> 🔊</button><button class="chip" data-say="more" data-lang="en-US">أكتر = <span class="en">more</span> 🔊</button><button class="chip" data-say="less" data-lang="en-US">أقل = <span class="en">less</span> 🔊</button><button class="chip" data-say="same" data-lang="en-US">زي بعض = <span class="en">same</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Zero means nothing at all: 0</li><li>Match the number to the word: 1 one, 2 two, 3 three, 4 four, 5 five</li><li>Compare two groups: more, less, or the same</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>الصفر معناها مفيش حاجة خالص.</li><li>كل رقم ليه اسم: 3 = three.</li><li>نقارن: الطبق اللي فيه تفاح أكتر، والطبق اللي فيه أقل، ولو نفس العدد نقول same.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>More or less?</b><div>طبق فيه 4 موزات وطبق فيه 2.</div><div>Step 1: عدّ الأول: 4.</div><div>Step 2: عدّ التاني: 2.</div><div>Step 3: 4 أكبر من 2، يعني الأول فيه more.</div><div>Step 4: الفرق بينهم 2.</div><div>الإجابة: الطبق الأول فيه more، والتاني less.</div></div>
+      <div class="try">🎯 جرّب بنفسك: حطّ 5 مكعبات في كوباية و2 في كوباية تانية، وقول مين more ومين less.</div>
+    </div>
   </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch3_picture_graph_fruits.png" alt="Picture graph">
-    <div class="edu-img-caption"><span>📸</span><span>الرسم البياني المصور للفاكهة: عد ومقارنة التفاح والموز والبرتقال</span></div>
-  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="2" data-star="kg2m2-0">
+  <div class="q">🧠 How many is this? ✋ (5 fingers)</div><div class="opts"><button class="opt" data-v="0">3</button><button class="opt" data-v="1">4</button><button class="opt" data-v="2">5</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m2-1">
+  <div class="q">🧠 Which number means nothing?</div><div class="opts"><button class="opt" data-v="0">0</button><button class="opt" data-v="1">1</button><button class="opt" data-v="2">2</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m2-2">
+  <div class="q">🧠 3 and 3 — is it the same?</div><div class="opts"><button class="opt" data-v="0">less</button><button class="opt" data-v="1">same</button><button class="opt" data-v="2">more</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m2-3">
+  <div class="q">🧠 Which group is less: 🍬🍬 or 🍬🍬🍬?</div><div class="opts"><button class="opt" data-v="0">same</button><button class="opt" data-v="1">🍬🍬</button><button class="opt" data-v="2">🍬🍬🍬</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m2-4">
+  <div class="q">🧠 The word for 4 is ...</div><div class="opts"><button class="opt" data-v="0">four</button><button class="opt" data-v="1">five</button><button class="opt" data-v="2">three</button></div><div class="fb"></div>
 </div>
-
-<div class="content-card">
-  <div class="card-title"><span>🧩</span><span>Chapter 4: Sorting & Number Bonds to 5 (التصنيف وتكوين العدد 5)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch4_sorting_attributes_color_size.png" alt="Sorting attributes">
-    <div class="edu-img-caption"><span>📸</span><span>تصنيف الأشياء حسب اللون والحجم والشكل</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch4_number_bonds_to_5.png" alt="Number bonds">
-    <div class="edu-img-caption"><span>📸</span><span>علاقات تكوين وتحليل العدد 5: (2+3 = 5, 4+1 = 5)</span></div>
-  </div>
 </div>
-
-<div class="content-card">
-  <div class="card-title"><span>🚀</span><span>Chapter 5: Numbers 11 to 20 (الأعداد 11-20 والعشرات)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch5_numbers_11_to_15.png" alt="Numbers 11-15">
-    <div class="edu-img-caption"><span>📸</span><span>كتاب المعاصر: 11 (10 and 1 more), 12, 13, 14, 15</span></div>
+</div><div class="card blend-en" id="ch3">
+  <h2>🧩 الفصل 3 · Numbers 6 to 10 &amp; Picture Graphs</h2>
+  <div class="sub">نعدّ من 6 لـ 10، ونعمل رسم بياني بالصور نشوف بيه مين أكتر.</div>
+  <div class="chips"><button class="chip" data-say="six" data-lang="en-US">ستة = <span class="en">six</span> 🔊</button><button class="chip" data-say="seven" data-lang="en-US">سبعة = <span class="en">seven</span> 🔊</button><button class="chip" data-say="eight" data-lang="en-US">تمانية = <span class="en">eight</span> 🔊</button><button class="chip" data-say="nine" data-lang="en-US">تسعة = <span class="en">nine</span> 🔊</button><button class="chip" data-say="ten" data-lang="en-US">عشرة = <span class="en">ten</span> 🔊</button><button class="chip" data-say="graph" data-lang="en-US">رسم بياني = <span class="en">graph</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Count 6 to 10 and write the numbers</li><li>Make a picture graph: one circle for each thing, from the bottom up</li><li>Read the graph: which row is the longest, which is the shortest</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>بعد 5 بييجي 6 و7 و8 و9 و10.</li><li>الرسم البياني: بنحط دايرة لكل حاجة من تحت لفوق.</li><li>الصف الطويل معناه أكتر، والقصير معناه أقل.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>Fruit graph</b><div>موز 4، تفاح 2، عنب 3.</div><div>Step 1: ارسم عمود لكل فاكهة.</div><div>Step 2: حطّ دايرة لكل واحدة من تحت.</div><div>Step 3: شوف الأطول: الموز.</div><div>Step 4: شوف الأقصر: التفاح.</div><div>الإجابة: الموز أكتر حاجة (4) والتفاح أقل حاجة (2).</div></div>
+      <div class="try">🎯 جرّب بنفسك: عدّ العرايس أو العربيات في أوضتك وارسم لكل نوع عمود دوائر.</div>
+    </div>
   </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch5_numbers_16_to_20.png" alt="Numbers 16-20">
-    <div class="edu-img-caption"><span>📸</span><span>الأعداد 16، 17، 18، 19، 20 (2 tens)</span></div>
-  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="0" data-star="kg2m3-0">
+  <div class="q">🧠 What comes after 7?</div><div class="opts"><button class="opt" data-v="0">8</button><button class="opt" data-v="1">6</button><button class="opt" data-v="2">9</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="kg2m3-1">
+  <div class="q">🧠 How many is 10?</div><div class="opts"><button class="opt" data-v="0">nine</button><button class="opt" data-v="1">eight</button><button class="opt" data-v="2">ten</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="kg2m3-2">
+  <div class="q">🧠 In a picture graph we draw circles starting from the ...</div><div class="opts"><button class="opt" data-v="0">middle</button><button class="opt" data-v="1">top</button><button class="opt" data-v="2">bottom</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m3-3">
+  <div class="q">🧠 🍌🍌🍌🍌 and 🍎🍎 — which has more?</div><div class="opts"><button class="opt" data-v="0">🍎</button><button class="opt" data-v="1">🍌</button><button class="opt" data-v="2">same</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m3-4">
+  <div class="q">🧠 Count to 10: which number is missing? 6,7,8,__,10</div><div class="opts"><button class="opt" data-v="0">9</button><button class="opt" data-v="1">5</button><button class="opt" data-v="2">11</button></div><div class="fb"></div>
 </div>
-
-<div class="content-card">
-  <div class="card-title"><span>⚖️</span><span>Chapter 6: Length, Weight & Data (الأطوال والأوزان)</span></div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch6_longer_shorter_measurement.png" alt="Length measurement">
-    <div class="edu-img-caption"><span>📸</span><span>مقارنة الأطوال: Longer (أطول) • Shorter (أقصر)</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_رياض_الأطفال_KG2/images/ch6_heavier_lighter_scales.png" alt="Weight measurement">
-    <div class="edu-img-caption"><span>📸</span><span>مقارنة الأوزان بالميزان: Heavier (أثقل) • Lighter (أخف)</span></div>
-  </div>
 </div>
-
+</div><div class="card blend-en" id="ch4">
+  <h2>🧩 الفصل 4 · Sorting &amp; Number Bonds to 5</h2>
+  <div class="sub">نصنّف الحاجات في مجموعات، ونكوّن الرقم 5 بأكتر من طريقة.</div>
+  <div class="chips"><button class="chip" data-say="sort" data-lang="en-US">نصنّف = <span class="en">sort</span> 🔊</button><button class="chip" data-say="same" data-lang="en-US">زي بعض = <span class="en">same</span> 🔊</button><button class="chip" data-say="different" data-lang="en-US">مختلف = <span class="en">different</span> 🔊</button><button class="chip" data-say="make five" data-lang="en-US">نكوّن 5 = <span class="en">make 5</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Sort things into groups: by colour, by shape, by size</li><li>Say why two things go together</li><li>Make 5 in two parts: 4+1, 3+2, 5+0</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>التصنيف: نحط الحاجات اللي زي بعض في مجموعة واحدة.</li><li>نقول السبب: الاتنين أحمر، أو الاتنين مدوّرين.</li><li>نكوّن 5: 4 و1، أو 3 و2، أو 5 و0.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>Make 5</b><div>عندنا 3 مكعبات، عايزين نكمل 5.</div><div>Step 1: عدّ اللي معاك: 3.</div><div>Step 2: عدّ لحد 5: 4، 5.</div><div>Step 3: اللي ناقص 2.</div><div>Step 4: 3 + 2 = 5.</div><div>الإجابة: نحتاج 2 عشان نكوّن 5.</div></div>
+      <div class="try">🎯 جرّب بنفسك: حطّ 4 ملاعق واطلب من طفلك يكمل 5، واسأله ناقص كام.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="2" data-star="kg2m4-0">
+  <div class="q">🧠 Make 5: 4 and ...?</div><div class="opts"><button class="opt" data-v="0">2</button><button class="opt" data-v="1">3</button><button class="opt" data-v="2">1</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m4-1">
+  <div class="q">🧠 Which group is sorted by colour?</div><div class="opts"><button class="opt" data-v="0">mixed</button><button class="opt" data-v="1">all red together</button><button class="opt" data-v="2">all big together</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m4-2">
+  <div class="q">🧠 3 and 2 make ...</div><div class="opts"><button class="opt" data-v="0">4</button><button class="opt" data-v="1">5</button><button class="opt" data-v="2">6</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m4-3">
+  <div class="q">🧠 Make 5: 0 and ...?</div><div class="opts"><button class="opt" data-v="0">5</button><button class="opt" data-v="1">3</button><button class="opt" data-v="2">4</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="kg2m4-4">
+  <div class="q">🧠 Two things that are the same are ...</div><div class="opts"><button class="opt" data-v="0">big</button><button class="opt" data-v="1">different</button><button class="opt" data-v="2">the same</button></div><div class="fb"></div>
 </div>
-
-<script>
-function speak(text, lang = 'ar-SA') {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang;
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else {
-    alert('خاصية النطق غير مدعومة في متصفحك.');
-  }
-}
-
-function toggleAnswer(id) {
-  const el = document.getElementById(id);
-  if (el.style.display === 'block') {
-    el.style.display = 'none';
-  } else {
-    el.style.display = 'block';
-  }
-}
-</script>
-
-    <!-- Shared Interactive Image Lightbox Engine -->
-    <script src="shared-lightbox.js"></script>
+</div>
+</div><div class="card blend-en" id="ch5">
+  <h2>🧩 الفصل 5 · Numbers 11 to 20</h2>
+  <div class="sub">الأعداد من 11 لـ 20: عشرة وكام واحد.</div>
+  <div class="chips"><button class="chip" data-say="eleven" data-lang="en-US">11 = <span class="en">eleven</span> 🔊</button><button class="chip" data-say="twelve" data-lang="en-US">12 = <span class="en">twelve</span> 🔊</button><button class="chip" data-say="thirteen" data-lang="en-US">13 = <span class="en">thirteen</span> 🔊</button><button class="chip" data-say="twenty" data-lang="en-US">20 = <span class="en">twenty</span> 🔊</button><button class="chip" data-say="ten" data-lang="en-US">10 = <span class="en">ten</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Count 11 to 20</li><li>Every number from 11 to 19 is 10 and some ones</li><li>Count a full ten first, then count the rest</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>بعد 10 بييجي 11 و12 و13 لحد 20.</li><li>كل رقم من 11 لـ 19 = عشرة + شوية آحاد.</li><li>نعدّ عشرة كاملة الأول، وبعدين نكمل العدّ.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>10 and 3</b><div>عندنا عشرة أقلام و3 أقلام.</div><div>Step 1: عدّ العشرة الأول.</div><div>Step 2: عدّ الـ 3 اللي بعدهم.</div><div>Step 3: 10 + 3 = 13.</div><div>Step 4: نكتب 13 ونقول thirteen.</div><div>الإجابة: 10 و3 = 13 (thirteen).</div></div>
+      <div class="try">🎯 جرّب بنفسك: عدّ 15 حاجة في البيت: عشرة مرة واحدة وبعدين الباقي.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="1" data-star="kg2m5-0">
+  <div class="q">🧠 10 and 1 make ...</div><div class="opts"><button class="opt" data-v="0">10</button><button class="opt" data-v="1">11</button><button class="opt" data-v="2">12</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m5-1">
+  <div class="q">🧠 What comes after 19?</div><div class="opts"><button class="opt" data-v="0">20</button><button class="opt" data-v="1">18</button><button class="opt" data-v="2">21</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m5-2">
+  <div class="q">🧠 Which is bigger: 13 or 16?</div><div class="opts"><button class="opt" data-v="0">16</button><button class="opt" data-v="1">same</button><button class="opt" data-v="2">13</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m5-3">
+  <div class="q">🧠 14 is ten and ...</div><div class="opts"><button class="opt" data-v="0">3</button><button class="opt" data-v="1">4</button><button class="opt" data-v="2">5</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m5-4">
+  <div class="q">🧠 Count: 11, 12, 13, __</div><div class="opts"><button class="opt" data-v="0">15</button><button class="opt" data-v="1">14</button><button class="opt" data-v="2">16</button></div><div class="fb"></div>
+</div>
+</div>
+</div><div class="card blend-en" id="ch6">
+  <h2>🧩 الفصل 6 · Length, Weight &amp; Data</h2>
+  <div class="sub">الطول والتقل والبيانات: مين أطول، مين أتقل، ونجمع المعلومة في جدول.</div>
+  <div class="chips"><button class="chip" data-say="long" data-lang="en-US">طويل = <span class="en">long</span> 🔊</button><button class="chip" data-say="short" data-lang="en-US">قصير = <span class="en">short</span> 🔊</button><button class="chip" data-say="heavy" data-lang="en-US">تقل = <span class="en">heavy</span> 🔊</button><button class="chip" data-say="light" data-lang="en-US">خفيف = <span class="en">light</span> 🔊</button><button class="chip" data-say="tall" data-lang="en-US">عالي = <span class="en">tall</span> 🔊</button></div>
+  <div class="blend blend-en">
+  <div class="blend-head">🧩 الفصل مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الفصل (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>Long and short: compare two things side by side</li><li>Heavy and light: hold them and feel, then check with a balance</li><li>Collect data: ask, count, and write the answer in a small table</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا (مش منقول من أي كتاب)</div>
+      <ul><li>الطول: نحط الحاجتين جنب بعض ونشوف مين أطول.</li><li>التقل: نشيلهم بإيدينا ونحس، وبعدين نأكد بالميزان.</li><li>البيانات: نسأل السؤال، نعدّ الإجابات، ونكتبها في جدول صغير.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">🧮 مثال محلول خطوة خطوة</div>
+      <div class="ex"><b>Which is longer?</b><div>قلم ومسمار.</div><div>Step 1: حطّهم جنب بعض على نفس الخط.</div><div>Step 2: شوف مين بيعدّي التاني.</div><div>Step 3: القلم أطول.</div><div>Step 4: المسمار أقصر.</div><div>الإجابة: القلم long والمسمار short.</div></div>
+      <div class="try">🎯 جرّب بنفسك: اسأل كل واحد في البيت بيحب إيه أكتر: موز ولا تفاح، واكتب النتيجة في جدول.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+<div class="qz" data-answer="1" data-star="kg2m6-0">
+  <div class="q">🧠 Which is usually longer?</div><div class="opts"><button class="opt" data-v="0">a pencil</button><button class="opt" data-v="1">a bus</button><button class="opt" data-v="2">a spoon</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m6-1">
+  <div class="q">🧠 A feather is ...</div><div class="opts"><button class="opt" data-v="0">light</button><button class="opt" data-v="1">long</button><button class="opt" data-v="2">heavy</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="kg2m6-2">
+  <div class="q">🧠 To compare two things&#x27; length we put them ...</div><div class="opts"><button class="opt" data-v="0">away</button><button class="opt" data-v="1">side by side</button><button class="opt" data-v="2">on the floor</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="kg2m6-3">
+  <div class="q">🧠 Which is heavier?</div><div class="opts"><button class="opt" data-v="0">a stone</button><button class="opt" data-v="1">a leaf</button><button class="opt" data-v="2">a paper</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="kg2m6-4">
+  <div class="q">🧠 Data means ...</div><div class="opts"><button class="opt" data-v="0">a colour</button><button class="opt" data-v="1">a game</button><button class="opt" data-v="2">information we collected</button></div><div class="fb"></div>
+</div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=1"></script>
 </body>
 </html>
