@@ -7,7 +7,7 @@
   window.iskHasStar = function (id) { return !!stars()[id]; };
   window.iskGiveStar = function (id) {
     const s = stars(); if (s[id]) return false; s[id] = 1; save(s);
-    document.querySelectorAll('[data-star="' + id + '"]').forEach(function (b) { b.classList.add('earned'); b.textContent = '⭐ تم!'; });
+    document.querySelectorAll('[data-star="' + id + '"]').forEach(function (b) { b.classList.add('earned'); if (b.tagName === 'BUTTON' && !b.classList.contains('opt')) b.textContent = '⭐ تم!'; });
     iskConfetti(28); iskSay('أحسنت! نجمة جديدة', 'ar-EG'); iskPaintJar(); return true;
   };
   window.iskPaintJar = function () {
@@ -123,7 +123,7 @@
       if (b.tagName === 'BUTTON' && !b.dataset.noauto) {
         b.addEventListener('click', function () { iskGiveStar(b.dataset.star); });
       }
-      if (iskHasStar(b.dataset.star)) { b.classList.add('earned'); if (b.tagName === 'BUTTON') b.textContent = '⭐ تم!'; }
+      if (iskHasStar(b.dataset.star)) { b.classList.add('earned'); if (b.tagName === 'BUTTON' && !b.classList.contains('opt')) b.textContent = '⭐ تم!'; }
     });
   });
 })();

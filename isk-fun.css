@@ -38,6 +38,7 @@ body{font-family:'Baloo Bhaijaan 2','Cairo',sans-serif;background:#eaf7ff;color:
 .opt.ok{background:#d1fadf;border-color:#12b76a}
 .opt.no{background:#fee4e2;border-color:#f04438}
 .fb{display:none;margin-top:10px;font-weight:900;font-size:14px}
+.qz.earned{border-color:#12b76a;border-style:solid;background:#f6fef9}
 .fb.show{display:block}.fb.ok{color:#067647}.fb.no{color:#b42318}
 .cgame .citems{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
 .citems button{font-size:40px;background:#fff;border:3px solid #ffe0a3;border-radius:20px;padding:8px 14px;cursor:pointer;transition:.15s}
