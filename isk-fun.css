@@ -89,3 +89,18 @@ footer{text-align:center;font-size:13px;color:#667085;padding:30px 0}
   .opt{flex:1 1 40%;min-width:0;padding:11px 12px}
   .card{padding:16px}
 }
+
+/* English-medium math: left-to-right content, Arabic only as a support line */
+.blend-en{direction:ltr}
+.blend-en .blend-head,.blend-en .blend-sec,.blend-en ul,.blend-en ol,.blend-en .ex,.blend-en .try,.blend-en .q,.blend-en .opts,.blend-en .sub,.blend-en h2,.blend-en .chips{direction:ltr;text-align:left}
+.blend-en .blend-head{text-align:center}
+.blend-en ul,.blend-en ol{padding:0 0 0 22px}
+.blend-en .sub{direction:rtl;text-align:right;font-size:14px;color:#667085;font-weight:700}
+.blend-en .chips{justify-content:flex-start}
+.blend-en .ex{text-align:left}
+.blend ol.blend-sess{list-style:none;padding-right:0}
+.blend-en ol.blend-sess{padding-left:0}
+.blend ol.blend-sess li{position:relative;padding-right:26px}
+.blend-en ol.blend-sess li{padding-right:0;padding-left:26px}
+.blend ol.blend-sess li::before{content:'▸';position:absolute;right:0;color:#d97706;font-weight:900}
+.blend-en ol.blend-sess li::before{content:'▸';left:0;right:auto}
