@@ -1,354 +1,385 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل العلوم الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #10b981;
-      --primary-dark: #065f46;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Science الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+</style>
 </head>
 <body>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
+  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#1e3a8a,#2563eb 60%,#93c5fd)">
+  <div class="badge">Science · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>Science الصف الرابع 🔬</h1>
+  <p>Eight chapters of the ministry science book, in order: nature and habitats, insects, plants, light, sound, wind, rubber and the soil of Egypt.
+  <span style="display:block;font-size:14px;opacity:.9;margin-top:6px">كل شابتر: الشرح بالإنجليزي، وترجمة صغيرة بالعربي للمصطلح، ومثال، وتدريب بالنجوم، وصفحة كاملة بأسئلة امتحانات المحافظات.</span></p>
+  <div class="mascot">🔬</div>
+</div>
+<div class="map"><a class="node" href="#u1">Chapters</a><a class="node" href="#c1">Ch 1</a><a class="node" href="#c2">Ch 2</a><a class="node" href="#c3">Ch 3</a><a class="node" href="#c4">Ch 4</a><a class="node" href="#c5">Ch 5</a><a class="node" href="#c6">Ch 6</a><a class="node" href="#c7">Ch 7</a><a class="node" href="#c8">Ch 8</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn">
 
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">🔬 بوابة الصف الرابع</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
-  </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج العلوم المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل العلوم التفاعلي الشامل (Science Primary 4)</h1>
-    <p class="hero-sub">الفصول الثمانية كاملة مع مسرح الفراشة المجسمة المتكلمة، الصور التوضيحية من كتاب المعاصر، وروابط الشرح التفاعلي والملخصات.</p>
-  </div>
-
-  <div class="unit-card" id="viewport3D">
-    <div class="unit-title"><span>🦋 مسرح الفراشة المجسمة المتكلمة (دورة الحياة التفاعلية)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:10px;">اسحب الفراشة لتدويرها، وشاهدها تخفق بجناحيها، ثم تنقل بين مراحل التحول الأربع واستمع لكل شخصية تحكي قصتها بصوتها!</p>
-    <div id="bf-stage" style="perspective:900px; background:linear-gradient(180deg,#e0f2fe,#f0fdf4); border:1.5px solid #cbd5e1; border-radius:18px; padding:18px; text-align:center; cursor:grab; user-select:none; touch-action:none;">
-      <div id="bf-rotor" style="display:inline-block; transform-style:preserve-3d; transition:transform 0.15s ease-out;">
-        <svg id="bf-svg" width="220" height="180" viewBox="0 0 220 180">
-          <g id="bf-wings">
-            <ellipse id="bf-wing-r" cx="70" cy="80" rx="58" ry="66" fill="#f59e0b" stroke="#b45309" stroke-width="3" opacity="0.95"/>
-            <ellipse id="bf-wing-l" cx="150" cy="80" rx="58" ry="66" fill="#fbbf24" stroke="#b45309" stroke-width="3" opacity="0.95"/>
-            <circle cx="60" cy="60" r="12" fill="#fff7ed"/>
-            <circle cx="160" cy="60" r="12" fill="#fff7ed"/>
-            <circle cx="66" cy="105" r="9" fill="#7c2d12"/>
-            <circle cx="154" cy="105" r="9" fill="#7c2d12"/>
-          </g>
-          <ellipse cx="110" cy="88" rx="12" ry="52" fill="#451a03"/>
-          <circle cx="110" cy="32" r="13" fill="#451a03"/>
-          <path d="M104 22 Q 92 4 84 6" stroke="#451a03" stroke-width="3" fill="none"/>
-          <path d="M116 22 Q 128 4 136 6" stroke="#451a03" stroke-width="3" fill="none"/>
-        </svg>
-      </div>
-      <div id="bf-shadow" style="width:120px; height:14px; margin:6px auto 0; background:radial-gradient(ellipse at center, rgba(15,23,42,0.25), transparent 70%); border-radius:50%;"></div>
-    </div>
-    <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:14px;">
-      <button class="btn-action btn-sec bf-stage-btn" data-stage="0" style="cursor:pointer; border:none;">🥚 البيضة</button>
-      <button class="btn-action btn-sec bf-stage-btn" data-stage="1" style="cursor:pointer; border:none;">🐛 اليرقة</button>
-      <button class="btn-action btn-sec bf-stage-btn" data-stage="2" style="cursor:pointer; border:none;">🛖 الشرنقة</button>
-      <button class="btn-action btn-sec bf-stage-btn" data-stage="3" style="cursor:pointer; border:none;">🦋 الفراشة</button>
-    </div>
-    <div style="background:#f8fafc; border:1.5px solid var(--border); border-radius:14px; padding:16px; margin-top:12px;">
-      <div id="bf-speaker" style="font-size:14px; font-weight:900; color:#065f46; margin-bottom:4px;">🦋 الفراشة لولو تحكي قصتها:</div>
-      <div id="bf-title" style="font-size:15px; font-weight:900; color:#0f172a; margin-bottom:6px;">المرحلة الأولى: أنا بيضة صغيرة (The Egg)</div>
-      <div id="bf-speech" style="font-size:13.5px; color:#334155;"></div>
-      <div class="unit-actions">
-        <button class="btn-action btn-main" style="cursor:pointer; border:none;" onclick="bfSpeak()">🔊 استمع للشخصية وهي تتكلم</button>
-        <button class="btn-action btn-sec" style="cursor:pointer;" onclick="if('speechSynthesis' in window) window.speechSynthesis.cancel();">⏹️ إيقاف الصوت</button>
-        <span id="bf-progress" style="font-size:12.5px; color:#065f46; font-weight:800; align-self:center;">مرحلة 1 من 4</span>
-      </div>
-    </div>
-  </div>
-
-<script>
-const bfStages = [
-  {icon:"🥚", speaker:"🦋 الفراشة لولو تحكي قصتها:", title:"المرحلة الأولى: أنا بيضة صغيرة (The Egg)", speech:"أهلاً بكم يا أصدقائي الشطار! أنا بيضة صغيرة جداً ولطيفة، وضعتني أمي الفراشة بعناية على ظهر ورقة شجرة خضراء طرية.. اختارت هذا المكان لتحميني من حرارة الشمس والرياح، ولأجد طعاماً لذيذاً فور أن أفقس!"},
-  {icon:"🐛", speaker:"🐛 اليرقة الشقية الجائعة:", title:"المرحلة الثانية: أنا يرقة شرهة (The Caterpillar)", speech:"يا هلا يا أبطال! لقد فقست البيضة وخرجت أنا.. يرقة صغيرة وجائعة جداً جداً! أنتم تنادونني الكاتربيلر! أقرمش أوراق الشجر اللذيذة طوال اليوم وأنمو بسرعة فائقة وأغير جلدي لأخزن طاقة هائلة لسحر التحول القادم!"},
-  {icon:"🛖", speaker:"🛖 الشرنقة الذهبية السحرية:", title:"المرحلة الثالثة: أنا في بيتي الحريري (Chrysalis)", speech:"ششش.. هدوء يا أصدقائي! أنا الآن داخل بيتي الحريري السحري (الشرنقة أو الكريزاليس)! أخلد للراحة بينما ينمو لي في الداخل أجنحة ملونة ساحرة وقرون استشعار وأرجل رشيقة في سحر التحول الكامل!"},
-  {icon:"🦋", speaker:"🦋 الفراشة البالغة الجميلة:", title:"المرحلة الرابعة: انظروا.. أصبحت فراشة محلقة! (Adult Butterfly)", speech:"وااااو! انظروا إليّ الآن! لقد خرجت أخيراً فراشة رائعة الجمال زاهية الألوان! أفرد جناحي في الهواء وأطير برقة بين الأزهار لأمتص الرحيق وألقح النباتات.. سبحان الخالق البديع!"}
-];
-let bfStage = 0, bfAngle = 0;
-function bfRender() {
-  const s = bfStages[bfStage];
-  document.getElementById('bf-speaker').textContent = s.speaker;
-  document.getElementById('bf-title').textContent = s.title;
-  document.getElementById('bf-speech').textContent = s.speech;
-  document.getElementById('bf-progress').textContent = 'مرحلة ' + (bfStage + 1) + ' من 4';
-  document.querySelectorAll('.bf-stage-btn').forEach(function(b, i) {
-    b.style.background = i === bfStage ? 'var(--primary)' : '#eff6ff';
-    b.style.color = i === bfStage ? 'white' : '#1e40af';
-  });
-  const icons = ["🥚","🐛","🛖","🦋"];
-  const svg = document.getElementById('bf-svg');
-  svg.style.display = bfStage === 3 ? 'inline-block' : 'none';
-  let iconEl = document.getElementById('bf-bigicon');
-  if (!iconEl) {
-    iconEl = document.createElement('div');
-    iconEl.id = 'bf-bigicon';
-    iconEl.style.cssText = 'font-size:110px; line-height:180px;';
-    svg.parentNode.appendChild(iconEl);
-  }
-  iconEl.style.display = bfStage === 3 ? 'none' : 'block';
-  iconEl.textContent = icons[bfStage];
-}
-function bfSpeak() { speak(bfStages[bfStage].speech, 'ar-SA'); }
-document.querySelectorAll('.bf-stage-btn').forEach(function(b) {
-  b.addEventListener('click', function() {
-    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-    bfStage = parseInt(b.dataset.stage, 10);
-    bfRender();
-  });
-});
-(function() {
-  const stage = document.getElementById('bf-stage');
-  const rotor = document.getElementById('bf-rotor');
-  let dragging = false, lastX = 0;
-  function apply() { rotor.style.transform = 'rotateY(' + bfAngle + 'deg)'; }
-  stage.addEventListener('pointerdown', function(e) { dragging = true; lastX = e.clientX; stage.setPointerCapture(e.pointerId); stage.style.cursor = 'grabbing'; });
-  stage.addEventListener('pointermove', function(e) { if (!dragging) return; bfAngle += (e.clientX - lastX) * 0.6; lastX = e.clientX; apply(); });
-  stage.addEventListener('pointerup', function() { dragging = false; stage.style.cursor = 'grab'; });
-  let t = 0;
-  setInterval(function() {
-    t += 0.25;
-    const flap = Math.sin(t) * 55;
-    const wR = document.getElementById('bf-wing-r');
-    const wL = document.getElementById('bf-wing-l');
-    if (wR && wL) {
-      wR.setAttribute('transform', 'translate(' + (flap * 0.4) + ',0) scale(' + (1 - Math.abs(flap) / 220) + ',1)');
-      wL.setAttribute('transform', 'translate(' + (-flap * 0.4) + ',0) scale(' + (1 - Math.abs(flap) / 220) + ',1)');
-    }
-  }, 40);
-})();
-bfRender();
-</script>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 1: Nature Around Us</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">التكيف السلوكي والتركيبي لدى ثعلب الفنك والجمل والدب القطبي.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch1_fennec_camel.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch1_living_organisms.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch1_scarab_beetle.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_1_Nature_in_Our_Surroundings.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_1_Nature_in_Our_Surroundings.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 2: Insects & Echolocation</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">دورة حياة الفراشة، صدى الصوت لدى الخفافيش، وحاسة السمع الفائقة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch2_metamorphosis.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch2_eggs_larvae.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch2_bat_echolocation.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_2_How_Insects_Grow.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_2_How_Insects_Grow.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 3: How Plants Grow</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">أجزاء النبات، الجذور، الأوراق، البناء الضوئي، وإنبات البذور.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch3_plant_parts.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch3_plant_germination.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch3_sunflower_seeds.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_3_How_Plants_Grow.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_3_How_Plants_Grow.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 4: Properties of Light</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طبيعة الضوء، الأجسام الشفافة والمعتمة، والرؤية الليلية وانعكاس الضوء.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch4_light_reflection.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch4_shadows_sun.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch4_pyramids_light_show.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_4_Properties_of_Light.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_4_Properties_of_Light.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 5: Properties of Sound</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 5</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">اهتزاز الأجسام، انتقال الصوت، ودرجة وشدة الصوت.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch5_sound_vibration.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch5_cup_telephone.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch5_volume_vibration.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_5_Properties_of_Sound.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_5_Properties_of_Sound.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 6: Force of Wind</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 6</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طاقة الرياح، توربينات توليد الكهرباء، والقوة والحركة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch6_sailboat.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch6_wind_car.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch6_sail_size.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_6_The_Force_of_Wind.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_6_The_Force_of_Wind.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 7: Force of Rubber</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 7</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طاقة الوضع المرونية في المطاط، قطار الملاهي، وتحولات الطاقة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch7_rubber_car.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch7_rubber_stretch.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch7_energy_rollercoaster.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_7_The_Force_of_Rubber.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_7_The_Force_of_Rubber.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Chapter 8: Soil & Collision Safety</span><span class="en" style="font-size:13px; color:var(--primary);">Ch 8</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">أنواع التربة في مصر، طاقة التصادم والسرعة ودور الوسادة الهوائية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch8_soil_types.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch8_soil_experiment.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_Science_الرابع_الابتدائي/images/ch8_car_crash_airbag.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_8_Soil_Water_and_Life_in_Egypt.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Chapter_8_Soil_Water_and_Life_in_Egypt.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_Science_الرابع_الابتدائي/Monthly_Exams_Science_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Final_Term_Exams_Science_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Final_Revision_Science_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_Science_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
+<div class="card" id="u1">
+  <h2>🔬 Science · Grade 4 · Term 1</h2>
+  <div class="sub">Eight chapters of the ministry science book, in the book's own order. Every chapter card below teaches the ideas, then the full chapter page has the illustrated explanation and the governorate exam bank.</div>
+  <div class="blend">
+  <div class="blend-head">🧩 كل الشابترات في مكان واحد <span class="src-tag">منهج الوزارة</span></div>
+  <div class="blend-sec">📚 Chapters (Term 1)</div>
+  <ol class="blend-sess"><li>Chapter 1: Nature in Our Surroundings — living things, habitats in Egypt, adaptation.</li><li>Chapter 2: How Insects Grow — complete metamorphosis, insect body parts.</li><li>Chapter 3: How Plants Grow — seeds, germination, plant parts and their jobs.</li><li>Chapter 4: Properties of Light — sources, straight lines, reflection, shadows.</li><li>Chapter 5: Properties of Sound — vibration, loudness, sound travels through objects.</li><li>Chapter 6: The Force of Wind — force is a push or pull, wind strength and sail size.</li><li>Chapter 7: The Force of Rubber — stretch and release, more bands = more force.</li><li>Chapter 8: Soil, Water and Life in Egypt — clay vs sandy soil, how Egyptians moved statues.</li></ol>
+  <div class="tip">💡 المذاكرة الصح: اقرأ الفكرة بالإنجليزي، افهمها بالعربي في السطر الصغير، وبعدين حل الأسئلة. كل شابتر فيه صفحة كاملة بالشرح المصور وأسئلة امتحانات المحافظات.</div>
   </div>
 </div>
+<div class="card" id="c1">
+  <h2>🌱 Chapter 1 · Nature in Our Surroundings</h2>
+  <div class="sub">الكائنات الحية والبيئات في مصر والتكيف. (Chapter 1)</div>
+  <div class="chips"><button class="chip" data-say="Living organisms" data-lang="en-US">Living organisms 🔊</button><button class="chip" data-say="Habitat" data-lang="en-US">Habitat 🔊</button><button class="chip" data-say="Adaptation" data-lang="en-US">Adaptation 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>Living organisms vs non-living things: living things eat, grow, breathe and move.</li><li>Using a magnifying glass: move the object or the lens until it is clear.</li><li>Habitats in Egypt: the Nile valley and farmlands, and the desert.</li><li>Adaptation: body parts or behaviour that help a living thing survive.</li><li>Wonder of nature: the scarab beetle finds its way by the stars.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p><b>A living organism</b> (الكائن الحي) is something that eats, grows, breathes and moves by itself: humans, animals and plants. A rock, water and sand are <b>non-living</b> (غير حية) even if they move when we push them.</p><p><b>A habitat</b> (الموطن) is the natural place where an organism lives and finds food, water and shelter. In Egypt the two big habitats are the <b>Nile valley and farmlands</b> (حوض النيل والأراضي الزراعية) and the <b>desert</b> (الصحراء).</p><p><b>Adaptation</b> (التكيف) means the body parts or behaviour that help an organism survive in its environment. In the desert:</p><ul><li><b>Fennec fox</b> (ثعلب الفنك): sandy fur for camouflage, huge ears to lose heat and hear insects, burrows to escape the hot day.</li><li><b>Camel</b> (الجمل): a hump that stores fat for energy and water, wide padded feet so it does not sink in the sand, long eyelashes against sandstorms.</li><li><b>Acacia tree</b> (شجرة السنط): taproots reaching about 35 m for underground water, tiny leaves and sharp thorns to save water and stop animals eating it.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example 🦊</b><div>Why does the fennec fox have huge ears? Big ears let heat leave the body, so the fox cools down in a very hot place, and they also pick up the small sounds of insects.</div><div>That is adaptation: the ear shape is a body part that helps it survive.</div></div>
+      <div class="try">🎯 Look at the two habitats and name one animal and one plant that live in each.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="1" data-star="g4sc1-0">
+  <div class="q">Which of these is a living organism?</div><div class="opts"><button class="opt" data-v="0">A rock</button><button class="opt" data-v="1">An acacia tree</button><button class="opt" data-v="2">Sand</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc1-1">
+  <div class="q">The fennec fox's large ears help it to ...</div><div class="opts"><button class="opt" data-v="0">cool its body</button><button class="opt" data-v="1">fly</button><button class="opt" data-v="2">store food</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc1-2">
+  <div class="q">Camels store fat in their ...</div><div class="opts"><button class="opt" data-v="0">feet</button><button class="opt" data-v="1">hump</button><button class="opt" data-v="2">eyes</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc1-3">
+  <div class="q">A habitat is the place where a living thing finds ...</div><div class="opts"><button class="opt" data-v="0">food, water and shelter</button><button class="opt" data-v="1">only water</button><button class="opt" data-v="2">only other animals</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c2">
+  <h2>🦋 Chapter 2 · How Insects Grow</h2>
+  <div class="sub">التحول الكامل وتركيب جسم الحشرة. (Chapter 2)</div>
+  <div class="chips"><button class="chip" data-say="Metamorphosis" data-lang="en-US">Metamorphosis 🔊</button><button class="chip" data-say="Larva" data-lang="en-US">Larva 🔊</button><button class="chip" data-say="Thorax" data-lang="en-US">Thorax 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>The egg is laid on a leaf.</li><li>The larva (caterpillar) eats leaves and grows bigger.</li><li>The pupa rests inside the chrysalis while the body rebuilds.</li><li>The adult insect has wings and can lay eggs.</li><li>The adult insect body has three parts: head, thorax, abdomen.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p>Butterflies, bees and beetles grow by <b>complete metamorphosis</b> (التحول الكامل): four stages in a fixed order — <b>egg</b> (بيضة), <b>larva</b> (يرقة), <b>pupa</b> (عذراء/خادرة), <b>adult</b> (حشرة بالغة).</p><p>The <b>larva</b> has no wings. Its one job is to eat and grow. Inside the <b>pupa</b> the old body breaks down and is rebuilt into wings, long legs and antennae.</p><p>Every adult insect has <b>3 body parts</b>: the <b>head</b> (رأس) with 2 antennae and 2 compound eyes, the <b>thorax</b> (صدر) where all 6 legs and 4 wings are attached, and the <b>abdomen</b> (بطن) for digestion, breathing and laying eggs.</p><p>Remember: an insect always has <b>6 legs</b> and they are all attached to the <b>thorax</b>. A spider has 8 legs, so a spider is <b>not</b> an insect.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example 🐛</b><div>Put the stages in order: adult, egg, pupa, larva.</div><div>Correct order: 1 egg → 2 larva → 3 pupa → 4 adult. The order never changes.</div></div>
+      <div class="try">🎯 Draw an insect and label head, thorax, abdomen, 6 legs, 4 wings, 2 antennae.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="1" data-star="g4sc2-0">
+  <div class="q">How many legs does an adult insect have?</div><div class="opts"><button class="opt" data-v="0">4</button><button class="opt" data-v="1">6</button><button class="opt" data-v="2">8</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4sc2-1">
+  <div class="q">The legs and wings of an insect are attached to the ...</div><div class="opts"><button class="opt" data-v="0">head</button><button class="opt" data-v="1">abdomen</button><button class="opt" data-v="2">thorax</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc2-2">
+  <div class="q">The stage that rests inside the chrysalis is the ...</div><div class="opts"><button class="opt" data-v="0">larva</button><button class="opt" data-v="1">pupa</button><button class="opt" data-v="2">adult</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc2-3">
+  <div class="q">Why is a spider not an insect?</div><div class="opts"><button class="opt" data-v="0">It has 8 legs</button><button class="opt" data-v="1">It has no eyes</button><button class="opt" data-v="2">It cannot move</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c3">
+  <h2>🌿 Chapter 3 · How Plants Grow</h2>
+  <div class="sub">البذرة والإنبات وأجزاء النبات. (Chapter 3)</div>
+  <div class="chips"><button class="chip" data-say="Germination" data-lang="en-US">Germination 🔊</button><button class="chip" data-say="Roots" data-lang="en-US">Roots 🔊</button><button class="chip" data-say="Leaves" data-lang="en-US">Leaves 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>Seeds come in different shapes, colours and sizes.</li><li>Steps of sowing: put the seed in soil, cover it, then water the soil at once.</li><li>Germination: the root comes out first, then the green sprout.</li><li>The plant grows in a fixed order: seed → sprout → stems and leaves → buds → flower → fruit → new seeds.</li><li>Plant parts and their jobs: roots, stem, leaves, flower.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p>Most plants start life from a <b>seed</b> (بذرة). When we sow a seed we cover it with soil and <b>water it at once</b>, because water starts <b>germination</b> (الإنبات).</p><p>The order of growth is fixed: <b>seed → sprout → stems and leaves → buds → flower → fruit → new seeds</b>. It never jumps a step.</p><ul><li><b>Roots</b> (الجذور): under the ground, absorb water and minerals, and fix the plant in the soil.</li><li><b>Stem</b> (الساق): carries water from the roots up to the leaves.</li><li><b>Leaves</b> (الأوراق): flat and wide to catch sunlight and make food for the whole plant.</li><li><b>Flower</b> (الزهرة): makes the seeds for the next plant.</li></ul>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Give reasons ⚖️</b><div>Why do roots spread deep into the soil? To reach more water and hold the plant firmly.</div><div>Why are leaves flat and wide? A wide surface catches more sunlight, so the plant makes more food.</div></div>
+      <div class="try">🎯 Grow a bean on wet cotton for a week and write what you see each day.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="1" data-star="g4sc3-0">
+  <div class="q">The first part to come out of a germinating seed is the ...</div><div class="opts"><button class="opt" data-v="0">leaf</button><button class="opt" data-v="1">root</button><button class="opt" data-v="2">flower</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4sc3-1">
+  <div class="q">The plant part that catches sunlight and makes food is the ...</div><div class="opts"><button class="opt" data-v="0">root</button><button class="opt" data-v="1">stem</button><button class="opt" data-v="2">leaf</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc3-2">
+  <div class="q">Which comes first?</div><div class="opts"><button class="opt" data-v="0">Flower</button><button class="opt" data-v="1">Bud</button><button class="opt" data-v="2">Fruit</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc3-3">
+  <div class="q">The part that carries water from the roots to the leaves is the ...</div><div class="opts"><button class="opt" data-v="0">stem</button><button class="opt" data-v="1">flower</button><button class="opt" data-v="2">seed</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c4">
+  <h2>💡 Chapter 4 · Properties of Light</h2>
+  <div class="sub">مصادر الضوء والانعكاس والظلال. (Chapter 4)</div>
+  <div class="chips"><button class="chip" data-say="Light source" data-lang="en-US">Light source 🔊</button><button class="chip" data-say="Reflection" data-lang="en-US">Reflection 🔊</button><button class="chip" data-say="Shadow" data-lang="en-US">Shadow 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>Light sources are objects that emit their own light: the Sun, lamps, flashlights, fire.</li><li>The Moon is not a light source; it reflects sunlight.</li><li>Light travels in straight lines.</li><li>Reflection: light bounces back from a smooth surface like a mirror.</li><li>Shadows form behind an opaque object, and they change during the day.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p>A <b>light source</b> (مصدر ضوء) makes its own light: the Sun, a lamp, a flashlight, fire. The <b>Moon is not a light source</b> — it only reflects the light of the Sun.</p><p>Light travels in <b>straight lines</b> (خطوط مستقيمة). When it hits a smooth surface like a mirror it <b>bounces back</b>: that is <b>reflection</b> (الانعكاس).</p><p>An <b>opaque</b> object blocks light, so a dark <b>shadow</b> (ظل) forms behind it. Two golden rules: the shadow is always on the side <b>opposite</b> the Sun, and at noon the shadow is the <b>shortest</b>.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example ☀️</b><div>At 9 am the Sun is in the east, so your shadow points west and it is long.</div><div>At noon the Sun is high, so the shadow is short. At 3 pm the shadow is long again, pointing the other way.</div></div>
+      <div class="try">🎯 Make a sundial on the balcony: mark the shadow at 9, 12 and 3 and see how it moves.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="2" data-star="g4sc4-0">
+  <div class="q">Which one is NOT a light source?</div><div class="opts"><button class="opt" data-v="0">The Sun</button><button class="opt" data-v="1">A lamp</button><button class="opt" data-v="2">The Moon</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc4-1">
+  <div class="q">Light travels in ...</div><div class="opts"><button class="opt" data-v="0">curved lines</button><button class="opt" data-v="1">straight lines</button><button class="opt" data-v="2">circles</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc4-2">
+  <div class="q">When the Sun is in the east, the shadow points to the ...</div><div class="opts"><button class="opt" data-v="0">east</button><button class="opt" data-v="1">west</button><button class="opt" data-v="2">north</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc4-3">
+  <div class="q">At noon, the shadow of an object is ...</div><div class="opts"><button class="opt" data-v="0">longest</button><button class="opt" data-v="1">shortest</button><button class="opt" data-v="2">the same all day</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c5">
+  <h2>🔊 Chapter 5 · Properties of Sound</h2>
+  <div class="sub">الاهتزاز وشدّة الصوت. (Chapter 5)</div>
+  <div class="chips"><button class="chip" data-say="Vibration" data-lang="en-US">Vibration 🔊</button><button class="chip" data-say="Loud sound" data-lang="en-US">Loud sound 🔊</button><button class="chip" data-say="String telephone" data-lang="en-US">String telephone 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>Sound is made when an object vibrates.</li><li>When the vibration stops, the sound stops.</li><li>The loudness of a sound depends on the amount of vibration.</li><li>Sound travels through solids, liquids and gases.</li><li>The paper cup and string telephone works when the string is tight.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p><b>Vibration</b> (الاهتزاز) is a very fast back-and-forth movement. Every sound starts with a vibration: a guitar string, a drum skin, your vocal cords.</p><p>Touch the vibrating string and the vibration stops, so the <b>sound stops</b>. A stronger hit makes a bigger vibration, so the sound is <b>louder</b>; a gentle hit makes a smaller vibration, so the sound is <b>softer</b>.</p><p>Sound travels through objects: a <b>string telephone</b> (هاتف الأكواب والخيط) carries the vibration along the string to the other cup, and it only works well when the string is <b>pulled tight</b>.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example 🥁</b><div>Hit a drum hard: big vibration, loud sound. Hit it gently: small vibration, soft sound.</div><div>Put your hand on the drum skin and the sound stops at once, because the vibration stopped.</div></div>
+      <div class="try">🎯 Make a string telephone with two cups and a thread, and try it loose and tight.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="0" data-star="g4sc5-0">
+  <div class="q">Sound is produced when an object ...</div><div class="opts"><button class="opt" data-v="0">vibrates</button><button class="opt" data-v="1">cools down</button><button class="opt" data-v="2">gets wet</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc5-1">
+  <div class="q">When the vibration of an object stops, the sound ...</div><div class="opts"><button class="opt" data-v="0">gets louder</button><button class="opt" data-v="1">stops</button><button class="opt" data-v="2">continues forever</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4sc5-2">
+  <div class="q">A string telephone works best when the string is ...</div><div class="opts"><button class="opt" data-v="0">loose</button><button class="opt" data-v="1">wet</button><button class="opt" data-v="2">tight</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc5-3">
+  <div class="q">Hitting a drum strongly produces a sound that is ...</div><div class="opts"><button class="opt" data-v="0">softer</button><button class="opt" data-v="1">louder</button><button class="opt" data-v="2">the same</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c6">
+  <h2>🌬️ Chapter 6 · The Force of Wind</h2>
+  <div class="sub">القوة دفع أو سحب، وقوة الرياح. (Chapter 6)</div>
+  <div class="chips"><button class="chip" data-say="Force" data-lang="en-US">Force 🔊</button><button class="chip" data-say="Push" data-lang="en-US">Push 🔊</button><button class="chip" data-say="Pull" data-lang="en-US">Pull 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>A force is a push or a pull.</li><li>A force can move an object, stop it, or change its direction.</li><li>Wind is moving air, and it can push a wind car.</li><li>Stronger wind makes the car travel farther.</li><li>A larger sail catches more wind, so the car travels farther.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p>A <b>force</b> (القوة) is a <b>push</b> (دفع) or a <b>pull</b> (سحب) that can move an object, stop it or change its direction.</p><p><b>Wind</b> is moving air, and it is a force: it pushes the sail of a wind car. Two golden rules from the experiment: <b>stronger wind = greater distance</b>, and <b>larger sail = greater distance</b>.</p><p>The control matters: when we compare sail sizes we keep the wind the same, so only one thing changes.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example 🚗</b><div>Same fan speed, small sail: the car goes a short distance. Same fan speed, big sail: the car goes much farther.</div><div>Only the sail changed, so the sail size is what made the difference.</div></div>
+      <div class="try">🎯 Race two paper sail cars with a small and a big sail and measure the distance.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="0" data-star="g4sc6-0">
+  <div class="q">A force is a ...</div><div class="opts"><button class="opt" data-v="0">push or pull</button><button class="opt" data-v="1">colour</button><button class="opt" data-v="2">sound</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc6-1">
+  <div class="q">When the wind becomes stronger, the wind car travels ...</div><div class="opts"><button class="opt" data-v="0">a shorter distance</button><button class="opt" data-v="1">a greater distance</button><button class="opt" data-v="2">the same distance</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g4sc6-2">
+  <div class="q">A larger sail catches ...</div><div class="opts"><button class="opt" data-v="0">less wind</button><button class="opt" data-v="1">no wind</button><button class="opt" data-v="2">more wind</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc6-3">
+  <div class="q">Which is a pull?</div><div class="opts"><button class="opt" data-v="0">Pushing a door open</button><button class="opt" data-v="1">Dragging a bag behind you</button><button class="opt" data-v="2">Squeezing a sponge</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c7">
+  <h2>🪀 Chapter 7 · The Force of Rubber</h2>
+  <div class="sub">قوة الشريط المطاطي. (Chapter 7)</div>
+  <div class="chips"><button class="chip" data-say="Rubber band" data-lang="en-US">Rubber band 🔊</button><button class="chip" data-say="Stretch" data-lang="en-US">Stretch 🔊</button><button class="chip" data-say="Release" data-lang="en-US">Release 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>A rubber band always tries to return to its original shape.</li><li>When it is released, it pulls the car forward.</li><li>The more you stretch it, the farther the car travels.</li><li>More rubber bands together give a stronger force.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p>A <b>rubber band</b> (شريط مطاطي) has a special property: when it is stretched it always tries to go back to its <b>original shape</b> (شكله الأصلي).</p><p>When you <b>release</b> it, that pull becomes a force that moves the car. <b>More stretch = greater distance</b>, and <b>two bands = double force</b>, so the car goes faster and farther.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Example 🚀</b><div>Stretch the band 5 cm: short distance. Stretch it 10 cm: much longer distance.</div><div>Add a second band: the force doubles and the car shoots off like a rocket.</div></div>
+      <div class="try">🎯 Try your rubber band car with one band, then two, and record the distances.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="1" data-star="g4sc7-0">
+  <div class="q">A stretched rubber band always tries to ...</div><div class="opts"><button class="opt" data-v="0">stay stretched</button><button class="opt" data-v="1">return to its original shape</button><button class="opt" data-v="2">break</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc7-1">
+  <div class="q">The longer you stretch the rubber band, the ... the car travels.</div><div class="opts"><button class="opt" data-v="0">shorter</button><button class="opt" data-v="1">farther</button><button class="opt" data-v="2">slower</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc7-2">
+  <div class="q">Using two rubber bands instead of one makes the force ...</div><div class="opts"><button class="opt" data-v="0">stronger</button><button class="opt" data-v="1">weaker</button><button class="opt" data-v="2">the same</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="c8">
+  <h2>🏺 Chapter 8 · Soil, Water and Life in Egypt</h2>
+  <div class="sub">التربة والمياه وعبقرية المصري القديم. (Chapter 8)</div>
+  <div class="chips"><button class="chip" data-say="Clay soil" data-lang="en-US">Clay soil 🔊</button><button class="chip" data-say="Sandy soil" data-lang="en-US">Sandy soil 🔊</button><button class="chip" data-say="Friction" data-lang="en-US">Friction 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 Chapter built from the ministry book + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 What the chapter covers (book order)</div>
+  <ol class="blend-sess"><li>Clay soil vs sandy soil: grain size and how fast water passes through.</li><li>Desert sand and Nile mud are different kinds of soil.</li><li>How the ancient Egyptians moved giant statues on a wooden sledge.</li><li>Combining forces: many workers pulling in the same direction.</li><li>Pouring water on the sand lowers friction.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ Explanation in our own words</div>
+      <p><b>Clay soil</b> (تربة طينية) has very small grains, so water passes through it <b>slowly</b>. <b>Sandy soil</b> (تربة رملية) has large grains, so water passes through it <b>fast</b>. In Egypt the desert is sandy and the Nile valley is rich clay mud.</p><p>To move giant statues the ancient Egyptians used a <b>wooden sledge</b> (مزلاجة خشبية) with curved front runners, many workers <b>pulling in the same direction</b> to combine their forces, and they <b>poured water on the sand</b>. Wet sand sticks together and becomes smoother, so <b>friction</b> (الاحتكاك) drops and the sledge slides easily.</p><p>That last idea is the most asked <b>give reasons</b> question in the exams.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 Example &amp; practice</div>
+      <div class="ex"><b>Give reasons ⚖️</b><div>Why did the workers pour water on the sand in front of the sledge?</div><div>Water makes the sand grains stick together and the surface smoother, so friction is less and the sledge moves with less force.</div></div>
+      <div class="try">🎯 Drag a box over dry sand and then over wet sand, and compare how hard you pull.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 Play &amp; learn</div>
+  <div class="qz" data-answer="1" data-star="g4sc8-0">
+  <div class="q">Water passes through sandy soil ...</div><div class="opts"><button class="opt" data-v="0">slowly</button><button class="opt" data-v="1">fast</button><button class="opt" data-v="2">not at all</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc8-1">
+  <div class="q">Pouring water on the sand before pulling the sledge ...</div><div class="opts"><button class="opt" data-v="0">increases friction</button><button class="opt" data-v="1">reduces friction</button><button class="opt" data-v="2">changes nothing</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sc8-2">
+  <div class="q">Many workers pulling in the same direction is called ...</div><div class="opts"><button class="opt" data-v="0">combining forces</button><button class="opt" data-v="1">reflection</button><button class="opt" data-v="2">germination</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sc8-3">
+  <div class="q">Clay soil has ...</div><div class="opts"><button class="opt" data-v="0">large grains</button><button class="opt" data-v="1">very small grains</button><button class="opt" data-v="2">no grains</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+</div>
 
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="tabpane" id="pane-assess">
+<div class="card">
+  <h2>🎯 Quick assessment · Term 1</h2>
+  <div class="sub">Twelve questions across the eight chapters. Answer them all, then check your score.</div>
+  <div class="blend">
+    <div class="blend-sec">📝 Answer, then press the button</div>
+    <div class="qz" data-answer="0" data-star="g4sca-0">
+  <div class="q">A living organism ...</div><div class="opts"><button class="opt" data-v="0">eats, grows and breathes</button><button class="opt" data-v="1">never moves</button><button class="opt" data-v="2">is always a rock</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sca-1">
+  <div class="q">Adaptation means ...</div><div class="opts"><button class="opt" data-v="0">body parts or behaviour that help survival</button><button class="opt" data-v="1">moving to another country</button><button class="opt" data-v="2">eating a lot</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-2">
+  <div class="q">The order of complete metamorphosis is ...</div><div class="opts"><button class="opt" data-v="0">egg, pupa, larva, adult</button><button class="opt" data-v="1">egg, larva, pupa, adult</button><button class="opt" data-v="2">larva, egg, adult, pupa</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-3">
+  <div class="q">All insect legs are attached to the ...</div><div class="opts"><button class="opt" data-v="0">head</button><button class="opt" data-v="1">thorax</button><button class="opt" data-v="2">abdomen</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-4">
+  <div class="q">The plant part that absorbs water is the ...</div><div class="opts"><button class="opt" data-v="0">leaf</button><button class="opt" data-v="1">root</button><button class="opt" data-v="2">flower</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-5">
+  <div class="q">The Moon is not a light source because ...</div><div class="opts"><button class="opt" data-v="0">it is cold</button><button class="opt" data-v="1">it reflects sunlight</button><button class="opt" data-v="2">it is small</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-6">
+  <div class="q">At noon the shadow is ...</div><div class="opts"><button class="opt" data-v="0">longest</button><button class="opt" data-v="1">shortest</button><button class="opt" data-v="2">gone forever</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sca-7">
+  <div class="q">Sound is produced by ...</div><div class="opts"><button class="opt" data-v="0">vibration</button><button class="opt" data-v="1">reflection</button><button class="opt" data-v="2">friction</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sca-8">
+  <div class="q">A string telephone works when the string is ...</div><div class="opts"><button class="opt" data-v="0">tight</button><button class="opt" data-v="1">loose</button><button class="opt" data-v="2">cut</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sca-9">
+  <div class="q">A force is a ...</div><div class="opts"><button class="opt" data-v="0">push or pull</button><button class="opt" data-v="1">light source</button><button class="opt" data-v="2">habitat</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g4sca-10">
+  <div class="q">With a stronger wind the wind car travels ...</div><div class="opts"><button class="opt" data-v="0">less</button><button class="opt" data-v="1">more</button><button class="opt" data-v="2">the same</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g4sca-11">
+  <div class="q">Watering the sand in front of the sledge makes friction ...</div><div class="opts"><button class="opt" data-v="0">less</button><button class="opt" data-v="1">more</button><button class="opt" data-v="2">the same</button></div><div class="fb"></div>
+</div>
+    <div style="text-align:center;margin-top:16px"><button id="scoreBtn" class="tabbtn on" style="font-size:16px;padding:12px 26px">شوف نتيجتي ✅</button></div>
+    <div id="scoreBox" style="display:none;margin-top:14px;text-align:center;font-weight:900;font-size:18px;color:#065f46;background:#ecfdf5;border-radius:16px;padding:16px"></div>
+  </div>
+</div>
+</div>
+
+<div class="tabpane" id="pane-exams">
+<div class="card">
+  <h2>📝 الامتحانات والمراجعة</h2>
+  <div class="sub">كل شابتر ليه صفحة كاملة فيها الشرح المصور وبنك أسئلة امتحانات المحافظات بالإجابات، وفي الآخر المراجعة النهائية.</div>
+  <div class="examgrid"><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_1_Nature_in_Our_Surroundings.html"><div class="exem">🌱</div><div class="ext">Chapter 1 · Nature in Our Surroundings</div><div class="exs">الشرح المصور + بنك أسئلة امتحانات المحافظات.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_2_How_Insects_Grow.html"><div class="exem">🦋</div><div class="ext">Chapter 2 · How Insects Grow</div><div class="exs">التحول الكامل وتركيب جسم الحشرة.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_3_How_Plants_Grow.html"><div class="exem">🌿</div><div class="ext">Chapter 3 · How Plants Grow</div><div class="exs">البذرة والإنبات وأجزاء النبات.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_4_Properties_of_Light.html"><div class="exem">💡</div><div class="ext">Chapter 4 · Properties of Light</div><div class="exs">مصادر الضوء والانعكاس والظلال.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_5_Properties_of_Sound.html"><div class="exem">🔊</div><div class="ext">Chapter 5 · Properties of Sound</div><div class="exs">الاهتزاز وشدّة الصوت.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_6_The_Force_of_Wind.html"><div class="exem">🌬️</div><div class="ext">Chapter 6 · The Force of Wind</div><div class="exs">القوة وقوة الرياح.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_7_The_Force_of_Rubber.html"><div class="exem">🪀</div><div class="ext">Chapter 7 · The Force of Rubber</div><div class="exs">قوة الشريط المطاطي.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Chapter_8_Soil_Water_and_Life_in_Egypt.html"><div class="exem">🏺</div><div class="ext">Chapter 8 · Soil, Water and Life in Egypt</div><div class="exs">التربة والمياه ونقل التماثيل.</div><div class="exg">Open ←</div></a><a class="examcard" href="ملخصات_Science_الرابع_الابتدائي/Final_Revision_Science_PRIM4.html"><div class="exem">⭐</div><div class="ext">المراجعة النهائية · Final Revision</div><div class="exs">مراجعة سريعة قبل الامتحان على كل الشابترات.</div><div class="exg">Open ←</div></a></div>
+  <div class="tip">دي صفحات الشابترات والمراجعة الموجودة عندنا. مفيش نماذج وزارة منفصلة للعلوم الصف الرابع لحد دلوقتي، وأول ما تيجي هتتضاف هنا.</div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
