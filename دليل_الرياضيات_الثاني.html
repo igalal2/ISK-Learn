@@ -403,15 +403,12 @@
   if(sb) sb.addEventListener('click',function(){
     var pane=document.getElementById('pane-assess');
     var qs=pane.querySelectorAll('.qz');
-    var right=0, answered=0;
-    qs.forEach(function(q){
-      var chosen=q.querySelector('.opt.chosen')||q.querySelector('.opt.correct');
-      if(chosen) answered++;
-      if(chosen && chosen.dataset.v===q.dataset.answer) right++;
-    });
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
     var box=document.getElementById('scoreBox');
     box.style.display='block';
-    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐ ('+(answered<qs.length?('جاوبت '+answered+' سؤال'):'جاوبت كل الأسئلة')+')';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' — فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
   });
 })();
 </script>
