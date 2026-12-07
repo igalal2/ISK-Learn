@@ -3,274 +3,220 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>اللغة الإنجليزية · الصف الثاني الابتدائي</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Fredoka:wght@400;600;700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Connect 2 · اللغة الإنجليزية الصف الثاني · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.9}
+.words{background:#ecfeff;border:1px solid #a5f3fc;border-radius:14px;padding:10px 14px;margin:10px 0;direction:ltr;text-align:left;line-height:2}
+.words b{color:#0e7490;direction:rtl;display:inline-block;margin-right:8px}
+.words span.w{display:inline-block;margin:2px 10px 2px 0}
+.sents{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:10px 16px;margin:10px 0;direction:ltr;text-align:left}
+.sents b{color:#15803d;direction:rtl;display:block;margin-bottom:6px;text-align:right}
+.sents li{margin:5px 0;font-weight:700}
+.pho{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:10px 16px;margin:10px 0;direction:ltr;text-align:left}
+.pho b{color:#c2410c;direction:rtl;display:block;margin-bottom:6px;text-align:right}
+#pane-learn .q,#pane-learn .opt,#pane-assess .q,#pane-assess .opt,#pane-exams .q,#pane-exams .opt{direction:ltr;text-align:left}
+</style>
 </head>
 <body>
 <div class="sky"></div>
 <div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
-<div class="cloud" style="top:34%;animation-duration:95s;animation-delay:-30s;font-size:40px">☁️</div>
-<div class="cloud" style="top:62%;animation-duration:120s;animation-delay:-60s;font-size:34px">🎈</div>
 <div class="wrap">
 <div class="top">
   <div style="display:flex;gap:8px;flex-wrap:wrap">
     <a href="index.html">🏠 الرئيسية</a>
-    <a href="بوابة_الصف_الثاني_الابتدائي.html">🌱 بوابة الثاني</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
   <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-<div class="hero" style="background:linear-gradient(135deg,#1d4ed8,#4cc9f0 70%,#a5f3fc)">
-  <div class="badge">English Primary 2 · Term 1 · Ministry Book</div>
-  <h1>English is Fun! 🎈</h1>
-  <p>ست وحدات من كتاب الوزارة (English Primary 2): كلمات وصوتيات وجُمل، بنفس ترتيب الكتاب. اضغط أي كلمة تسمعها!</p>
-  <div class="mascot">🦉</div>
+<div class="hero" style="background:linear-gradient(135deg,#0f766e,#0ea5e9 55%,#a7f3d0)">
+  <div class="badge">اللغة الإنجليزية (Connect 2) · الصف الثاني الابتدائي · الترم الأول</div>
+  <h1>English · Connect 2 · الصف الثاني 🎒</h1>
+  <p>الوحدات الستة بترتيب كتاب الوزارة، وكل وحدة فيها الكلمات والجُمل والأصوات اللي الطفل محتاجها.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل وحدة: شرح بسيط بالعربي، كلمات بالإنجليزي ومعناها، جُمل نستخدمها، الصوت، وتدريب بالنجوم. وفي الآخر تقييم كبير وامتحانات محافظات على نمط ورقة Connect.</span></p>
+  <div class="mascot">🎒</div>
 </div>
-<div class="map"><a class="node" href="#u1">U1</a><a class="node" href="#u2">U2</a><a class="node" href="#u3">U3</a><a class="node" href="#u4">U4</a><a class="node" href="#u5">U5</a><a class="node" href="#u6">U6</a></div><div class="card" id="u1">
-  <h2>🎯 <span class="en">Let's Get Started!</span> <span style="font-size:15px;color:#667085">(البداية: أدوات الفصل والتحية)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">short a, e, i</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="hello" data-lang="en-US"><span class="en">hello</span> أهلاً 🔊</button><button class="chip" data-say="goodbye" data-lang="en-US"><span class="en">goodbye</span> مع السلامة 🔊</button><button class="chip" data-say="teacher" data-lang="en-US"><span class="en">teacher</span> المدرس 🔊</button><button class="chip" data-say="chair" data-lang="en-US"><span class="en">chair</span> كرسي 🔊</button><button class="chip" data-say="desk" data-lang="en-US"><span class="en">desk</span> ترابيزة 🔊</button><button class="chip" data-say="eraser" data-lang="en-US"><span class="en">eraser</span> أستيكة 🔊</button><button class="chip" data-say="book" data-lang="en-US"><span class="en">book</span> كتاب 🔊</button><button class="chip" data-say="ruler" data-lang="en-US"><span class="en">ruler</span> مسطرة 🔊</button><button class="chip" data-say="bag" data-lang="en-US"><span class="en">bag</span> شنطة 🔊</button><button class="chip" data-say="window" data-lang="en-US"><span class="en">window</span> شباك 🔊</button><button class="chip" data-say="door" data-lang="en-US"><span class="en">door</span> باب 🔊</button><button class="chip" data-say="board" data-lang="en-US"><span class="en">board</span> سبورة 🔊</button><button class="chip" data-say="pencil case" data-lang="en-US"><span class="en">pencil case</span> مقلمة 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="cat" data-lang="en-US"><span class="en">cat</span> قطة 🔊</button><button class="chip" data-say="hat" data-lang="en-US"><span class="en">hat</span> قبعة 🔊</button><button class="chip" data-say="pen" data-lang="en-US"><span class="en">pen</span> قلم 🔊</button><button class="chip" data-say="ten" data-lang="en-US"><span class="en">ten</span> عشرة 🔊</button><button class="chip" data-say="big" data-lang="en-US"><span class="en">big</span> كبير 🔊</button><button class="chip" data-say="pin" data-lang="en-US"><span class="en">pin</span> دبوس 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="Hello, I&#x27;m Ali." data-lang="en-US"><span class="en">Hello, I'm Ali.</span> 🔊</button><button class="chip" data-say="What&#x27;s your name?" data-lang="en-US"><span class="en">What's your name?</span> 🔊</button><button class="chip" data-say="This is a chair." data-lang="en-US"><span class="en">This is a chair.</span> 🔊</button><button class="chip" data-say="That is a desk." data-lang="en-US"><span class="en">That is a desk.</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="1" data-star="en2-u1">
-  <div class="q">🧠 Which one is on the wall?</div><div class="opts"><button class="opt" data-v="0">pencil case</button><button class="opt" data-v="1">board</button></div><div class="fb"></div>
+<div class="map"><a class="node" href="#u1">Unit 1</a><a class="node" href="#u2">Unit 2</a><a class="node" href="#u3">Unit 3</a><a class="node" href="#u4">Unit 4</a><a class="node" href="#u5">Unit 5</a><a class="node" href="#u6">Unit 6</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
 </div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>Classroom Greetings</li><li>Around the Classroom</li><li>Our Classroom Objects</li><li>Let's Write Together!</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We say hello when we meet and goodbye when we leave.</li><li>We point and name: this is a chair (near), that is a desk (far).</li><li>We ask a friend's name and answer: What's your name? My name is ...</li><li>We hear three short vowel sounds: a as in cat, e as in pen, i as in big.</li><li>We say please and thank you to the teacher.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: this or that?</b><div>What we need: choose the right word for a chair near you.</div><div>Step 1: is the thing near your hand or far away? It is near.</div><div>Step 2: for near things we use this.</div><div>Answer: This is a chair.</div></div>
-      <div class="try">🎯 Your turn: say two sentences about things in your room, one with this and one with that.</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="1" data-star="bl-en2-1-0">
-  <div class="q">🧠 ... is a door. (far from you)</div><div class="opts"><button class="opt" data-v="0">This</button><button class="opt" data-v="1">That</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-1-1">
-  <div class="q">🧠 Which word means goodbye?</div><div class="opts"><button class="opt" data-v="0">hello</button><button class="opt" data-v="1">goodbye</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-1-2">
-  <div class="q">🧠 The sound in 'cat' is ...</div><div class="opts"><button class="opt" data-v="0">i</button><button class="opt" data-v="1">a</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-1-3">
-  <div class="q">🧠 We write on the ...</div><div class="opts"><button class="opt" data-v="0">bag</button><button class="opt" data-v="1">board</button></div><div class="fb"></div>
+<div class="tabpane on" id="pane-learn"><div class="card" id="u1">
+<h2>👋 Unit 1: Let's Get Started!</h2>
+<div class="sub">أول وحدة في الكتاب: بنسلّم على بعض، وبنعرف أسماء أدوات المدرسة، وبنعرّف نفسنا.</div>
+<ul class="pts"><li>في الوحدة دي بنتعلم نسلّم على بعض بالإنجليزي، ونعرف أسماء أدوات المدرسة اللي حوالينا.</li><li>بنعرّف نفسنا: <b dir="ltr">Hello, I'm Ali.</b> ونسأل: <b dir="ltr">What's your name?</b> والرد: <b dir="ltr">My name is…</b></li><li>بنشاور على حاجة قريبة بـ <b dir="ltr">This is a chair.</b> وعلى حاجة بعيدة بـ <b dir="ltr">That is a desk.</b></li><li>بنعرف أصوات الحروف المتحركة القصيرة: a زي cat، وe زي pen، وi زي zip.</li><li>في آخر الوحدة بنكتب اسم الأداة جنب صورتها، ونرتب الكلمات المبعترة ونعمل جملة صح.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">teacher = المدرس</span><span class="w">chair = كرسي</span><span class="w">desk = مكتب</span><span class="w">eraser = أستيكة</span><span class="w">book = كتاب</span><span class="w">ruler = مسطرة</span><span class="w">bag = شنطة</span><span class="w">window = شباك</span><span class="w">door = باب</span><span class="w">board = سبورة</span><span class="w">pencil case = مقلمة</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>Hello, I'm Ali.</li><li>What's your name? — My name is Sara.</li><li>This is a chair.</li><li>That is a desk.</li></ul></div>
+<div class="pho"><b>الصوت</b>short /æ/: <b>cat · hat · cap</b> &nbsp;·&nbsp; short /e/: <b>pen · ten · red</b> &nbsp;·&nbsp; short /ɪ/: <b>zip · big · pin</b></div>
+<div class="qz" data-answer="0" data-star="u1-1"><div class="q">This ___ a ruler.</div><div class="opts"><button class="opt" data-v="0">is</button><button class="opt" data-v="1">are</button><button class="opt" data-v="2">am</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1-2"><div class="q">What's your name? — ___</div><div class="opts"><button class="opt" data-v="0">I am nine.</button><button class="opt" data-v="1">My name is Sara.</button><button class="opt" data-v="2">It is a bag.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1-3"><div class="q">Which word has the short /æ/ sound?</div><div class="opts"><button class="opt" data-v="0">pen</button><button class="opt" data-v="1">zip</button><button class="opt" data-v="2">cat</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1-4"><div class="q">You write in a ___ at school.</div><div class="opts"><button class="opt" data-v="0">pencil case</button><button class="opt" data-v="1">window</button><button class="opt" data-v="2">door</button></div><div class="fb"></div></div>
 </div>
+<div class="card" id="u2">
+<h2>🔴 Unit 2: Colors, Shapes, and Numbers</h2>
+<div class="sub">الألوان والأشكال والأرقام: بنوصف الشكل بلونه، وبنعدّ لحد 20.</div>
+<ul class="pts"><li>بنعرف الألوان: أحمر وأزرق وأخضر وأصفر، والأشكال: دايرة ومربع ومثلث.</li><li>بنعدّ من 1 لـ 20، وبنعرف العشرات: 20، 30، 40…</li><li>بنوصف الشكل بلونه: <b dir="ltr">This is a red circle.</b></li><li>بنسأل: <b dir="ltr">What color is this?</b> و<b dir="ltr">How many pencils do you have?</b></li><li>بنعدّ الحاجات اللي قدامنا ونكتب الرقم بالإنجليزي.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">red = أحمر</span><span class="w">blue = أزرق</span><span class="w">green = أخضر</span><span class="w">yellow = أصفر</span><span class="w">circle = دايرة</span><span class="w">square = مربع</span><span class="w">triangle = مثلث</span><span class="w">one–ten = 1–10</span><span class="w">eleven = 11</span><span class="w">twenty = 20</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>This is a red circle.</li><li>What color is this? — It is green.</li><li>How many pencils do you have? — I have ten pencils.</li></ul></div>
+<div class="pho"><b>الصوت</b>short /ɑ:/: <b>dog · box · fox</b> &nbsp;·&nbsp; short /ʌ/: <b>sun · cup · bun</b> &nbsp;·&nbsp; long /eɪ/: <b>cake · lake · snake</b></div>
+<div class="qz" data-answer="1" data-star="u2-1"><div class="q">What color is the sun? — It is ___.</div><div class="opts"><button class="opt" data-v="0">blue</button><button class="opt" data-v="1">yellow</button><button class="opt" data-v="2">green</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2-2"><div class="q">A triangle has ___ sides.</div><div class="opts"><button class="opt" data-v="0">four</button><button class="opt" data-v="1">two</button><button class="opt" data-v="2">three</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2-3"><div class="q">How many? 🍎🍎🍎🍎🍎🍎🍎</div><div class="opts"><button class="opt" data-v="0">seven</button><button class="opt" data-v="1">six</button><button class="opt" data-v="2">nine</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2-4"><div class="q">Which word has the long /eɪ/ sound?</div><div class="opts"><button class="opt" data-v="0">sun</button><button class="opt" data-v="1">cake</button><button class="opt" data-v="2">box</button></div><div class="fb"></div></div>
 </div>
-</div><div class="card" id="u2">
-  <h2>🎯 <span class="en">Colors, Shapes, and Numbers</span> <span style="font-size:15px;color:#667085">(الألوان والأشكال والأعداد)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">long a, numbers 1-20</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="red" data-lang="en-US"><span class="en">red</span> أحمر 🔊</button><button class="chip" data-say="blue" data-lang="en-US"><span class="en">blue</span> أزرق 🔊</button><button class="chip" data-say="green" data-lang="en-US"><span class="en">green</span> أخضر 🔊</button><button class="chip" data-say="yellow" data-lang="en-US"><span class="en">yellow</span> أصفر 🔊</button><button class="chip" data-say="circle" data-lang="en-US"><span class="en">circle</span> دايرة 🔊</button><button class="chip" data-say="square" data-lang="en-US"><span class="en">square</span> مربع 🔊</button><button class="chip" data-say="triangle" data-lang="en-US"><span class="en">triangle</span> مثلث 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="cake" data-lang="en-US"><span class="en">cake</span> تورتة 🔊</button><button class="chip" data-say="lake" data-lang="en-US"><span class="en">lake</span> بحيرة 🔊</button><button class="chip" data-say="name" data-lang="en-US"><span class="en">name</span> اسم 🔊</button><button class="chip" data-say="game" data-lang="en-US"><span class="en">game</span> لعبة 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="This is a red circle." data-lang="en-US"><span class="en">This is a red circle.</span> 🔊</button><button class="chip" data-say="What color is this?" data-lang="en-US"><span class="en">What color is this?</span> 🔊</button><button class="chip" data-say="How many pencils do you have?" data-lang="en-US"><span class="en">How many pencils do you have?</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="0" data-star="en2-u2">
-  <div class="q">🧠 How many sides does a triangle have?</div><div class="opts"><button class="opt" data-v="0">3</button><button class="opt" data-v="1">4</button></div><div class="fb"></div>
+<div class="card" id="u3">
+<h2>✏️ Unit 3: Classroom Actions & Routines</h2>
+<div class="sub">أفعال بنعملها كل يوم في الفصل، وأوامر الفصل، وإزاي نعمل جملة بفعل.</div>
+<ul class="pts"><li>أفعال الفصل: <b dir="ltr">write, draw, read, color, clean, play, sit, stand, raise, open, close, sing</b>.</li><li>بنعمل جملة بسيطة: <b dir="ltr">I read a book.</b> و<b dir="ltr">I draw.</b></li><li>بنسأل: <b dir="ltr">What do you do?</b> ونجاوب بفعل.</li><li>أوامر الفصل: <b dir="ltr">Stand up.</b> و<b dir="ltr">Open your book.</b> و<b dir="ltr">Raise your hand.</b></li><li>بنسيب أول صوت في الكلمة: s في sit، cl في clap، dr في draw.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">write = يكتب</span><span class="w">draw = يرسم</span><span class="w">read = يقرأ</span><span class="w">color = يلوّن</span><span class="w">clean = ينضّف</span><span class="w">play = يلعب</span><span class="w">sit = يقعد</span><span class="w">stand = يقف</span><span class="w">raise = يرفع</span><span class="w">open = يفتح</span><span class="w">close = يقفل</span><span class="w">sing = يغنّي</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>I read a book.</li><li>What do you do? — I draw.</li><li>Stand up.</li><li>Open your book.</li><li>Raise your hand.</li></ul></div>
+<div class="pho"><b>الصوت</b>first sound: <b>s</b>it · <b>cl</b>ap · <b>dr</b>aw · <b>r</b>ead</div>
+<div class="qz" data-answer="2" data-star="u3-1"><div class="q">___ up, please.</div><div class="opts"><button class="opt" data-v="0">Sit</button><button class="opt" data-v="1">Open</button><button class="opt" data-v="2">Stand</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3-2"><div class="q">I ___ a picture with my pencil.</div><div class="opts"><button class="opt" data-v="0">draw</button><button class="opt" data-v="1">sing</button><button class="opt" data-v="2">clean</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3-3"><div class="q">What do you do at school? — I ___ a book.</div><div class="opts"><button class="opt" data-v="0">sleep</button><button class="opt" data-v="1">read</button><button class="opt" data-v="2">cook</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3-4"><div class="q">Close the ___.</div><div class="opts"><button class="opt" data-v="0">pen</button><button class="opt" data-v="1">hand</button><button class="opt" data-v="2">door</button></div><div class="fb"></div></div>
 </div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>Colors and Shapes</li><li>Shapes and Colors Around Us</li><li>Numbers and Counting</li><li>Let's Count Together</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We name colors: red, blue, green, yellow.</li><li>We name shapes: circle, square, triangle.</li><li>We count to 20 and we count in tens: ten, twenty, thirty.</li><li>We put color and shape together: a red circle, a blue square.</li><li>We ask how many and answer with a number.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: describe a shape</b><div>What we need: describe a red circle.</div><div>Step 1: color first: red.</div><div>Step 2: shape second: circle.</div><div>Step 3: put them together with a: a red circle.</div><div>Answer: This is a red circle.</div></div>
-      <div class="try">🎯 Your turn: pick three things in your room and say their color and shape.</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="1" data-star="bl-en2-2-0">
-  <div class="q">🧠 A ball looks like a ...</div><div class="opts"><button class="opt" data-v="0">square</button><button class="opt" data-v="1">circle</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-2-1">
-  <div class="q">🧠 What color is the sky?</div><div class="opts"><button class="opt" data-v="0">blue</button><button class="opt" data-v="1">red</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-2-2">
-  <div class="q">🧠 Ten and ten make ...</div><div class="opts"><button class="opt" data-v="0">twenty</button><button class="opt" data-v="1">twelve</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-2-3">
-  <div class="q">🧠 A box looks like a ...</div><div class="opts"><button class="opt" data-v="0">square</button><button class="opt" data-v="1">triangle</button></div><div class="fb"></div>
+<div class="card" id="u4">
+<h2>👨‍👩‍👧‍👦 Unit 4: Everyday Life</h2>
+<div class="sub">أفراد الأسرة، والسؤال «مين ده؟»، والفرق بين my و your.</div>
+<ul class="pts"><li>أفراد الأسرة: <b dir="ltr">mother, father, sister, brother, grandmother, grandfather</b>.</li><li>بنسأل: <b dir="ltr">Who's this?</b> ونجاوب: <b dir="ltr">This is my sister.</b></li><li>بنفرّق بين <b dir="ltr">my</b> (بتاعي) و<b dir="ltr">your</b> (بتاعك): This is my sister. This is your brother.</li><li>الأصوات: long /oʊ/ زي nose، و/uː/ زي glue، وdigraphs زي /θ/ thin و/ʃ/ ship و/ð/ mother.</li><li>بنتكلم عن المسؤولية في البيت ومساعدة الآخرين.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">mother = أم</span><span class="w">father = أب</span><span class="w">sister = أخت</span><span class="w">brother = أخ</span><span class="w">grandmother = جدة</span><span class="w">grandfather = جد</span><span class="w">family = أسرة</span><span class="w">help = يساعد</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>Who's this? — This is my sister.</li><li>This is your brother.</li><li>She is my grandmother.</li><li>I help my family.</li></ul></div>
+<div class="pho"><b>الصوت</b>long /oʊ/: <b>nose · rose</b> &nbsp;·&nbsp; long /uː/: <b>glue · cube</b> &nbsp;·&nbsp; /θ/: <b>thin · thumb · teeth</b> &nbsp;·&nbsp; /ʃ/: <b>ship · shop · fish</b> &nbsp;·&nbsp; /ð/: <b>mother · father · that</b></div>
+<div class="qz" data-answer="0" data-star="u4-1"><div class="q">Who's this? — ___ my father.</div><div class="opts"><button class="opt" data-v="0">This is</button><button class="opt" data-v="1">These are</button><button class="opt" data-v="2">It am</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u4-2"><div class="q">My mother's mother is my ___.</div><div class="opts"><button class="opt" data-v="0">sister</button><button class="opt" data-v="1">grandmother</button><button class="opt" data-v="2">brother</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u4-3"><div class="q">Which word has the /θ/ sound?</div><div class="opts"><button class="opt" data-v="0">ship</button><button class="opt" data-v="1">nose</button><button class="opt" data-v="2">thumb</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u4-4"><div class="q">___ is my brother.</div><div class="opts"><button class="opt" data-v="0">He</button><button class="opt" data-v="1">She</button><button class="opt" data-v="2">It</button></div><div class="fb"></div></div>
 </div>
+<div class="card" id="u5">
+<h2>🛋️ Unit 5: My Home</h2>
+<div class="sub">حاجات البيت وأفعال البيت، وإزاي نقول الحاجة فين.</div>
+<ul class="pts"><li>حاجات في البيت: <b dir="ltr">table, chair, bed, door, window, lamp, cup, plate</b>.</li><li>أفعال البيت: <b dir="ltr">cook, clean, help, watch, eat, play, sleep, brush, read, sit</b>.</li><li>بنقول المكان: <b dir="ltr">The lamp is on the table.</b></li><li>بنتكلم عن مساعدتنا في البيت: <b dir="ltr">I help my mother clean.</b></li><li>بنستخدم on وin وunder بسيطة عشان نقول الحاجة فوق إيه أو تحت إيه.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">table = ترابيزة</span><span class="w">chair = كرسي</span><span class="w">bed = سرير</span><span class="w">door = باب</span><span class="w">window = شباك</span><span class="w">lamp = أباجورة</span><span class="w">cup = كوباية</span><span class="w">plate = طبق</span><span class="w">cook = يطبخ</span><span class="w">brush = يفرش أسنانه</span><span class="w">sleep = ينام</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>The lamp is on the table.</li><li>The cup is on the table.</li><li>I help my mother clean.</li><li>I brush my teeth every morning.</li></ul></div>
+<div class="pho"><b>الصوت</b>review digraphs: <b>th</b>in · <b>sh</b>ip · <b>ch</b>air</div>
+<div class="qz" data-answer="1" data-star="u5-1"><div class="q">The lamp is ___ the table.</div><div class="opts"><button class="opt" data-v="0">in</button><button class="opt" data-v="1">on</button><button class="opt" data-v="2">under</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u5-2"><div class="q">I ___ my mother clean the house.</div><div class="opts"><button class="opt" data-v="0">eat</button><button class="opt" data-v="1">sleep</button><button class="opt" data-v="2">help</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5-3"><div class="q">I ___ my teeth every morning.</div><div class="opts"><button class="opt" data-v="0">brush</button><button class="opt" data-v="1">cook</button><button class="opt" data-v="2">watch</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u5-4"><div class="q">We sleep in a ___.</div><div class="opts"><button class="opt" data-v="0">cup</button><button class="opt" data-v="1">bed</button><button class="opt" data-v="2">door</button></div><div class="fb"></div></div>
 </div>
-</div><div class="card" id="u3">
-  <h2>🎯 <span class="en">Classroom Actions & Routines</span> <span style="font-size:15px;color:#667085">(أوامر الفصل والروتين)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">initial consonant sounds</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="write" data-lang="en-US"><span class="en">write</span> أكتب 🔊</button><button class="chip" data-say="draw" data-lang="en-US"><span class="en">draw</span> أرسم 🔊</button><button class="chip" data-say="read" data-lang="en-US"><span class="en">read</span> أقرأ 🔊</button><button class="chip" data-say="color" data-lang="en-US"><span class="en">color</span> ألوّن 🔊</button><button class="chip" data-say="clean" data-lang="en-US"><span class="en">clean</span> أنظّف 🔊</button><button class="chip" data-say="play" data-lang="en-US"><span class="en">play</span> ألعب 🔊</button><button class="chip" data-say="sit" data-lang="en-US"><span class="en">sit</span> أقعد 🔊</button><button class="chip" data-say="stand" data-lang="en-US"><span class="en">stand</span> أقف 🔊</button><button class="chip" data-say="open" data-lang="en-US"><span class="en">open</span> أفتح 🔊</button><button class="chip" data-say="close" data-lang="en-US"><span class="en">close</span> أقفل 🔊</button><button class="chip" data-say="sing" data-lang="en-US"><span class="en">sing</span> أغنّي 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="sit" data-lang="en-US"><span class="en">sit</span> يقعد 🔊</button><button class="chip" data-say="clap" data-lang="en-US"><span class="en">clap</span> يسقّف 🔊</button><button class="chip" data-say="draw" data-lang="en-US"><span class="en">draw</span> يرسم 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="Stand up." data-lang="en-US"><span class="en">Stand up.</span> 🔊</button><button class="chip" data-say="Open your book." data-lang="en-US"><span class="en">Open your book.</span> 🔊</button><button class="chip" data-say="I read a book." data-lang="en-US"><span class="en">I read a book.</span> 🔊</button><button class="chip" data-say="I draw a cat." data-lang="en-US"><span class="en">I draw a cat.</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="0" data-star="en2-u3">
-  <div class="q">🧠 Which one do you do with a pencil?</div><div class="opts"><button class="opt" data-v="0">write</button><button class="opt" data-v="1">sing</button></div><div class="fb"></div>
+<div class="card" id="u6">
+<h2>🏠 Unit 6: Rooms at Home</h2>
+<div class="sub">غرف البيت، ووصف البيت بـ There is و There are.</div>
+<ul class="pts"><li>غرف البيت: <b dir="ltr">kitchen, living room, bedroom, bathroom, dining room, garden, hall, balcony</b>.</li><li>بنوصف البيت بـ <b dir="ltr">There is</b>: <b dir="ltr">There is a kitchen in my house.</b></li><li>بنفرّق بين <b dir="ltr">There is</b> (للمفرد) و<b dir="ltr">There are</b> (للجمع): There are two chairs in the kitchen.</li><li>الأصوات: <b dir="ltr">/tʃ/</b> زي chair وchin وlunch.</li><li>بنتكلم عن احترام مساحة بعض والنضافة في البيت.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">kitchen = مطبخ</span><span class="w">living room = أوضة القعدة</span><span class="w">bedroom = أوضة النوم</span><span class="w">bathroom = الحمام</span><span class="w">dining room = أوضة السفرة</span><span class="w">garden = جنينة</span><span class="w">hall = طرقة</span><span class="w">balcony = بلكونة</span></div>
+<div class="sents"><b>جُمل نستخدمها</b><ul><li>There is a kitchen in my house.</li><li>There is a bed in my room.</li><li>There are two chairs in the kitchen.</li><li>The garden is big.</li></ul></div>
+<div class="pho"><b>الصوت</b>digraph /tʃ/: <b>chair · chin · lunch</b></div>
+<div class="qz" data-answer="2" data-star="u6-1"><div class="q">There ___ a kitchen in my house.</div><div class="opts"><button class="opt" data-v="0">are</button><button class="opt" data-v="1">am</button><button class="opt" data-v="2">is</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u6-2"><div class="q">We cook in the ___.</div><div class="opts"><button class="opt" data-v="0">kitchen</button><button class="opt" data-v="1">bedroom</button><button class="opt" data-v="2">garden</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u6-3"><div class="q">There ___ two beds in my room.</div><div class="opts"><button class="opt" data-v="0">is</button><button class="opt" data-v="1">are</button><button class="opt" data-v="2">am</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u6-4"><div class="q">Which word has the /tʃ/ sound?</div><div class="opts"><button class="opt" data-v="0">shop</button><button class="opt" data-v="1">thin</button><button class="opt" data-v="2">chair</button></div><div class="fb"></div></div>
+</div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الستة: كلمات، جُمل، أصوات، وترتيب كلمات. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="0" data-star="en2a-1"><div class="q">Hello, ___ Ali.</div><div class="opts"><button class="opt" data-v="0">I'm</button><button class="opt" data-v="1">you</button><button class="opt" data-v="2">is</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-2"><div class="q">This ___ a chair.</div><div class="opts"><button class="opt" data-v="0">are</button><button class="opt" data-v="1">is</button><button class="opt" data-v="2">am</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-3"><div class="q">That ___ a desk.</div><div class="opts"><button class="opt" data-v="0">are</button><button class="opt" data-v="1">am</button><button class="opt" data-v="2">is</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-4"><div class="q">Which word is a school object?</div><div class="opts"><button class="opt" data-v="0">eraser</button><button class="opt" data-v="1">cup</button><button class="opt" data-v="2">bed</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-5"><div class="q">Which word has the short /e/ sound?</div><div class="opts"><button class="opt" data-v="0">cat</button><button class="opt" data-v="1">pen</button><button class="opt" data-v="2">zip</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-6"><div class="q">This is a ___ circle.</div><div class="opts"><button class="opt" data-v="0">read</button><button class="opt" data-v="1">ruler</button><button class="opt" data-v="2">red</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-7"><div class="q">A square has ___ sides.</div><div class="opts"><button class="opt" data-v="0">four</button><button class="opt" data-v="1">three</button><button class="opt" data-v="2">two</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-8"><div class="q">How many? ✏️✏️✏️✏️✏️✏️✏️✏️✏️✏️✏️✏️</div><div class="opts"><button class="opt" data-v="0">eleven</button><button class="opt" data-v="1">twelve</button><button class="opt" data-v="2">twenty</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-9"><div class="q">Which word has the short /ʌ/ sound?</div><div class="opts"><button class="opt" data-v="0">cake</button><button class="opt" data-v="1">dog</button><button class="opt" data-v="2">cup</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-10"><div class="q">I ___ a book.</div><div class="opts"><button class="opt" data-v="0">read</button><button class="opt" data-v="1">sing</button><button class="opt" data-v="2">clean</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-11"><div class="q">What do you do? — I ___.</div><div class="opts"><button class="opt" data-v="0">door</button><button class="opt" data-v="1">draw</button><button class="opt" data-v="2">desk</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-12"><div class="q">___ your hand.</div><div class="opts"><button class="opt" data-v="0">Sit</button><button class="opt" data-v="1">Close</button><button class="opt" data-v="2">Raise</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-13"><div class="q">Which word has the long /oʊ/ sound?</div><div class="opts"><button class="opt" data-v="0">nose</button><button class="opt" data-v="1">sun</button><button class="opt" data-v="2">ship</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-14"><div class="q">My father's father is my ___.</div><div class="opts"><button class="opt" data-v="0">brother</button><button class="opt" data-v="1">grandfather</button><button class="opt" data-v="2">uncle</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-15"><div class="q">Who's this? — ___ my sister.</div><div class="opts"><button class="opt" data-v="0">These are</button><button class="opt" data-v="1">There is</button><button class="opt" data-v="2">This is</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-16"><div class="q">This is ___ brother. (بتاعك)</div><div class="opts"><button class="opt" data-v="0">your</button><button class="opt" data-v="1">my</button><button class="opt" data-v="2">I</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-17"><div class="q">Which word has the /ʃ/ sound?</div><div class="opts"><button class="opt" data-v="0">thumb</button><button class="opt" data-v="1">ship</button><button class="opt" data-v="2">rose</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-18"><div class="q">The cup is ___ the table.</div><div class="opts"><button class="opt" data-v="0">in</button><button class="opt" data-v="1">under</button><button class="opt" data-v="2">on</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-19"><div class="q">I help my mother ___ the house.</div><div class="opts"><button class="opt" data-v="0">clean</button><button class="opt" data-v="1">sleep</button><button class="opt" data-v="2">watch</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-20"><div class="q">There ___ a bed in my room.</div><div class="opts"><button class="opt" data-v="0">are</button><button class="opt" data-v="1">is</button><button class="opt" data-v="2">am</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-21"><div class="q">There ___ two windows in the kitchen.</div><div class="opts"><button class="opt" data-v="0">is</button><button class="opt" data-v="1">am</button><button class="opt" data-v="2">are</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-22"><div class="q">We eat in the ___.</div><div class="opts"><button class="opt" data-v="0">dining room</button><button class="opt" data-v="1">bathroom</button><button class="opt" data-v="2">bedroom</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en2a-23"><div class="q">Which word has the /tʃ/ sound?</div><div class="opts"><button class="opt" data-v="0">father</button><button class="opt" data-v="1">lunch</button><button class="opt" data-v="2">glue</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en2a-24"><div class="q">Read, order and write: is / this / a / ruler</div><div class="opts"><button class="opt" data-v="0">Is this a ruler.</button><button class="opt" data-v="1">A ruler this is.</button><button class="opt" data-v="2">This is a ruler.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en2a-25"><div class="q">Read, order and write: my / this / is / brother</div><div class="opts"><button class="opt" data-v="0">This is my brother.</button><button class="opt" data-v="1">My brother this is.</button><button class="opt" data-v="2">Is my brother this.</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">ستة امتحانات على نمط ورقة Connect: look and write the missing sound، complete the dialogue، choose the correct answer، read and write T/F، read order and write، punctuate، look and write a sentence. كل امتحان باسم محافظة.</div><div class="tip">الامتحانات الستة هتتنزل هنا على التاب ده: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div></div></div>
 </div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>Classroom Actions</li><li>Let's Talk About Class Routines</li><li>All About Our Classroom</li><li>Writing About Our Class</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We learn action words: write, draw, read, color, clean, play, sit, stand, open, close, sing.</li><li>The teacher gives short instructions: Stand up. Open your book. Sit down.</li><li>We say what we do: I read a book. I draw a cat.</li><li>We listen to the first sound in a word: s in sit, c in clap.</li><li>We follow instructions the first time, and we take turns.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: say what you do</b><div>What we need: say what you do with a book.</div><div>Step 1: choose the action: read.</div><div>Step 2: start the sentence with I.</div><div>Step 3: add the thing: a book.</div><div>Answer: I read a book.</div></div>
-      <div class="try">🎯 Your turn: say three sentences starting with I about what you do at school.</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="0" data-star="bl-en2-3-0">
-  <div class="q">🧠 I ... a picture with my crayons.</div><div class="opts"><button class="opt" data-v="0">color</button><button class="opt" data-v="1">sing</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-3-1">
-  <div class="q">🧠 The teacher says: ... your book.</div><div class="opts"><button class="opt" data-v="0">Open</button><button class="opt" data-v="1">Sit</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-3-2">
-  <div class="q">🧠 Which word is an action?</div><div class="opts"><button class="opt" data-v="0">draw</button><button class="opt" data-v="1">chair</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-3-3">
-  <div class="q">🧠 At the start of 'sit' we hear ...</div><div class="opts"><button class="opt" data-v="0">t</button><button class="opt" data-v="1">s</button></div><div class="fb"></div>
-</div>
-</div>
-</div><div class="card" id="u4">
-  <h2>🎯 <span class="en">Everyday Life</span> <span style="font-size:15px;color:#667085">(حياتي اليومية: أفراد الأسرة)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">long o, long u, th</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="mother" data-lang="en-US"><span class="en">mother</span> ماما 🔊</button><button class="chip" data-say="father" data-lang="en-US"><span class="en">father</span> بابا 🔊</button><button class="chip" data-say="sister" data-lang="en-US"><span class="en">sister</span> أخت 🔊</button><button class="chip" data-say="brother" data-lang="en-US"><span class="en">brother</span> أخ 🔊</button><button class="chip" data-say="grandmother" data-lang="en-US"><span class="en">grandmother</span> تيتة 🔊</button><button class="chip" data-say="grandfather" data-lang="en-US"><span class="en">grandfather</span> جدو 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="nose" data-lang="en-US"><span class="en">nose</span> مناخير 🔊</button><button class="chip" data-say="rose" data-lang="en-US"><span class="en">rose</span> وردة 🔊</button><button class="chip" data-say="cube" data-lang="en-US"><span class="en">cube</span> مكعب 🔊</button><button class="chip" data-say="thin" data-lang="en-US"><span class="en">thin</span> رقيق 🔊</button><button class="chip" data-say="thumb" data-lang="en-US"><span class="en">thumb</span> إصبع 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="Who&#x27;s this?" data-lang="en-US"><span class="en">Who's this?</span> 🔊</button><button class="chip" data-say="This is my sister." data-lang="en-US"><span class="en">This is my sister.</span> 🔊</button><button class="chip" data-say="This is your brother." data-lang="en-US"><span class="en">This is your brother.</span> 🔊</button><button class="chip" data-say="I help my mother." data-lang="en-US"><span class="en">I help my mother.</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="0" data-star="en2-u4">
-  <div class="q">🧠 Who is your father's father?</div><div class="opts"><button class="opt" data-v="0">grandfather</button><button class="opt" data-v="1">brother</button></div><div class="fb"></div>
-</div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>My Family</li><li>All About Me</li><li>My Life at Home</li><li>Me and My Family</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We name the people in our family: mother, father, sister, brother, grandmother, grandfather.</li><li>We ask who's this and answer: This is my sister.</li><li>We use my for our own family and your when we talk to a friend.</li><li>We hear long o in nose, long u in cube, and the th sound in thumb.</li><li>We help at home: I help my mother.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: introduce someone</b><div>What we need: introduce your sister to a friend.</div><div>Step 1: start with This is.</div><div>Step 2: add my because she is in your family.</div><div>Step 3: say the person: sister.</div><div>Answer: This is my sister.</div></div>
-      <div class="try">🎯 Your turn: introduce two people in your family with This is my ...</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="0" data-star="bl-en2-4-0">
-  <div class="q">🧠 ... is my father's mother.</div><div class="opts"><button class="opt" data-v="0">Grandmother</button><button class="opt" data-v="1">Sister</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-4-1">
-  <div class="q">🧠 Who's this? She is my ...</div><div class="opts"><button class="opt" data-v="0">father</button><button class="opt" data-v="1">mother</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-4-2">
-  <div class="q">🧠 We hear the th sound in ...</div><div class="opts"><button class="opt" data-v="0">nose</button><button class="opt" data-v="1">thumb</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="bl-en2-4-3">
-  <div class="q">🧠 I help ... mother.</div><div class="opts"><button class="opt" data-v="0">my</button><button class="opt" data-v="1">your</button></div><div class="fb"></div>
-</div>
-</div>
-</div><div class="card" id="u5">
-  <h2>🎯 <span class="en">My Home</span> <span style="font-size:15px;color:#667085">(بيتي: الأشياء في البيت)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">sh and dh sounds</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="table" data-lang="en-US"><span class="en">table</span> ترابيزة 🔊</button><button class="chip" data-say="chair" data-lang="en-US"><span class="en">chair</span> كرسي 🔊</button><button class="chip" data-say="bed" data-lang="en-US"><span class="en">bed</span> سرير 🔊</button><button class="chip" data-say="lamp" data-lang="en-US"><span class="en">lamp</span> لمبة 🔊</button><button class="chip" data-say="cup" data-lang="en-US"><span class="en">cup</span> كوب 🔊</button><button class="chip" data-say="plate" data-lang="en-US"><span class="en">plate</span> طبق 🔊</button><button class="chip" data-say="cook" data-lang="en-US"><span class="en">cook</span> أطبخ 🔊</button><button class="chip" data-say="help" data-lang="en-US"><span class="en">help</span> أساعد 🔊</button><button class="chip" data-say="watch" data-lang="en-US"><span class="en">watch</span> أتفرّج 🔊</button><button class="chip" data-say="sleep" data-lang="en-US"><span class="en">sleep</span> أنام 🔊</button><button class="chip" data-say="brush" data-lang="en-US"><span class="en">brush</span> أغسل بالفرشاة 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="ship" data-lang="en-US"><span class="en">ship</span> مركب 🔊</button><button class="chip" data-say="shop" data-lang="en-US"><span class="en">shop</span> دكان 🔊</button><button class="chip" data-say="fish" data-lang="en-US"><span class="en">fish</span> سمكة 🔊</button><button class="chip" data-say="mother" data-lang="en-US"><span class="en">mother</span> ماما 🔊</button><button class="chip" data-say="that" data-lang="en-US"><span class="en">that</span> ده 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="The lamp is on the table." data-lang="en-US"><span class="en">The lamp is on the table.</span> 🔊</button><button class="chip" data-say="I help my mother clean." data-lang="en-US"><span class="en">I help my mother clean.</span> 🔊</button><button class="chip" data-say="I sleep in my bed." data-lang="en-US"><span class="en">I sleep in my bed.</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="1" data-star="en2-u5">
-  <div class="q">🧠 Where do you sleep?</div><div class="opts"><button class="opt" data-v="0">on a plate</button><button class="opt" data-v="1">in a bed</button></div><div class="fb"></div>
-</div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>Inside My Home</li><li>What's in My Home?</li><li>My Favorite Room</li><li>Actions at Home</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We name things at home: table, chair, bed, lamp, cup, plate.</li><li>We say where they are: The lamp is on the table.</li><li>We name what we do: cook, clean, help, watch, eat, play, sleep, brush, read, sit.</li><li>We hear sh in ship and the soft th in mother.</li><li>We help at home and we keep our things tidy.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: say where something is</b><div>What we need: say where the lamp is.</div><div>Step 1: name the thing: the lamp.</div><div>Step 2: say where: on.</div><div>Step 3: name the place: the table.</div><div>Answer: The lamp is on the table.</div></div>
-      <div class="try">🎯 Your turn: say where three things are in your room.</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="1" data-star="bl-en2-5-0">
-  <div class="q">🧠 The cup is ... the table.</div><div class="opts"><button class="opt" data-v="0">in</button><button class="opt" data-v="1">on</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-5-1">
-  <div class="q">🧠 I ... my teeth every morning.</div><div class="opts"><button class="opt" data-v="0">cook</button><button class="opt" data-v="1">brush</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-5-2">
-  <div class="q">🧠 We hear the sh sound in ...</div><div class="opts"><button class="opt" data-v="0">that</button><button class="opt" data-v="1">ship</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-5-3">
-  <div class="q">🧠 I sleep in my ...</div><div class="opts"><button class="opt" data-v="0">cup</button><button class="opt" data-v="1">bed</button></div><div class="fb"></div>
-</div>
-</div>
-</div><div class="card" id="u6">
-  <h2>🎯 <span class="en">Rooms at Home</span> <span style="font-size:15px;color:#667085">(أوض البيت)</span></h2>
-  <div class="sub" dir="ltr">Phonics: <span class="en">ch sound</span></div>
-  <div style="font-weight:900;color:#1d4ed8;margin-top:6px">كلمات الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="kitchen" data-lang="en-US"><span class="en">kitchen</span> مطبخ 🔊</button><button class="chip" data-say="living room" data-lang="en-US"><span class="en">living room</span> أنتريه 🔊</button><button class="chip" data-say="bedroom" data-lang="en-US"><span class="en">bedroom</span> أوضة النوم 🔊</button><button class="chip" data-say="bathroom" data-lang="en-US"><span class="en">bathroom</span> حمام 🔊</button><button class="chip" data-say="dining room" data-lang="en-US"><span class="en">dining room</span> أوضة السفرة 🔊</button><button class="chip" data-say="garden" data-lang="en-US"><span class="en">garden</span> جنينة 🔊</button><button class="chip" data-say="hall" data-lang="en-US"><span class="en">hall</span> طرقة 🔊</button><button class="chip" data-say="balcony" data-lang="en-US"><span class="en">balcony</span> بلكونة 🔊</button></div>
-  <div style="font-weight:900;color:#7c3aed;margin-top:6px">أصوات الحروف</div>
-  <div class="chips"><button class="chip" data-say="chair" data-lang="en-US"><span class="en">chair</span> كرسي 🔊</button><button class="chip" data-say="chin" data-lang="en-US"><span class="en">chin</span> دقن 🔊</button><button class="chip" data-say="lunch" data-lang="en-US"><span class="en">lunch</span> غدا 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">جُمل أقولها</div>
-  <div class="chips"><button class="chip" data-say="There is a kitchen in my house." data-lang="en-US"><span class="en">There is a kitchen in my house.</span> 🔊</button><button class="chip" data-say="There is a bed in my room." data-lang="en-US"><span class="en">There is a bed in my room.</span> 🔊</button><button class="chip" data-say="Where is the garden?" data-lang="en-US"><span class="en">Where is the garden?</span> 🔊</button></div>
-  <div class="qz qz-en" data-answer="1" data-star="en2-u6">
-  <div class="q">🧠 Where do we cook?</div><div class="opts"><button class="opt" data-v="0">in the bedroom</button><button class="opt" data-v="1">in the kitchen</button></div><div class="fb"></div>
-</div>
-  <div class="blend blend-en">
-  <div class="blend-head">🧩 Sources mix — every lesson built from three sources <span class="src-tag">منهج الوزارة (كتاب الطالب)</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
-  <div class="blend-sec">📚 Lesson breakdown (same order as Al-Moasser)</div>
-  <ol class="blend-sess"><li>My Home</li><li>Let's Talk About Our Home!</li><li>Where Things Are in My House!</li><li>I Can Read and Write About My Home!</li></ol>
-  <div class="blend-cols">
-    <div>
-      <div class="blend-sec">✍️ Explanation in our own words (not copied from any book)</div>
-      <ul><li>We name the rooms: kitchen, living room, bedroom, bathroom, dining room, garden, hall, balcony.</li><li>We say what is in a room: There is a kitchen in my house.</li><li>We ask where and answer: Where is the garden? It is outside.</li><li>We hear ch in chair, chin, lunch.</li><li>We respect each other's space at home.</li></ul>
-    </div>
-    <div>
-      <div class="blend-sec">🧮 Worked example, step by step</div>
-      <div class="ex"><b>Worked example: There is</b><div>What we need: say that your home has a kitchen.</div><div>Step 1: start with There is.</div><div>Step 2: add a and the room: a kitchen.</div><div>Step 3: say where: in my house.</div><div>Answer: There is a kitchen in my house.</div></div>
-      <div class="try">🎯 Your turn: say There is ... for three rooms in your home.</div>
-    </div>
-  </div>
-  <div class="blend-sec">📝 Practice, Al-Moasser style</div>
-  <div class="qz" data-answer="0" data-star="bl-en2-6-0">
-  <div class="q">🧠 We cook in the ...</div><div class="opts"><button class="opt" data-v="0">kitchen</button><button class="opt" data-v="1">bedroom</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-6-1">
-  <div class="q">🧠 There ... a bed in my room.</div><div class="opts"><button class="opt" data-v="0">are</button><button class="opt" data-v="1">is</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-6-2">
-  <div class="q">🧠 We eat lunch in the ...</div><div class="opts"><button class="opt" data-v="0">bathroom</button><button class="opt" data-v="1">dining room</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="bl-en2-6-3">
-  <div class="q">🧠 We hear the ch sound in ...</div><div class="opts"><button class="opt" data-v="0">shop</button><button class="opt" data-v="1">chair</button></div><div class="fb"></div>
-</div>
-</div>
-</div><div class="card">
-  <h2>🎮 Match the word with the picture</h2>
-  <div class="sub">اضغط كلمة، وبعدها اضغط الإيموجي المناسب لها.</div>
-  <div class="match" data-star="en2-match">
-    <button class="mcard" data-pair="1" data-say="book" data-lang="en-US">book</button>
-    <button class="mcard" data-pair="1">📕</button>
-    <button class="mcard" data-pair="2" data-say="chair" data-lang="en-US">chair</button>
-    <button class="mcard" data-pair="2">🪑</button>
-    <button class="mcard" data-pair="3" data-say="bag" data-lang="en-US">bag</button>
-    <button class="mcard" data-pair="3">🎒</button>
-    <button class="mcard" data-pair="4" data-say="ruler" data-lang="en-US">ruler</button>
-    <button class="mcard" data-pair="4">📏</button>
-  </div>
-  <div class="tip">💡 لأولياء الأمور: خلّي الطفل يقول الكلمة بصوت عالي قبل ما يضغط، وبعدها جملة كاملة: This is a book.</div>
-</div><footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
 </div>
 <script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
