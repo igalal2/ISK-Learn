@@ -1,152 +1,394 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل التربية الإسلامية الشامل • الصف الثاني الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #16a34a;
-      --primary-dark: #166534;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التربية الدينية الإسلامية الصف الثاني · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.ayah{background:#f0fdf4;border:2px solid #86efac;border-radius:18px;padding:16px 18px;margin:12px 0;text-align:center}
+.aytitle{font-family:'Cairo',sans-serif;font-weight:900;color:#065f46;font-size:15px;margin-bottom:10px}
+.ayline{font-size:21px;line-height:2.1;color:#14532d;font-weight:700}
+.ayref{font-size:12px;color:#166534;margin-top:8px;font-weight:700}
+.hadithbox{background:#fffbeb;border:2px solid #fcd34d;border-radius:18px;padding:14px 18px;margin:12px 0}
+.hdmark{font-weight:900;color:#92400e;font-size:14px}
+.hdtext{font-size:19px;line-height:2;color:#78350f;font-weight:700;margin:6px 0}
+.hdref{font-size:12px;color:#a16207;font-weight:700}
+</style>
 </head>
 <body>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الثاني_الابتدائي.html">🚪 بوابة الثاني</a>
+  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#065f46,#0d9488 60%,#99f6e4)">
+  <div class="badge">التربية الدينية الإسلامية · الصف الثاني · الترم الأول</div>
+  <h1>التربية الدينية الإسلامية 🕌</h1>
+  <p>الوحدة الأولى من كتاب الوزارة بنفس ترتيبه: الله تعالى (السميع)، سورة القدر، سورة البيّنة، الأذان، نزول الوحي على النبي ﷺ، نبي الله شعيب، والتوكّل على الله.
+  <span style="display:block;font-size:14px;opacity:.9;margin-top:6px">كل درس فيه نص القرآن وشرحه بكلامنا، وألفاظ الأذان، ومثال من حياة الطفل، وتدريب بالنجوم.</span></p>
+  <div class="mascot">🕌</div>
+</div>
+<div class="map"><a class="node" href="#u1">الوحدة</a><a class="node" href="#d1">السميع</a><a class="node" href="#d2">القدر</a><a class="node" href="#d3">البيّنة</a><a class="node" href="#d4">الأذان</a><a class="node" href="#d5">الوحي</a><a class="node" href="#d6">شعيب</a><a class="node" href="#d7">التوكّل</a><a class="node" href="#d8">مراجعة</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn">
 
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الثاني الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الثاني_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الثاني</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
-  </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج التربية الإسلامية المعتمد • الصف الثاني</div>
-    <h1 class="hero-title">دليل التربية الإسلامية التفاعلي الشامل</h1>
-    <p class="hero-sub">الوحدات الثلاث كاملة: التوكل على الله، من نعم الله، والشكر لله، بالصور وروابط الشرح.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الأولى: التوكل على الله تعالى</span><span class="en" style="font-size:13px; color:var(--primary);">دين • الوحدة 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">اسم الله السميع، سورة القدر والبينة، كلمات الأذان ومعانيها، نزول الوحي في غار حراء، قصة نبي الله شعيب، وخلق التوكل.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u1_tawakkul_ala_allah.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u1_surat_al_qadr.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u1_adhan_words.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit1_Tawakkul_Ala_Allah.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit1_Tawakkul_Ala_Allah.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الثانية: من نعم الله تعالى</span><span class="en" style="font-size:13px; color:var(--primary);">دين • الوحدة 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">اسم الله البصير، سورة التين والعلق، ألفاظ الإقامة، بداية الدعوة السرية، قصة سيدنا موسى وطفولته، وحفظ أمانة الجوارح.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u2_niam_allah_al_baseer.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u2_surat_at_teen.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u2_iqamah_and_salah_steps.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit2_Min_Niam_Allah.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit2_Min_Niam_Allah.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة الثالثة: الشكر لله تعالى</span><span class="en" style="font-size:13px; color:var(--primary);">دين • الوحدة 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">اسم الله الشكور، سورة الشرح والضحى، فضل صلاة الجماعة، الدعوة الجهرية على الصفا، قصة داود عليه السلام، والشكر في السراء والضراء.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u3_allah_al_shakoor.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u3_surat_ash_sharh.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/images/isl2_u3_congregational_prayer_jamaah.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit3_Ash_Shukr_Lillah.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Unit3_Ash_Shukr_Lillah.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Monthly_Exams_Islamic_PRIM2.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Final_Term_Exams_Islamic_PRIM2.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Final_Revision_Islamic_PRIM2.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
+<div class="card" id="u1">
+  <h2>🤲 الوحدة الأولى · التوكّل على الله (تعالى)</h2>
+  <div class="sub">ستة دروس من كتاب التربية الدينية الإسلامية للصف الثاني الابتدائي: العقيدة، والقرآن والتفسير، والعبادات، والسير والشخصيات، والقيم والأخلاق، ومراجعة الوحدة.</div>
+  <div class="blend">
+  <div class="blend-head">🧩 الوحدة كاملة زي ما هي في الكتاب <span class="src-tag">منهج الوزارة</span></div>
+  <div class="blend-sec">📚 ترتيب دروس الوحدة (صفحات الكتاب)</div>
+  <ol class="blend-sess"><li>العقيدة: الله تعالى (السميع) — ص8</li><li>القرآن والتفسير: سورة القدر (تلاوة وحفظ وتفسير) — ص12</li><li>من سور التلاوة والحفظ: سورة البيّنة — ص17</li><li>العبادات: الأذان — ص18</li><li>السير والشخصيات: نزول الوحي على النبي ﷺ — ص21، ونبي الله شعيب عليه السلام — ص25</li><li>القيم والأخلاق: التوكّل على الله (تعالى) — ص29</li><li>مراجعة على الوحدة الأولى — ص33</li></ol>
+  <div class="tip">💡 الوحدة كلها بتقول للطفل حاجة واحدة: ربنا معاك، بيسمعك، وبتحتاج تتوكل عليه بعد ما تعمل اللي عليك.</div>
   </div>
 </div>
+<div class="card" id="d1">
+  <h2>👂 العقيدة · الله تعالى (السميع)</h2>
+  <div class="sub">ربنا سبحانه بيسمع كل حاجة. (كتاب الوزارة ص8)</div>
+  <div class="chips"><button class="chip" data-say="اللهُ تعالى" data-lang="ar-EG">الله تعالى 🔊</button><button class="chip" data-say="السميع" data-lang="ar-EG">السميع 🔊</button><button class="chip" data-say="يسمع دعاءنا" data-lang="ar-EG">يسمع دعاءنا 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: ربنا خلق لنا ودان نسمع بيها، وخلق كائنات ليها أصوات نفهمها وكائنات تانية ما بنفهمش كلامها.</li><li>نشاط: نكتب أمنية نفسنا فيها حاجة ربنا يعلمها وما حدش يعرفها.</li><li>نشاط: نتكلم مع صاحبنا عن اسم الله (السميع).</li><li>نشاط: نختار الإجابة الصح: من آثار الإيمان بأن الله سميع؟ / أين يسمع الله دعاءنا؟ / متى يسمع الله دعاءنا؟</li><li>نشاط: نعلّم صح أو خطأ على العبارات.</li><li>حديث أبي موسى الأشعري رضي الله عنه عن الدعاء.</li><li>شارك أسرتك: نتكلم معاهم عن اسم الله السميع.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>الله تعالى سميع</b> يعني بيسمع كل صوت في الكون، خفيف أو عالي، قريب أو بعيد. ما فيش صوت بيفوته، ولا كلمة بنقولها بتضيع منه.</p><p>وعشان كده لما ندعي، مش محتاجين نعلي صوتنا ولا نصرخ: ربنا سامعنا في <b>أي مكان</b> و<b>في أي وقت</b>، في البيت أو في المدرسة أو في الشارع.</p><p>والإيمان بالسميع بيخلّينا نحرص على <b>الكلام الطيب</b>، ونقول <b>الصدق</b>، لأننا عارفين إن ربنا سامعنا.</p><div class="hadithbox"><div class="hdmark">قال رسول الله ﷺ:</div><div class="hdtext">«فإنكم لا تدعون أصمَّ ولا غائبًا، إنما تدعون سميعًا بصيرًا»</div><div class="hdref">رواه البخاري ومسلم — عن أبي موسى الأشعري رضي الله عنه</div></div>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 🏠</b><div>بتقول سرّك لوحدك في الأوضة وانت واثق إن محدش سمعك. ربنا سمعك، وعارف اللي في قلبك كمان.</div><div>ساعتها تختار كلامك إزاي؟ تختار كلام طيب، لأن السميع سامعك.</div></div>
+      <div class="try">🎯 قول أمنيتك بصوت واطي وانت متأكد إن ربنا سمعها.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is1-0">
+  <div class="q">من آثار الإيمان بأن الله سميع:</div><div class="opts"><button class="opt" data-v="0">نرفع صوتنا بالكلام</button><button class="opt" data-v="1">نحرص على الكلام الطيب</button><button class="opt" data-v="2">نتكلم من غير تفكير</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2is1-1">
+  <div class="q">أين يسمع الله دعاءنا؟</div><div class="opts"><button class="opt" data-v="0">في المسجد فقط</button><button class="opt" data-v="1">في المدرسة فقط</button><button class="opt" data-v="2">في كل مكان</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is1-2">
+  <div class="q">متى يسمع الله دعاءنا؟</div><div class="opts"><button class="opt" data-v="0">وقت الصلاة بس</button><button class="opt" data-v="1">دائمًا وفي كل حال</button><button class="opt" data-v="2">لما نعلي صوتنا</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is1-3">
+  <div class="q">«الله سميع بصير» يعني:</div><div class="opts"><button class="opt" data-v="0">بيسمع الأصوات العالية بس</button><button class="opt" data-v="1">بيسمع كل صوت ويعلم كل شيء</button><button class="opt" data-v="2">بيسمع اللي في المسجد بس</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d2">
+  <h2>📖 القرآن والتفسير · سورة القدر</h2>
+  <div class="sub">تلاوة وحفظ وتفسير. مكية، عدد آياتها خمس آيات. (ص12)</div>
+  <div class="chips"><button class="chip" data-say="سورة القدر" data-lang="ar-EG">سورة القدر 🔊</button><button class="chip" data-say="ليلة القدر" data-lang="ar-EG">ليلة القدر 🔊</button><button class="chip" data-say="خير من ألف شهر" data-lang="ar-EG">خير من ألف شهر 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: السورة مكية، عدد آياتها خمس آيات، ونزلت لبيان عظمة ليلة القدر.</li><li>نتلو السورة تلاوة صحيحة.</li><li>تفسير: أنزلناه، القدر، خير، الروح، سلام.</li><li>ما ترشد إليه السورة: ليلة القدر في رمضان، وهي خير من ألف شهر، والملائكة تتنزل فيها بأمر الله، وثواب العبادة فيها مضاعف.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <div class="ayah"><div class="aytitle">سُورَةُ الْقَدْرِ</div><div class="ayline">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><div class="ayline">إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ﴿١﴾ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ﴿٢﴾</div><div class="ayline">لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴿٣﴾ تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ ﴿٤﴾</div><div class="ayline">سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ ﴿٥﴾</div><div class="ayref">سورة القدر — خمس آيات</div></div><p><b>أنزلناه</b>: القرآن الكريم. <b>القدر</b>: هو الشرف والعظمة. <b>خير</b>: أفضل. <b>الروح</b>: سيدنا جبريل عليه السلام. <b>سلام</b>: طمأنينة وأمن.</p><p>يعني إيه؟ إن ربنا أنزل القرآن في ليلة عظيمة الشرف، وهي ليلة من ليالي شهر رمضان المبارك. الليلة دي أفضل من ألف شهر، وفيها بتنزل الملائكة بالرحمة والبركة بأمر الله، وهي كلها سلام وأمان من المغرب لحد طلوع الفجر، وثواب العبادة فيها مضاعف.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 🌙</b><div>في العشر الأواخر من رمضان بنقوم نصلي وندعي أكتر، لأننا بندور على ليلة القدر.</div><div>الليلة الواحدة فيها بتبقى أحسن من ألف شهر، يعني أحسن من أكتر من ٨٣ سنة عبادة!</div></div>
+      <div class="try">🎯 احفظ السورة، وقولها لوالدتك، واسألها تدعي معاك في العشر الأواخر.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="0" data-star="g2is2-0">
+  <div class="q">سورة القدر مكية وعدد آياتها ...</div><div class="opts"><button class="opt" data-v="0">خمس آيات</button><button class="opt" data-v="1">سبع آيات</button><button class="opt" data-v="2">ثلاث آيات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is2-1">
+  <div class="q">معنى «الروح» في السورة:</div><div class="opts"><button class="opt" data-v="0">الملائكة</button><button class="opt" data-v="1">جبريل عليه السلام</button><button class="opt" data-v="2">الناس</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2is2-2">
+  <div class="q">«ليلة القدر خير من ...»</div><div class="opts"><button class="opt" data-v="0">عشر ليالٍ</button><button class="opt" data-v="1">مئة شهر</button><button class="opt" data-v="2">ألف شهر</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is2-3">
+  <div class="q">معنى «سلام هي حتى مطلع الفجر»:</div><div class="opts"><button class="opt" data-v="0">فيها تعب ومشقة</button><button class="opt" data-v="1">فيها طمأنينة وأمن حتى الفجر</button><button class="opt" data-v="2">بتنتهي قبل المغرب</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d3">
+  <h2>🕌 من سور التلاوة والحفظ · سورة البيّنة</h2>
+  <div class="sub">سورة البيّنة، ثماني آيات. (ص17)</div>
+  <div class="chips"><button class="chip" data-say="سورة البيّنة" data-lang="ar-EG">سورة البيّنة 🔊</button><button class="chip" data-say="البيّنة" data-lang="ar-EG">البيّنة 🔊</button><button class="chip" data-say="خير البرية" data-lang="ar-EG">خير البرية 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>نتلو السورة تلاوة صحيحة.</li><li>نعرف معنى البيّنة: الدليل الواضح والحجة الظاهرة.</li><li>نحفظ السورة، ونسمعها من المعلم.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <div class="ayah"><div class="aytitle">سُورَةُ الْبَيِّنَةِ</div><div class="ayline">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><div class="ayline">لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ الْبَيِّنَةُ ﴿١﴾ رَسُولٌ مِّنَ اللَّهِ يَتْلُو صُحُفًا مُّطَهَّرَةً ﴿٢﴾ فِيهَا كُتُبٌ قَيِّمَةٌ ﴿٣﴾</div><div class="ayline">وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ ﴿٤﴾</div><div class="ayline">وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ ﴿٥﴾</div><div class="ayline">إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا ۚ أُولَٰئِكَ هُمْ شَرُّ الْبَرِيَّةِ ﴿٦﴾</div><div class="ayline">إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ ﴿٧﴾</div><div class="ayline">جَزَاؤُهُمْ عِندَ رَبِّهِمْ جَنَّاتُ عَدْنٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۖ رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِيَ رَبَّهُ ﴿٨﴾</div><div class="ayref">سورة البيّنة — ثماني آيات</div></div><p><b>البيّنة</b> يعني الدليل الواضح. والسورة بتتكلم عن الناس اللي كانوا مستنيين دليل واضح من ربنا، فلما جاءهم النبي ﷺ بالقرآن، اللي آمن وعمل صالح ربنا وعد حبه بالجنة.</p><p>و<b>خير البرية</b> يعني أحسن الخلق، وده وصف اللي آمنوا وعملوا الصالحات. والسورة كلها بتعلمنا إن الإيمان لازم يمشي معاه <b>عمل صالح</b>: نصلي، ونزكي، ونعمل خير.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 🏆</b><div>لو قلت أنا شاطر في الحساب وما حليتش ولا مسألة، يبقى كلامي ناقص.</div><div>كده الإيمان: لازم يبان في العمل. اللي بيؤمن بجد بيصلي ويعمل خير.</div></div>
+      <div class="try">🎯 قول السورة بصوت جميل في الحصة، وابدأ بالبسملة.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is3-0">
+  <div class="q">عدد آيات سورة البيّنة:</div><div class="opts"><button class="opt" data-v="0">خمس آيات</button><button class="opt" data-v="1">ثماني آيات</button><button class="opt" data-v="2">عشر آيات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is3-1">
+  <div class="q">معنى «البيّنة»:</div><div class="opts"><button class="opt" data-v="0">الدليل الواضح</button><button class="opt" data-v="1">الصوت العالي</button><button class="opt" data-v="2">المال الكثير</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is3-2">
+  <div class="q">«خير البرية» هم الذين ...</div><div class="opts"><button class="opt" data-v="0">جمعوا مالًا</button><button class="opt" data-v="1">آمنوا وعملوا الصالحات</button><button class="opt" data-v="2">سافروا كثيرًا</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d4">
+  <h2>🕌 العبادات · الأذان</h2>
+  <div class="sub">نداء للصلاة ودعوة لأدائها جماعة. (ص18)</div>
+  <div class="chips"><button class="chip" data-say="الأذان" data-lang="ar-EG">الأذان 🔊</button><button class="chip" data-say="المؤذن" data-lang="ar-EG">المؤذن 🔊</button><button class="chip" data-say="حيّ على الصلاة" data-lang="ar-EG">حي على الصلاة 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: الأذان نداء إلى الصلاة، وتذكير بدخول وقتها، ودعوة إلى أدائها جماعة في المسجد.</li><li>نتعلم ألفاظ الأذان بالترتيب.</li><li>نشاط: نرتب عبارات الأذان.</li><li>نشاط: نردد ألفاظ الأذان مع زميلنا.</li><li>نشاط: نختار الإجابة الصحيحة عن الأذان.</li><li>شارك أسرتك: أهمية الأذان في المجتمع المسلم، وماذا نفعل لما نسمع الأذان.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>الأذان</b> هو نداء إلى الصلاة وتذكير بدخول وقتها ودعوة إلى أدائها جماعة في المسجد. وهو علامة على اتحاد الأمة واستجابتها لنداء الله تعالى.</p><p>اللي بيأذّن اسمه <b>المؤذن</b>، والمؤذن بينادي للصلاة في اليوم <b>خمس مرات</b>، بعدد الصلوات الخمس.</p><div class="ayah"><div class="aytitle">أَلْفَاظُ الْأَذَانِ</div><div class="ayline">اللهُ أَكْبَرُ، اللهُ أَكْبَرُ</div><div class="ayline">اللهُ أَكْبَرُ، اللهُ أَكْبَرُ</div><div class="ayline">أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ (مرتين)</div><div class="ayline">أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ (مرتين)</div><div class="ayline">حَيَّ عَلَى الصَّلَاةِ (مرتين)</div><div class="ayline">حَيَّ عَلَى الْفَلَاحِ (مرتين)</div><div class="ayline">اللهُ أَكْبَرُ، اللهُ أَكْبَرُ</div><div class="ayline">لَا إِلَهَ إِلَّا اللهُ</div><div class="ayref">ألفاظ الأذان بترتيبها</div></div>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 🏘️</b><div>لما تسمع الأذان في الشارع، كل الناس بتسيب اللي في إيدها وتروح تصلي.</div><div>ده معناه إن الأذان بينادي الأمة كلها بصوت واحد، وده اللي بيجمعنا.</div></div>
+      <div class="try">🎯 اسمع أذان المغرب النهاردة، وردد ورا المؤذن بصوت واطي.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is4-0">
+  <div class="q">الأذان نداء إلى ...</div><div class="opts"><button class="opt" data-v="0">النوم</button><button class="opt" data-v="1">الصلاة</button><button class="opt" data-v="2">اللعب</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2is4-1">
+  <div class="q">المؤذن ينادي للصلاة في اليوم ...</div><div class="opts"><button class="opt" data-v="0">مرة واحدة</button><button class="opt" data-v="1">ثلاث مرات</button><button class="opt" data-v="2">خمس مرات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is4-2">
+  <div class="q">في بداية الأذان يُقال «الله أكبر» ...</div><div class="opts"><button class="opt" data-v="0">مرتين</button><button class="opt" data-v="1">ثلاث مرات</button><button class="opt" data-v="2">أربع مرات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is4-3">
+  <div class="q">بعد «حيّ على الصلاة» و«حيّ على الفلاح» بنقول:</div><div class="opts"><button class="opt" data-v="0">أشهد أن لا إله إلا الله</button><button class="opt" data-v="1">الله أكبر الله أكبر ثم لا إله إلا الله</button><button class="opt" data-v="2">حيّ على الصلاة تاني</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d5">
+  <h2>🕋 السير والشخصيات · نزول الوحي على النبي ﷺ</h2>
+  <div class="sub">قصة بعثة الرسول ﷺ وبداية نزول الوحي بشكل مبسط. (ص21)</div>
+  <div class="chips"><button class="chip" data-say="نزول الوحي" data-lang="ar-EG">نزول الوحي 🔊</button><button class="chip" data-say="غار حراء" data-lang="ar-EG">غار حراء 🔊</button><button class="chip" data-say="اقرأ" data-lang="ar-EG">اقرأ 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: النبي ﷺ يقضي الأيام والليالي في غار حراء يعبد الله ويتأمل فيما حوله من مشاهد في الكون.</li><li>في إحدى هذه الليالي جاءه جبريل عليه السلام وقال له: اقرأ.</li><li>أول ما نزل من القرآن: أول خمس آيات من سورة العلق.</li><li>أهداف الدرس: معنى الوحي، ودور جبريل عليه السلام في إيصاله، وأهمية الصبر والثقة بالله.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>قبل البعثة، كان النبي ﷺ بيحب يبعد عن الناس وزحمة مكة، ويقعد في <b>غار حراء</b> في الجبل يعبد ربنا ويتفكر في خلق السماوات والأرض.</p><p>وفي ليلة من الليالي نزل عليه <b>جبريل عليه السلام</b>، وهو الملك اللي ربنا بيوصل بيه وحيه للأنبياء، وقال له: <b>اقرأ</b>. فقال النبي ﷺ: «ما أنا بقارئ» — يعني مش بعرف أقرأ. فحمله جبريل وضمه ليه، وبعدين قال له تاني: اقرأ، فردّ عليه نفس الرد، فضمه تاني، وقال له في المرة التالتة: <b>اقرأ باسم ربك الذي خلق</b>.</p><p>وهكذا نزلت أول خمس آيات من <b>سورة العلق</b>، ودي كانت بداية الوحي والرسالة. وبعد كده رجع النبي ﷺ لبيته لزوجته السيدة خديجة رضي الله عنها يحكي لها اللي حصل.</p><div class="ayah"><div class="aytitle">أَوَّلُ مَا نَزَلَ مِنَ الْقُرْآنِ</div><div class="ayline">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴿١﴾ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ﴿٢﴾</div><div class="ayline">اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ﴿٣﴾ الَّذِي عَلَّمَ بِالْقَلَمِ ﴿٤﴾ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ ﴿٥﴾</div><div class="ayref">سورة العلق: ١-٥</div></div>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 📚</b><div>أول كلمة في القرآن كانت «اقرأ».</div><div>يعني ربنا من أول لحظة بيقول لنا: العلم والقراية هما بداية الطريق.</div></div>
+      <div class="try">🎯 قول لأهلك: أول آية نزلت كانت إيه؟ وليه «اقرأ»؟</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is5-0">
+  <div class="q">المكان اللي كان النبي ﷺ يتعبد فيه قبل البعثة:</div><div class="opts"><button class="opt" data-v="0">غار ثور</button><button class="opt" data-v="1">غار حراء</button><button class="opt" data-v="2">المسجد الحرام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is5-1">
+  <div class="q">الملك اللي نزل بالوحي على النبي ﷺ:</div><div class="opts"><button class="opt" data-v="0">جبريل عليه السلام</button><button class="opt" data-v="1">ميكائيل عليه السلام</button><button class="opt" data-v="2">إسرافيل عليه السلام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is5-2">
+  <div class="q">أول ما نزل من القرآن:</div><div class="opts"><button class="opt" data-v="0">سورة الفاتحة</button><button class="opt" data-v="1">أول خمس آيات من سورة العلق</button><button class="opt" data-v="2">سورة القدر</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is5-3">
+  <div class="q">أول كلمة قالها جبريل للنبي ﷺ:</div><div class="opts"><button class="opt" data-v="0">اقرأ</button><button class="opt" data-v="1">اسمع</button><button class="opt" data-v="2">قم</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d6">
+  <h2>🐪 السير والشخصيات · نبي الله شعيب عليه السلام</h2>
+  <div class="sub">قصة نبي الله شعيب مع قومه أهل مدين. (ص25)</div>
+  <div class="chips"><button class="chip" data-say="نبي الله شعيب" data-lang="ar-EG">نبي الله شعيب 🔊</button><button class="chip" data-say="مدين" data-lang="ar-EG">مدين 🔊</button><button class="chip" data-say="الميزان" data-lang="ar-EG">الميزان 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: كان نبي الله شعيب عليه السلام من قوم (مدين)، وكان قومه يعبدون الأصنام.</li><li>قومه ما كانوش صادقين في بيعهم وشرائهم، وكانوا ينقصون الكيل والميزان.</li><li>أرسل الله شعيبًا ليهديهم إلى الصراط المستقيم.</li><li>كانوا يقطعون طريق الناس ويوعدونهم، فحذّرهم شعيب.</li><li>سخروا منه واستمروا في ظلمهم، فأخذتهم الصيحة (وهي صوت شديد) فهلكوا جميعًا.</li><li>أما شعيب ومن آمن معه فقد نجاهم الله.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>كان <b>نبي الله شعيب عليه السلام</b> من قوم اسمهم <b>مدين</b>. القوم دول كانوا بيعبدوا الأصنام من غير الله، وكانوا بيتاجروا بس مش أمناء: بيغشّوا في البيع والشرا، وبينقصوا <b>الكيل والميزان</b>، وبيقطعوا طريق الناس ويخوّفوهم.</p><p>فربنا بعت لهم شعيب عليه السلام يدعوهم لعبادة الله وحده، وقال لهم: اعدلوا في الوزن، وما تنقصوش الميزان، وما تقطعوش الطريق. لكنهم ما سمعوش كلامه، وسخروا منه، وفضلوا على ظلمهم.</p><p>فلما استمروا، أخذتهم <b>الصيحة</b> — وهي صوت شديد — فهلكوا جميعًا. أما شعيب واللي آمنوا معاه فربنا نجّاهم، لأنهم كانوا صالحين ومطيعين لله.</p><div class="ayah"><div class="aytitle">مِنْ كِتَابِ اللهِ</div><div class="ayline">وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُ ۖ وَلَا تَنقُصُوا الْمِكْيَالَ وَالْمِيزَانَ</div><div class="ayref">هود: ٨٤</div></div><p>والدرس بتاعنا: <b>الصدق والأمانة</b> في التعامل مع الناس، لأن الغش بيخرّب المجتمع كله.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك ⚖️</b><div>لو وزنت لك كيلو طماطم وناقص، انت كده ظلمت اللي بيشتري.</div><div>الغش الصغير ده هو اللي ربنا بعت نبي كامل عشان ينهى عنه.</div></div>
+      <div class="try">🎯 اسأل أهلك: إيه أول حاجة نعملها لما نبيع أو نشتري حاجة؟</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is6-0">
+  <div class="q">النبي اللي أُرسل إلى قوم مدين:</div><div class="opts"><button class="opt" data-v="0">نوح عليه السلام</button><button class="opt" data-v="1">شعيب عليه السلام</button><button class="opt" data-v="2">إبراهيم عليه السلام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is6-1">
+  <div class="q">كان قوم مدين يعملون في ...</div><div class="opts"><button class="opt" data-v="0">الزراعة</button><button class="opt" data-v="1">التجارة</button><button class="opt" data-v="2">الصيد</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is6-2">
+  <div class="q">من أفعال قوم مدين السيئة:</div><div class="opts"><button class="opt" data-v="0">الصدق في القول</button><button class="opt" data-v="1">نقص الكيل والميزان</button><button class="opt" data-v="2">مساعدة الناس</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is6-3">
+  <div class="q">العقاب الذي أنزله الله على قوم مدين:</div><div class="opts"><button class="opt" data-v="0">الصيحة</button><button class="opt" data-v="1">المطر</button><button class="opt" data-v="2">الريح اللينة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is6-4">
+  <div class="q">طلب شعيب عليه السلام من قومه أن ...</div><div class="opts"><button class="opt" data-v="0">يتركوا قريتهم</button><button class="opt" data-v="1">يكونوا صادقين</button><button class="opt" data-v="2">يجمعوا المال</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d7">
+  <h2>🤲 القيم والأخلاق · التوكّل على الله (تعالى)</h2>
+  <div class="sub">تعمل اللي عليك بإتقان، وبعدين تعتمد على ربنا في النتيجة. (ص29)</div>
+  <div class="chips"><button class="chip" data-say="التوكّل على الله" data-lang="ar-EG">التوكّل على الله 🔊</button><button class="chip" data-say="أعمل وأتوكل" data-lang="ar-EG">أعمل وأتوكل 🔊</button><button class="chip" data-say="الثقة بالله" data-lang="ar-EG">الثقة بالله 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>تأمّل: التوكّل على الله صفة عظيمة يجب أن يتحلى بها المسلم.</li><li>معنى التوكّل: أن يبذل جهده ويقوم بعمله بإتقان، ثم يعتمد على الله في النتيجة، وهو واثق أن الله لن يضيع تعبه.</li><li>مثال: الطالب يذاكر دروسه جيدًا وينتهي من واجباته، ثم يدخل الامتحان واثقًا أن الله سيبقيه.</li><li>الفرق بين التوكّل والتواكل.</li><li>حديث «لو أنكم تتوكلون على الله حق توكله...».</li><li>شارك أسرتك: مواقف بنتوكل فيها على الله.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p><b>التوكّل على الله</b> يعني تعمل اللي عليك على أكمل وجه، وتسيب النتيجة لربنا وانت واثق إنه مش هيضيع تعبك.</p><p>زي الطالب اللي بيذاكر دروسه كويس وبيخلص واجباته، وبعدين يدخل الامتحان وهو مطمن، لأنه عمل اللي عليه وواثق في ربنا.</p><p>لكن <b>التواكل</b> حاجة تانية خالص: إنك تسيب الشغل من غير أي مجهود وتقول «أنا متوكل على الله». ده مش توكّل، ده <b>كسل</b>، وربنا لا يحب الكسلانين.</p><div class="ayah"><div class="aytitle">قَالَ تَعَالَى</div><div class="ayline">وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ</div><div class="ayref">آل عمران: ١٢٢</div></div><div class="hadithbox"><div class="hdmark">قال رسول الله ﷺ:</div><div class="hdtext">«لو أنكم تتوكلون على الله حق توكله لرزقكم كما يرزق الطير: تغدو خماصًا وتروح بطانًا»</div><div class="hdref">رواه أحمد والترمذي وابن ماجه — خماصًا: فارغة البطن، بطانًا: ممتلئة البطن</div></div>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>مثال من حياتك 🐦</b><div>الطير بيطلع الصبح بطنها فاضية وتدور على أكل، وترجع بالليل شبعانة.</div><div>ما قعدتش في العش تستنى الأكل ييجي لوحده. دي هي فكرة التوكّل: تسعى، وربنا يرزقك.</div></div>
+      <div class="try">🎯 قبل أي حاجة كبيرة عندك، قول: هعمل اللي عليا، وأتوكل على الله.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is7-0">
+  <div class="q">التوكّل يعني:</div><div class="opts"><button class="opt" data-v="0">نترك العمل ونعتمد على الله</button><button class="opt" data-v="1">نعمل بإتقان ثم نعتمد على الله</button><button class="opt" data-v="2">نعتمد على الناس</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is7-1">
+  <div class="q">الطالب اللي بيذاكر كويس ويثق في ربنا اسمه:</div><div class="opts"><button class="opt" data-v="0">متواكل</button><button class="opt" data-v="1">متوكل</button><button class="opt" data-v="2">كسول</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is7-2">
+  <div class="q">معنى «خماصًا» في الحديث:</div><div class="opts"><button class="opt" data-v="0">فارغة البطن</button><button class="opt" data-v="1">ممتلئة البطن</button><button class="opt" data-v="2">مريضة</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2is7-3">
+  <div class="q">التواكل هو ...</div><div class="opts"><button class="opt" data-v="0">قمة التوكّل</button><button class="opt" data-v="1">ترك العمل بلا مجهود</button><button class="opt" data-v="2">الصبر على الشدائد</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+<div class="card" id="d8">
+  <h2>🏁 مراجعة على الوحدة الأولى</h2>
+  <div class="sub">نجمع كل حاجة اتعلمناها في الوحدة في صفحة واحدة. (ص33)</div>
+  <div class="chips"><button class="chip" data-say="مراجعة الوحدة" data-lang="ar-EG">مراجعة الوحدة 🔊</button><button class="chip" data-say="التوكّل على الله" data-lang="ar-EG">التوكّل على الله 🔊</button></div>
+  <div class="blend">
+  <div class="blend-head">🧩 الدرس مبني على كتاب الوزارة + المعاصر + التعليم الأساسي <span class="src-tag">منهج الوزارة</span><span class="src-tag">المعاصر</span><span class="src-tag">التعليم الأساسي</span></div>
+  <div class="blend-sec">📚 إيه اللي في الدرس (بنفس ترتيب الكتاب)</div>
+  <ol class="blend-sess"><li>الله تعالى (السميع) — أسماء الله وصفاته.</li><li>سورة القدر — التلاوة والحفظ والتفسير.</li><li>سورة البيّنة — التلاوة والحفظ.</li><li>الأذان — ألفاظه وأهميته.</li><li>نزول الوحي على النبي ﷺ — بداية الرسالة.</li><li>نبي الله شعيب عليه السلام — الصدق والأمانة.</li><li>التوكّل على الله (تعالى) — العمل ثم الاعتماد على الله.</li></ol>
+  <div class="blend-cols">
+    <div>
+      <div class="blend-sec">✍️ الشرح بكلامنا</div>
+      <p>الوحدة الأولى كلها بتدور على حاجة واحدة: إن ربنا معاك. بيسمعك (السميع)، ونزّل كلامه (القدر والبيّنة)، وعلمنا نصلي (الأذان)، وبعت رسله (نزول الوحي وشعيب)، وعلمنا نعمل ونتوكل عليه.</p><p>قبل ما تروح الامتحان: راجع أسماء الله، واحفظ سورة القدر، واعرف ألفاظ الأذان، وافهم معنى التوكّل، وافتكر إن الصدق والأمانة هما أهم حاجة اتعلمناها من قصة شعيب.</p>
+    </div>
+    <div>
+      <div class="blend-sec">💡 مثال من حياتك</div>
+      <div class="ex"><b>نصيحة قبل الامتحان 💛</b><div>الامتحان مش حفظ وخلاص، فيه أسئلة بتسألك «ليه؟» و«إيه معنى الكلمة دي؟».</div><div>اللي فهم الشرح بكلامه هو اللي هيعرف يجاوب.</div></div>
+      <div class="try">🎯 قول لأهلك حاجة واحدة اتعلمتها من كل درس.</div>
+    </div>
+  </div>
+  <div class="blend-sec">📝 العب واتعلم</div>
+  <div class="qz" data-answer="1" data-star="g2is8-0">
+  <div class="q">اسم الله اللي معناه بيسمع كل شيء:</div><div class="opts"><button class="opt" data-v="0">البصير</button><button class="opt" data-v="1">السميع</button><button class="opt" data-v="2">الشكور</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is8-1">
+  <div class="q">الوحدة الأولى اسمها:</div><div class="opts"><button class="opt" data-v="0">التوكّل على الله</button><button class="opt" data-v="1">من نعم الله</button><button class="opt" data-v="2">الشكر لله</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is8-2">
+  <div class="q">النبي اللي قومه كانوا ينقصون الميزان:</div><div class="opts"><button class="opt" data-v="0">شعيب عليه السلام</button><button class="opt" data-v="1">موسى عليه السلام</button><button class="opt" data-v="2">داود عليه السلام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2is8-3">
+  <div class="q">أهم درس من قصة شعيب عليه السلام:</div><div class="opts"><button class="opt" data-v="0">الصدق والأمانة</button><button class="opt" data-v="1">السفر</button><button class="opt" data-v="2">التجارة بس</button></div><div class="fb"></div>
+</div>
+  </div>
+</div>
+</div>
 
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="tabpane" id="pane-assess">
+<div class="card">
+  <h2>🎯 تقييم سريع · الوحدة الأولى</h2>
+  <div class="sub">اثنا عشر سؤالًا على الوحدة. جاوب كلهم، وشوف نتيجتك في الآخر.</div>
+  <div class="blend">
+    <div class="blend-sec">📝 جاوب الأسئلة وبعدين اضغط الزرار</div>
+    <div class="qz" data-answer="1" data-star="g2isa-0">
+  <div class="q">الله تعالى سميع يعني:</div><div class="opts"><button class="opt" data-v="0">بيسمع الأصوات العالية فقط</button><button class="opt" data-v="1">بيسمع كل صوت في كل مكان</button><button class="opt" data-v="2">بيسمع في المسجد فقط</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-1">
+  <div class="q">معنى «الروح» في سورة القدر:</div><div class="opts"><button class="opt" data-v="0">جبريل عليه السلام</button><button class="opt" data-v="1">الناس</button><button class="opt" data-v="2">الملائكة كلها</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2isa-2">
+  <div class="q">ليلة القدر خير من ...</div><div class="opts"><button class="opt" data-v="0">مئة شهر</button><button class="opt" data-v="1">ألف شهر</button><button class="opt" data-v="2">عشر ليالٍ</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2isa-3">
+  <div class="q">سورة البيّنة عدد آياتها:</div><div class="opts"><button class="opt" data-v="0">خمس آيات</button><button class="opt" data-v="1">ثماني آيات</button><button class="opt" data-v="2">سبع آيات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-4">
+  <div class="q">الأذان نداء إلى ...</div><div class="opts"><button class="opt" data-v="0">الصلاة</button><button class="opt" data-v="1">النوم</button><button class="opt" data-v="2">الطعام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="2" data-star="g2isa-5">
+  <div class="q">المؤذن ينادي للصلاة في اليوم:</div><div class="opts"><button class="opt" data-v="0">ثلاث مرات</button><button class="opt" data-v="1">مرة واحدة</button><button class="opt" data-v="2">خمس مرات</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-6">
+  <div class="q">المكان اللي تعبّد فيه النبي ﷺ قبل البعثة:</div><div class="opts"><button class="opt" data-v="0">غار حراء</button><button class="opt" data-v="1">غار ثور</button><button class="opt" data-v="2">المسجد الحرام</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2isa-7">
+  <div class="q">أول ما نزل من القرآن:</div><div class="opts"><button class="opt" data-v="0">سورة الفاتحة</button><button class="opt" data-v="1">أول خمس آيات من سورة العلق</button><button class="opt" data-v="2">سورة القدر</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-8">
+  <div class="q">قوم شعيب عليه السلام اسمهم:</div><div class="opts"><button class="opt" data-v="0">مدين</button><button class="opt" data-v="1">ثمود</button><button class="opt" data-v="2">سبأ</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="1" data-star="g2isa-9">
+  <div class="q">التوكّل يعني:</div><div class="opts"><button class="opt" data-v="0">ترك العمل والاعتماد على الله</button><button class="opt" data-v="1">العمل بإتقان ثم الاعتماد على الله</button><button class="opt" data-v="2">الاعتماد على الناس</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-10">
+  <div class="q">من آثار الإيمان بأن الله سميع:</div><div class="opts"><button class="opt" data-v="0">الكلام الطيب</button><button class="opt" data-v="1">رفع الصوت</button><button class="opt" data-v="2">الكلام من غير تفكير</button></div><div class="fb"></div>
+</div><div class="qz" data-answer="0" data-star="g2isa-11">
+  <div class="q">«خماصًا» في حديث التوكّل تعني:</div><div class="opts"><button class="opt" data-v="0">فارغة البطن</button><button class="opt" data-v="1">ممتلئة البطن</button><button class="opt" data-v="2">مريضة</button></div><div class="fb"></div>
+</div>
+    <div style="text-align:center;margin-top:16px"><button id="scoreBtn" class="tabbtn on" style="font-size:16px;padding:12px 26px">شوف نتيجتي ✅</button></div>
+    <div id="scoreBox" style="display:none;margin-top:14px;text-align:center;font-weight:900;font-size:18px;color:#065f46;background:#ecfdf5;border-radius:16px;padding:16px"></div>
+  </div>
+</div>
+</div>
+
+<div class="tabpane" id="pane-exams">
+<div class="card">
+  <h2>📝 الامتحانات</h2>
+  <div class="sub">الامتحانات والمراجعات اللي عندنا على التربية الدينية للصف الثاني، كلها مفتوحة في نفس الموقع.</div>
+  <div class="examgrid"><a class="examcard" href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Monthly_Exams_Islamic_PRIM2.html"><div class="exem">🗓️</div><div class="ext">امتحانات الشهور</div><div class="exs">أسئلة على كل شهر على حدة، بنفس شكل ورقة الامتحان.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Final_Term_Exams_Islamic_PRIM2.html"><div class="exem">📝</div><div class="ext">امتحان نهاية الترم</div><div class="exs">امتحان كامل على الترم الأول.</div><div class="exg">افتح ←</div></a><a class="examcard" href="ملخصات_التربية_الإسلامية_الثاني_الابتدائي/Final_Revision_Islamic_PRIM2.html"><div class="exem">⭐</div><div class="ext">المراجعة النهائية</div><div class="exs">مراجعة سريعة قبل الامتحان: أهم الأفكار والأسئلة.</div><div class="exg">افتح ←</div></a></div>
+  <div class="tip">مفيش عندنا لحد دلوقتي امتحانات المحافظات ولا نماذج الوزارة للتربية الدينية الصف الثاني. اللي موجود هو اللي فوق، وأول ما تيجي الأوراق هتتضاف هنا.</div>
+</div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' — فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
