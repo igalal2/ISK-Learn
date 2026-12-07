@@ -1,15 +1,26 @@
-/* ISK-Learn: one consistent way back, on every page. */
+/* ISK-Learn: one consistent way back, on every page.
+   Links are built from this script's own URL, so they work from the site root
+   and from any subfolder without guessing the depth. */
 (function () {
-  var path = location.pathname;
-  var depth = (path.match(/\//g) || []).length;
-  var file = path.split('/').pop() || 'index.html';
-  var parts = path.split('/').filter(Boolean);
-  // one level deep inside a folder (e.g. /ملخصات_رياض_الأطفال_KG2/x.html)
-  var inFolder = parts.length > 1 && !/\.html$/.test(parts[parts.length - 2] || '');
-  var prefix = inFolder ? '../' : '';
-  var folder = inFolder ? decodeURIComponent(parts[parts.length - 2]) : '';
+  var script = document.currentScript;
+  if (!script) {
+    var tags = document.getElementsByTagName('script');
+    for (var i = 0; i < tags.length; i++) {
+      if (tags[i].src && /isk-nav\.js/.test(tags[i].src)) { script = tags[i]; break; }
+    }
+  }
+  var base = (script && script.src) ? script.src : location.href;
+  base = base.replace(/[^\/]*$/, '');
 
-  var key = decodeURIComponent(file) + ' ' + folder;
+  var basePath = base.replace(/^https?:\/\/[^\/]+/i, '');
+  var rel = location.pathname.indexOf(basePath) === 0
+    ? location.pathname.slice(basePath.length)
+    : location.pathname;
+  var segs = rel.split('/').filter(Boolean);
+  var file = segs.length ? decodeURIComponent(segs[segs.length - 1]) : 'index.html';
+  var folder = segs.length > 1 ? decodeURIComponent(segs[segs.length - 2]) : '';
+
+  var key = file + ' ' + folder;
   var portal = null, label = '';
   if (/KG2|رياض_الأطفال|kg2/i.test(key)) { portal = 'بوابة_رياض_الأطفال_KG2.html'; label = 'KG2'; }
   else if (/الأول/.test(key)) { portal = 'بوابة_الصف_الأول_الابتدائي.html'; label = 'الأول'; }
@@ -28,9 +39,9 @@
     return a;
   }
 
-  bar.appendChild(btn(prefix + 'index.html', '🏠 الرئيسية', '#0f172a', '#fff'));
+  bar.appendChild(btn(base + 'index.html', '🏠 الرئيسية', '#0f172a', '#fff'));
   if (portal && !/^index\.html$/.test(file)) {
-    bar.appendChild(btn(prefix + portal, '🚪 بوابة ' + label, '#e0f2fe', '#075985'));
+    bar.appendChild(btn(base + portal, '🚪 بوابة ' + label, '#e0f2fe', '#075985'));
   }
   var top = btn('#', '⬆️ فوق', '#f1f5f9', '#334155');
   top.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
