@@ -21,7 +21,7 @@ body{font-family:'Baloo Bhaijaan 2','Cairo',sans-serif;background:#eaf7ff;color:
 .island h3{font-size:20px;margin:8px 0 4px;font-weight:900}
 .island p{font-size:13.5px;color:#475467}
 .island .go{display:inline-block;margin-top:14px;padding:10px 20px;border-radius:16px;color:#fff;font-weight:900;text-decoration:none;font-size:14px}
-.card{background:#fff;border-radius:26px;padding:24px;margin-bottom:20px;box-shadow:0 12px 30px rgba(16,24,40,.08)}
+.card{background:#fff;border-radius:26px;padding:24px;margin:0 auto 20px;max-width:880px;box-shadow:0 12px 30px rgba(16,24,40,.08)}
 .card h2{font-size:22px;font-weight:900;margin-bottom:6px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .card .sub{font-size:13.5px;color:#667085;margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
@@ -64,15 +64,18 @@ footer{text-align:center;font-size:13px;color:#667085;padding:30px 0}
 @media(max-width:639px){.grid-5{grid-template-columns:1fr}}
 /* خلطة المصادر */
 .blend{background:#fffdf5;border:2px solid #fde68a;border-radius:20px;padding:18px 16px 20px;margin:16px 0}
-.blend-head{font-weight:900;font-size:15px;color:#92400e;margin:0 auto 14px;max-width:780px;text-align:center;line-height:2.1}
-.blend-sec{font-weight:900;font-size:15px;color:#0f172a;margin:20px auto 6px;max-width:780px;text-align:right;line-height:1.8}
-.blend ul,.blend ol{margin:0 auto;padding:0 22px 0 0;font-size:15.5px;line-height:2;font-weight:700;color:#344054;max-width:780px;text-align:right}
+.blend-head{font-weight:900;font-size:15px;color:#92400e;margin:0 auto 14px;max-width:100%;text-align:center;line-height:2.1}
+.blend-sec{font-weight:900;font-size:15px;color:#0f172a;margin:20px auto 6px;max-width:100%;text-align:right;line-height:1.8}
+.blend ul,.blend ol{margin:0 auto;padding:0 22px 0 0;font-size:16px;line-height:2;font-weight:700;color:#344054;max-width:100%;text-align:right}
 .blend ul li,.blend ol li{margin:7px 0}
-.ex{max-width:780px;margin:10px auto;background:#fff;border:2px dashed #fcd34d;border-radius:16px;padding:14px 18px;font-size:15px;line-height:2;font-weight:700;color:#334155;text-align:right}
+.ex{max-width:100%;margin:10px auto;background:#fff;border:2px dashed #fcd34d;border-radius:16px;padding:14px 18px;font-size:15px;line-height:2;font-weight:700;color:#334155;text-align:right}
 .ex b{color:#b45309;display:block;margin-bottom:8px;font-size:15.5px}
 .ex div{margin:4px 0}
-.try{max-width:780px;margin:10px auto;background:#eef8ff;border:2px solid #bae6fd;border-radius:16px;padding:14px 18px;font-size:15px;line-height:2;font-weight:800;color:#075985;text-align:right}
+.try{max-width:100%;margin:10px auto;background:#eef8ff;border:2px solid #bae6fd;border-radius:16px;padding:14px 18px;font-size:15px;line-height:2;font-weight:800;color:#075985;text-align:right}
 .src-tag{display:inline-block;font-size:11.5px;font-weight:900;background:#fef3c7;color:#92400e;border-radius:99px;padding:3px 10px;margin:3px 4px 0}
+.blend-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:4px;align-items:start}
+.blend-cols>div{min-width:0}
+@media(max-width:860px){.blend-cols{grid-template-columns:1fr;gap:4px}}
 /* quiz cards: centered question and options, not pinned to one edge */
 .qz .q{text-align:center;line-height:1.8}
 .opts{justify-content:center}
