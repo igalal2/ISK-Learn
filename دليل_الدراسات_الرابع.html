@@ -1,232 +1,268 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل الدراسات الاجتماعية الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #f59e0b;
-      --primary-dark: #b45309;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدراسات الاجتماعية الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.9}
+.words{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:10px 14px;margin:10px 0}
+.words b{color:#9a3412}
+.unitbar{background:linear-gradient(135deg,#0f172a,#334155);color:#fff;border-radius:18px;padding:14px 20px;margin:22px 0 8px;font-weight:900;font-size:18px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.9;margin-top:4px}
+</style>
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج الدراسات الاجتماعية المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل الدراسات الاجتماعية التفاعلي الشامل</h1>
-    <p class="hero-sub">الوحدات الثلاث بأجزائها الثمانية كاملة: الخرائط، البيئات المصرية، محافظتي، وعلم مصر، بالصور والخرائط التوضيحية.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>أدوات تحديد المواقع والخريطة</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 1 (1)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">ورطة البوصلة، مقياس الرسم، خطوط الطول ودوائر العرض، والصور الجوية والفضائية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/compass_rose_directions.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/map_elements_egypt.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/aerial_satellite_photos.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit1_Part1_Directions_Map.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit1_Part1_Directions_Map.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>المصادر الأولية والثانوية وقناة السويس</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 1 (2)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">قناة السويس وشريان التجارة، موقع مصر الجغرافي، الفرق بين الحقيقة والرأي.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/ancient_papyrus_map.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_borders_map.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/soc4_egypt_strategic_location.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit1_Part2_MapDev_Sources.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit1_Part2_MapDev_Sources.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>جمال أرضنا والبيئات المصرية</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 2 (1)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">الجبال والهضاب والسهول والمنخفضات، بيئات مصر: الصحراوية والزراعية والساحلية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_topography_landforms.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/soc4_egyptian_environments.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/sinai_landforms_map.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part1_OurCity_Evolution.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part1_OurCity_Evolution.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الطقس والمناخ والموارد الطبيعية</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 2 (2)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">أدوات قياس الطقس (الأنيمومتر والترمومتر)، الموارد المتجددة وغير المتجددة وتلوث البيئة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_natural_resources.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/future_smart_city.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part2_Services_FutureCities.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part2_Services_FutureCities.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>محافظتي وعلم مصر والأعياد</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 2 (3)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">محافظات مصر الـ 27، القاهرة العاصمة، ألوان ورموز علم مصر، وشعار المحافظة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_governorates_map.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/cairo_governorate_emblem.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_flag_eagle.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part3_MyGovernorate.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit2_Part3_MyGovernorate.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الحرف التراثية ومبادرة حياة كريمة</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 3 (1)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">صناعة الفخار والخيامية والسجاد والزجاج، ومبادرات الدولة لتطوير الريف وحياة كريمة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/soc4_heritage_crafts_egypt.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/transport_evolution.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part1_EgyptFlag_WorldMap.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part1_EgyptFlag_WorldMap.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>المستثمر الصغير والبنوك المصرية</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 3 (2)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طلعت حرب وتأسيس بنك مصر 1920، البنك المركزي المصري، والفرق بين الحاجات والرغبات.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_flag_evolution.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part2_Egypt_Landforms.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part2_Egypt_Landforms.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>حقوق الطفل والشخصيات المؤثرة</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 3 (3)</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">حقوق الطفل في الدستور المصري، د. طه حسين، وجمال حمدان شخصيات مصرية مؤثرة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_pioneers_hemdan_zewail.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/images/egypt_historical_monuments.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part3_Resources_Monuments.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Unit3_Part3_Resources_Monuments.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Monthly_Exams_Social_Studies_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Final_Term_Exams_Social_Studies_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Final_Revision_Social_Studies_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_الدراسات_الاجتماعية_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
+</div>
+<div class="hero" style="background:linear-gradient(135deg,#7c2d12,#ea580c 60%,#fdba74)">
+  <div class="badge">الدراسات الاجتماعية · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>الدراسات الاجتماعية الصف الرابع 🌍</h1>
+  <p>الوحدات الثلاث بترتيب كتاب الوزارة «مصر في قلب العالم»: اتجاهاتنا ترسم خطواتنا، مدينتنا وحياتنا اليومية، مصر وطننا.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل درس: أهم ما فيه بكلام بسيط، وكلمات مهمة، وتدريب بالنجوم. وفي الآخر تقييم كبير وامتحانات محافظات كاملة.</span></p>
+  <div class="mascot">🌍</div>
+</div>
+<div class="map"><a class="node" href="#u1">الوحدة 1</a><a class="node" href="#l1">1</a><a class="node" href="#l2">2</a><a class="node" href="#l3">3</a><a class="node" href="#l4">4</a><a class="node" href="#u2">الوحدة 2</a><a class="node" href="#l5">1</a><a class="node" href="#l6">2</a><a class="node" href="#l7">3</a><a class="node" href="#l8">4</a><a class="node" href="#l9">5</a><a class="node" href="#u3">الوحدة 3</a><a class="node" href="#l10">1</a><a class="node" href="#l11">2</a><a class="node" href="#l12">3</a><a class="node" href="#l13">4</a><a class="node" href="#l14">5</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn">
+<div class="card" id="u1"><h2>🗺️ الوحدة الأولى: اتجاهاتنا ترسم خطواتنا</h2><div class="sub">في الوحدة دي هنتعلم نحدد الأماكن والاتجاهات، ونعرف الخريطة وأهميتها، وإزاي تطورت بالتكنولوجيا، ومصادر جمع المعلومات والفرق بين الحقيقة والرأي والشائعة.</div></div>
+<div class="card" id="l1">
+<h2>🧭 الدرس الأول: الأماكن والاتجاهات من حولنا</h2>
+<ul class="pts"><li>المخطط رسم مصغر للمكان كأننا بنشوفه من فوق، وبيوضح تفاصيل المكان أوضح من الوصف بالكلام.</li><li>الاتجاهات الأصلية أربعة: الشمال، والجنوب، والشرق، والغرب. وبين كل اتجاهين أصليين اتجاه فرعي، زي الشمال الشرقي والشمال الغربي والجنوب الشرقي والجنوب الغربي.</li><li>لو وقفت مواجهًا للشمس وقت شروقها فأنت تتجه ناحية الشرق، والغرب خلفك، والجنوب على يمينك، والشمال على يسارك.</li><li>المصريون القدماء استخدموا النجم القطبي (نجم الشمال) لتحديد الاتجاهات ليلًا، وده يدل على براعتهم في علم الفلك.</li><li>البوصلة أداة فيها إبرة مغناطيسية بتشير دايمًا ناحية الشمال المغناطيسي، ومنها نعرف باقي الاتجاهات، وفي موبايلات اليوم بوصلة رقمية.</li><li>اختيار الطريق مش بيعتمد على السرعة بس؛ لازم نفكر في الهدف: اللي بيحب المشي يختار طريق طويل فيه مناظر، واللي مستعجل يختار الأقصر.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> المخطط · الاتجاهات الأصلية · الاتجاهات الفرعية · النجم القطبي · البوصلة</div>
+<div class="qz" data-answer="0" data-star="l1-1"><div class="q">إيه الاتجاهات الأصلية الأربعة؟</div><div class="opts"><button class="opt" data-v="0">الشمال والجنوب والشرق والغرب</button><button class="opt" data-v="1">الشمال الشرقي والغربي بس</button><button class="opt" data-v="2">فوق وتحت ويمين وشمال</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l1-2"><div class="q">لو وقفت مواجهًا للشمس وقت الشروق، يبقى اتجاهك إيه؟</div><div class="opts"><button class="opt" data-v="0">الغرب</button><button class="opt" data-v="1">الشرق</button><button class="opt" data-v="2">الجنوب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l1-3"><div class="q">المصريون القدماء استخدموا إيه لتحديد الاتجاهات ليلًا؟</div><div class="opts"><button class="opt" data-v="0">النجم القطبي</button><button class="opt" data-v="1">البوصلة الرقمية</button><button class="opt" data-v="2">الساعة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l2">
+<h2>🗺️ الدرس الثاني: الخريطة في حياتنا</h2>
+<ul class="pts"><li>الخريطة رسم مصغر لسطح الأرض أو جزء منه، بنستخدم فيه الرموز والألوان ومقياس رسم محدد.</li><li>عناصر الخريطة: عنوان الخريطة، ومفتاح الخريطة، ووردة البوصلة، ومقياس الرسم.</li><li>مقياس الرسم بيقول لنا: كل سنتيمتر على الخريطة يساوي كام كيلومتر في الواقع. عشان نحسب المسافة الحقيقية نضرب عدد السنتيمترات في مقياس الرسم.</li><li>ألوان الخريطة ليها معنى: البني للمناطق المرتفعة، والأخضر للسهول، والأزرق للبحار والبحيرات، والأصفر للصحاري.</li><li>الخريطة بتساعد السائح والمزارع والجندي وقائد الطائرة وقبطان السفينة والمهندس والمعلم والتلميذ في شغلهم.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> الخريطة · مفتاح الخريطة · وردة البوصلة · مقياس الرسم · عنوان الخريطة</div>
+<div class="qz" data-answer="0" data-star="l2-1"><div class="q">بندل على موضوع الخريطة من خلال إيه؟</div><div class="opts"><button class="opt" data-v="0">عنوان الخريطة</button><button class="opt" data-v="1">لون الخريطة</button><button class="opt" data-v="2">حجم الخريطة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l2-2"><div class="q">اللون الأزرق على الخريطة معناه إيه؟</div><div class="opts"><button class="opt" data-v="0">مرتفعات</button><button class="opt" data-v="1">بحار وبحيرات</button><button class="opt" data-v="2">صحاري</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l2-3"><div class="q">المسافة الحقيقية بنحسبها إزاي؟</div><div class="opts"><button class="opt" data-v="0">نقسم السنتيمترات على المقياس</button><button class="opt" data-v="1">نضرب السنتيمترات في مقياس الرسم</button><button class="opt" data-v="2">بنعد الألوان</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l3">
+<h2>🛰️ الدرس الثالث: تطور الخريطة</h2>
+<ul class="pts"><li>المصريون القدماء رسموا المخططات والخرائط لوصف مسار نهر النيل ومواقع المناجم، ورسموها على ورق البردي وجدران المعابد.</li><li>من أشهر العلماء العرب في رسم الخرائط: الإدريسي، اللي رسم خريطة للعالم.</li><li>الإسترلاب أداة فلكية قديمة استُخدمت لتحديد الاتجاهات والمواقع من خلال النجوم، وطورته العالمة مريم الإسترلابي.</li><li>نظام تحديد المواقع العالمي (GPS) بيعتمد على الأقمار الصناعية في تحديد المواقع والاتجاهات، وهو تطور حديث للأدوات القديمة زي الإسترلاب.</li><li>الصور الجوية بتتُلتقط من الطائرات وبتغطي مساحة محدودة، أما الصور الفضائية فبتتُلتقط من الأقمار الصناعية وبتغطي مساحات أوسع.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> الإسترلاب · مريم الإسترلابي · الإدريسي · GPS · الصور الجوية · الصور الفضائية</div>
+<div class="qz" data-answer="0" data-star="l3-1"><div class="q">مين أشهر العلماء العرب اللي رسم خريطة للعالم؟</div><div class="opts"><button class="opt" data-v="0">الإدريسي</button><button class="opt" data-v="1">ابن بطوطة</button><button class="opt" data-v="2">الخوارزمي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l3-2"><div class="q">الصور الفضائية بتتُلتقط من إيه؟</div><div class="opts"><button class="opt" data-v="0">الطائرات</button><button class="opt" data-v="1">الأقمار الصناعية</button><button class="opt" data-v="2">المناطيد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l3-3"><div class="q">الإسترلاب كان بيساعد في إيه؟</div><div class="opts"><button class="opt" data-v="0">تحديد المواقع من النجوم</button><button class="opt" data-v="1">قياس الوزن</button><button class="opt" data-v="2">تصوير الأرض</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l4">
+<h2>📜 الدرس الرابع: مصادر جمع المعلومات</h2>
+<ul class="pts"><li>المصادر الأولية هي اللي اتسجلت في زمن وقوع الحدث، وبتتميز بالدقة، زي النقوش والآثار والبرديات وكتابات المؤرخين اللي عاصروا الحدث.</li><li>المصادر الثانوية هي اللي اتسجلت بعد وقوع الحدث بفترة طويلة، وبتعتمد على المصادر الأولية، زي الكتب والمقالات والأفلام التاريخية.</li><li>الفرق بينهم بيعتمد على زمن إنتاج المصدر: الكتاب ممكن يكون مصدرًا أوليًا لو اتكتب وقت الحدث، وثانويًا لو اتكتب بعده بفترة.</li><li>جمع المعلومات من مصادر متعددة وموثوقة بيخلينا نقارن ونتأكد من صحة المعلومات، وناخد صورة كاملة، ونتجنب التحيز لمصدر واحد.</li><li>الحقائق معلومات صحيحة اتأكدنا منها، والآراء وجهات نظر شخصية، والشائعات أخبار غير صحيحة بتنتشر بسرعة، والدولة بتحرص على تقديم المعلومات الصحيحة لمواجهة الأخبار الزائفة.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> مصادر أولية · مصادر ثانوية · البرديات · الحقائق · الآراء · الشائعات</div>
+<div class="qz" data-answer="0" data-star="l4-1"><div class="q">النقوش على جدران المعابد تُعد مصدر إيه؟</div><div class="opts"><button class="opt" data-v="0">مصدر أولي</button><button class="opt" data-v="1">مصدر ثانوي</button><button class="opt" data-v="2">شائعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l4-2"><div class="q">الكتب والمقالات والأفلام التاريخية أمثلة على إيه؟</div><div class="opts"><button class="opt" data-v="0">مصادر أولية</button><button class="opt" data-v="1">مصادر ثانوية</button><button class="opt" data-v="2">آثار</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l4-3"><div class="q">«مدينة الغردقة أجمل مدينة في العالم» العبارة دي إيه؟</div><div class="opts"><button class="opt" data-v="0">حقيقة</button><button class="opt" data-v="1">رأي</button><button class="opt" data-v="2">مصدر أولي</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2"><h2>🏙️ الوحدة الثانية: مدينتنا وحياتنا اليومية</h2><div class="sub">هنتعرف على المدينة والقرية، وإزاي اتطورت مدينتنا، والأماكن الخدمية فيها، وشكل المدينة في المستقبل، وأين تقع محافظتي.</div></div>
+<div class="card" id="l5">
+<h2>🏙️ الدرس الأول: كيف تبدو مدينتنا؟</h2>
+<ul class="pts"><li>المدينة تجمع سكني بتتركز فيه الخدمات والأنشطة زي الصناعة والتجارة، وبتتكون من عدة أحياء لكل حي طابع خاص. أما القرية فتجمع سكني بتتركز فيه الزراعة وتربية الحيوانات.</li><li>المدينة والقرية بيتبادلوا المنافع: المدينة بتاخد المنتجات الزراعية من القرية، والقرية بتاخد الخدمات والمنتجات الصناعية من المدينة.</li><li>المدن المصرية بتتنوع حسب موقعها: مدن على ضفاف النيل زي القاهرة وأسوان، ومدن ساحلية زي الإسكندرية وبورسعيد، ومدن صحراوية زي الخارجة في الوادي الجديد.</li><li>استخدامات الأرض: مناطق زراعية (ثروة قومية)، وسياحية (معالم ومتاحف)، وصناعية (على أطراف المدن لتقليل التلوث)، وترفيهية (في قلب المدينة وبتنقي الهواء)، وسكنية (فيها الخدمات الأساسية).</li><li>من أماكن القاهرة المشهورة: الكنيسة المعلقة، واتسمت كده لأنها اتبنت فوق برجين من بقايا حصن عسكري، وجامع عمرو بن العاص أول جامع أُقيم في إفريقيا.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> المدينة · القرية · استخدامات الأرض · المناطق الصناعية · الكنيسة المعلقة</div>
+<div class="qz" data-answer="1" data-star="l5-1"><div class="q">القرية بتتركز فيها أنشطة إيه؟</div><div class="opts"><button class="opt" data-v="0">الصناعة والتجارة</button><button class="opt" data-v="1">الزراعة وتربية الحيوانات</button><button class="opt" data-v="2">السياحة بس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l5-2"><div class="q">المناطق الصناعية بتتبني فين؟</div><div class="opts"><button class="opt" data-v="0">في قلب المدينة</button><button class="opt" data-v="1">على أطراف المدن</button><button class="opt" data-v="2">جوه المناطق السكنية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l5-3"><div class="q">جامع عمرو بن العاص أول جامع أُقيم في ...</div><div class="opts"><button class="opt" data-v="0">إفريقيا</button><button class="opt" data-v="1">آسيا</button><button class="opt" data-v="2">أوروبا</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l6">
+<h2>🚇 الدرس الثاني: تطور مدينتنا</h2>
+<ul class="pts"><li>قبل سنين طويلة كانت القرى والمدن بمنازل بسيطة وطرق غير ممهدة ووسائل مواصلات محدودة.</li><li>الدولة بتطور الريف بمبادرة «حياة كريمة»، وبتحسّن محطات مياه الشرب وشبكات الكهرباء والصرف الصحي.</li><li>المواصلات اتطورت: توسعة شبكة الطرق والكباري والأنفاق والمحاور زي محور روض الفرج، ومترو الأنفاق والقطار الكهربائي والأتوبيس الترددي.</li><li>الأجهزة والأدوات اتطورت من مصابيح الكيروسين والغسالات والثلاجات القديمة والهاتف الأرضي، لهواتف محمولة وساعات ذكية.</li><li>تطور المدن له نتائج إيجابية زي تحسن مستوى الحياة وتوافر فرص عمل، وتحديات زي ارتفاع بعض تكاليف المعيشة وارتفاع معدلات التلوث، فلازم نوازن بين المزايا والتحديات.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> حياة كريمة · محور روض الفرج · الأتوبيس الترددي · القطار الكهربائي</div>
+<div class="qz" data-answer="0" data-star="l6-1"><div class="q">مبادرة «حياة كريمة» هدفها إيه؟</div><div class="opts"><button class="opt" data-v="0">تطوير الريف المصري</button><button class="opt" data-v="1">بناء مصانع</button><button class="opt" data-v="2">إنشاء مطارات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="l6-2"><div class="q">أي وسيلة من دول حديثة؟</div><div class="opts"><button class="opt" data-v="0">الهاتف الأرضي</button><button class="opt" data-v="1">مصباح الكيروسين</button><button class="opt" data-v="2">القطار الكهربائي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l6-3"><div class="q">من التحديات المصاحبة لتطور المدن ...</div><div class="opts"><button class="opt" data-v="0">ارتفاع معدلات التلوث</button><button class="opt" data-v="1">قلة فرص العمل</button><button class="opt" data-v="2">انخفاض مستوى الحياة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l7">
+<h2>🏥 الدرس الثالث: الأماكن الخدمية في مدينتنا</h2>
+<ul class="pts"><li>الأماكن الخدمية منشآت مخصصة لتقديم خدمات متنوعة للناس، زي الخدمات التعليمية والصحية والأمنية والتجارية.</li><li>المدرسة مكان تعليمي، ومن واجبنا نحافظ على المقاعد والكتب والمكتبة، ونحترم المعلمين، ومش نكتب على الجدران.</li><li>المستشفى مكان صحي، ولازم نلتزم بالهدوء ونتبع الإرشادات، والدولة أطلقت مبادرات للكشف المبكر زي «مليون صحة».</li><li>الشرطة بتحمي الأمن، ومركز الحماية المدنية (الإطفاء) بيخمد الحرائق وبينقذ المحاصرين في الحوادث.</li><li>الأسواق بتقدم خدمات تجارية، ولازم نرشد في الشراء، والدولة بتراقب الأسعار وتتأكد من صلاحية المنتجات.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> الأماكن الخدمية · الوحدات الصحية · الحماية المدنية · الخدمات التجارية</div>
+<div class="qz" data-answer="0" data-star="l7-1"><div class="q">مين اللي بيخمد الحرائق وينقذ المحاصرين؟</div><div class="opts"><button class="opt" data-v="0">الحماية المدنية</button><button class="opt" data-v="1">مكتب البريد</button><button class="opt" data-v="2">السوق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l7-2"><div class="q">خدمات المستشفى نوعها إيه؟</div><div class="opts"><button class="opt" data-v="0">تعليمية</button><button class="opt" data-v="1">صحية</button><button class="opt" data-v="2">تجارية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l7-3"><div class="q">عند الشراء لازم نعمل إيه؟</div><div class="opts"><button class="opt" data-v="0">نشتري كل حاجة نشوفها</button><button class="opt" data-v="1">نرشد في الشراء</button><button class="opt" data-v="2">نشتري من غير ما نسأل عن السعر</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l8">
+<h2>🏗️ الدرس الرابع: مدينتنا في المستقبل</h2>
+<ul class="pts"><li>المصريون القدماء أبدعوا في تخطيط مدنهم، ومن أهم الأمثلة مدينة «أخيتاتون» (تل العمارنة في المنيا حاليًا) اللي بناها الملك إخناتون على الضفة الشرقية لنهر النيل.</li><li>التخطيط الجيد للمدن بيحل مشكلتين كبيرتين: التلوث والازدحام.</li><li>ملامح المستقبل: مواصلات ذاتية القيادة صديقة للبيئة، وطائرات صغيرة توصّل احتياجاتنا للبيوت، وآلات زراعية حديثة ترشد استخدام الماء وتزود الإنتاج.</li><li>الطاقة الشمسية هتتحول لكهرباء تشغل البيوت والسيارات الكهربائية، والمستشفيات هتستخدم الذكاء الاصطناعي في تشخيص الأمراض وعلاجها.</li><li>دورنا إننا نبدأ من دلوقتي: حسن استخدام التكنولوجيا، واحترام القوانين، والاجتهاد في الدراسة، ونحافظ على قيمنا وتاريخنا.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> أخيتاتون · إخناتون · التخطيط · الطاقة الشمسية · الذكاء الاصطناعي</div>
+<div class="qz" data-answer="0" data-star="l8-1"><div class="q">مدينة أخيتاتون بناها مين؟</div><div class="opts"><button class="opt" data-v="0">الملك إخناتون</button><button class="opt" data-v="1">توت عنخ آمون</button><button class="opt" data-v="2">رمسيس الثاني</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l8-2"><div class="q">التخطيط الجيد للمدن بيحل مشكلة إيه؟</div><div class="opts"><button class="opt" data-v="0">التلوث والازدحام</button><button class="opt" data-v="1">السياحة</button><button class="opt" data-v="2">التعليم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l8-3"><div class="q">مصدر الطاقة النظيفة اللي هنستخدمه في المستقبل ...</div><div class="opts"><button class="opt" data-v="0">الفحم</button><button class="opt" data-v="1">الشمس</button><button class="opt" data-v="2">البترول</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l9">
+<h2>📍 الدرس الخامس: أين تقع محافظتي؟</h2>
+<ul class="pts"><li>مصر اتقسمت لمحافظات لتسهيل إدارتها وتنظيم شئونها، وكل محافظة جزء من الدولة بيضم مجموعة من المراكز أو الأحياء.</li><li>تصنيف المحافظات: محافظات الوجه البحري زي القاهرة والإسكندرية والشرقية والمنوفية والبحيرة، ومحافظات الوجه القبلي زي الجيزة والفيوم والمنيا وقنا وأسوان، ومحافظات الحدود الصحراوية زي شمال وجنوب سيناء والبحر الأحمر والوادي الجديد ومطروح.</li><li>القاهرة عاصمة مصر ومن أقدم العواصم التاريخية في العالم، واشتهرت بأسماء زي «جوهرة الشرق» و«مدينة الألف مئذنة».</li><li>الدولة أنشأت العاصمة الإدارية الجديدة شرق محافظة القاهرة، وبتعتمد على التكنولوجيا الحديثة والطاقة النظيفة.</li><li>لكل محافظة شعار بيعبر عنها، وشعار القاهرة فيه شمس ساطعة خلف الجامع الأزهر ومكتوب عليه «القاهرة».</li></ul>
+<div class="words"><b>كلمات مهمة:</b> المحافظة · الوجه البحري · الوجه القبلي · العاصمة · شعار المحافظة</div>
+<div class="qz" data-answer="0" data-star="l9-1"><div class="q">القاهرة محافظة من ...</div><div class="opts"><button class="opt" data-v="0">الوجه البحري</button><button class="opt" data-v="1">الوجه القبلي</button><button class="opt" data-v="2">الحدود الصحراوية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l9-2"><div class="q">العاصمة الإدارية الجديدة موجودة فين؟</div><div class="opts"><button class="opt" data-v="0">شرق القاهرة</button><button class="opt" data-v="1">غرب الإسكندرية</button><button class="opt" data-v="2">جنوب أسوان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l9-3"><div class="q">مين عاصمة مصر؟</div><div class="opts"><button class="opt" data-v="0">الإسكندرية</button><button class="opt" data-v="1">القاهرة</button><button class="opt" data-v="2">الجيزة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3"><h2>🇪🇬 الوحدة الثالثة: مصر وطننا</h2><div class="sub">هنتعرف على علم مصر، وموقع مصر على خريطة العالم، وتضاريس أرضنا الجميلة، وثروات مصر الطبيعية والبشرية، والمعالم التاريخية.</div></div>
+<div class="card" id="l10">
+<h2>🇪🇬 الدرس الأول: عَلَم وطننا مصر</h2>
+<ul class="pts"><li>علم الدولة رمز ليها بيمثلها وبينقل تاريخها وشعبها، وبنرفعه في طابور الصباح وفي المؤتمرات والمناسبات الدولية وبنردد النشيد الوطني «بلادي بلادي».</li><li>المصريون القدماء من أوائل الشعوب اللي استخدموا الرايات لتمييز أقاليمهم ومدنهم، وكانت مصر مملكتين: مملكة الشمال شعارها نبات البردي، ومملكة الجنوب شعارها نبات اللوتس.</li><li>علم مصر مستطيل أفقي من ثلاثة ألوان، وفي وسطه النسر الذهبي ومكتوب على قاعدته «جمهورية مصر العربية».</li><li>معاني الألوان: الأحمر دم الشهداء اللي ضحوا من أجل الوطن، والأبيض النقاء والرخاء والسلام.</li><li>علم مصر اتغير أكتر من مرة في العصر الحديث، زي بعد ثورة يوليو 1952، وعند اتحاد مصر وسوريا سنة 1958 (الجمهورية العربية المتحدة).</li><li>من سلوكيات التعامل مع العلم: نحترمه ونرفعه في المناسبات، وممنوع نرسم عليه أو نسيء له.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> العلم · الرايات · النشيد الوطني · البردي واللوتس · الجمهورية العربية المتحدة</div>
+<div class="qz" data-answer="0" data-star="l10-1"><div class="q">اللون الأحمر في علم مصر بيرمز لإيه؟</div><div class="opts"><button class="opt" data-v="0">دم الشهداء</button><button class="opt" data-v="1">النقاء والسلام</button><button class="opt" data-v="2">الزراعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l10-2"><div class="q">مملكة الشمال كان شعارها نبات إيه؟</div><div class="opts"><button class="opt" data-v="0">اللوتس</button><button class="opt" data-v="1">البردي</button><button class="opt" data-v="2">النخيل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l10-3"><div class="q">علم مصر فيه في وسطه ...</div><div class="opts"><button class="opt" data-v="0">نسر ذهبي</button><button class="opt" data-v="1">هلال</button><button class="opt" data-v="2">نجمة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l11">
+<h2>🌐 الدرس الثاني: مصر على خريطة العالم</h2>
+<ul class="pts"><li>الكرة الأرضية بتتكون من يابس (قارات) وماء (محيطات)، ومساحة المياه حوالي 71% من مساحة الكرة الأرضية، وعشان كده بنسميها الكوكب المائي.</li><li>قارات العالم القديم: إفريقيا وآسيا وأوروبا. وقارات العالم الجديد: أمريكا الشمالية وأمريكا الجنوبية وأستراليا والقارة القطبية الجنوبية.</li><li>المحيطات خمسة: الهادي والأطلنطي والهندي والمتجمد الشمالي والمتجمد الجنوبي.</li><li>مصر في شمال شرق قارة إفريقيا، بتطل على البحر المتوسط شمالًا والبحر الأحمر شرقًا، وبيحدها ليبيا غربًا والسودان جنوبًا وفلسطين شرقًا.</li><li>موقع مصر المتميز ساعد على تواصلها مع الحضارات الأخرى، وقيام الحضارة المصرية القديمة، وزيادة النشاط التجاري مع إفريقيا عبر نهر النيل، ودورها في التجارة الدولية.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> اليابس والماء · القارات · المحيطات · الموقع الجغرافي · حدود مصر</div>
+<div class="qz" data-answer="1" data-star="l11-1"><div class="q">مساحة المياه حوالي كام من مساحة الكرة الأرضية؟</div><div class="opts"><button class="opt" data-v="0">نصها</button><button class="opt" data-v="1">71%</button><button class="opt" data-v="2">30%</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l11-2"><div class="q">مصر بتطل على البحر المتوسط من جهة ...</div><div class="opts"><button class="opt" data-v="0">الشمال</button><button class="opt" data-v="1">الجنوب</button><button class="opt" data-v="2">الغرب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l11-3"><div class="q">عدد محيطات العالم ...</div><div class="opts"><button class="opt" data-v="0">ثلاثة</button><button class="opt" data-v="1">خمسة</button><button class="opt" data-v="2">سبعة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l12">
+<h2>⛰️ الدرس الثالث: تضاريس أرضنا الجميلة</h2>
+<ul class="pts"><li>التضاريس هي أشكال سطح الأرض المختلفة ما بين مرتفعات ومنخفضات، وبنعرفها من ألوان خريطة الارتفاع.</li><li>الجبل أرض شديدة الارتفاع وقمته تزيد عن 1000 متر وجوانبه شديدة الانحدار، والتل أرض مرتفعة قمتها أقل من كده، والهضبة مساحة أرض مرتفعة ومستوية، والمنخفض أرض منخفضة عما حولها، والسهل الفيضي مساحة مستوية قليلة الارتفاع كوّنها النهر.</li><li>في مصر جبال البحر الأحمر في الصحراء الشرقية، وجبل سانت كاترين في جنوب سيناء وهو أعلى قمة جبلية في مصر، وهضبة الجلف الكبير في جنوب غرب مصر.</li><li>مصر بتطل على البحر المتوسط شمالًا والبحر الأحمر شرقًا، ونهر النيل بيجري من الجنوب للشمال ويصب في البحر المتوسط.</li><li>السهول الساحلية على البحر المتوسط واسعة، أما على البحر الأحمر فضيّقة بسبب اقتراب الجبال منها.</li><li>المصريون القدماء استفادوا من الجبال والهضاب في الحصول على المعادن اللي صنعوا بيها أدواتهم.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> التضاريس · الجبل · الهضبة · المنخفض · السهل الفيضي · جبل سانت كاترين</div>
+<div class="qz" data-answer="0" data-star="l12-1"><div class="q">أعلى قمة جبلية في مصر ...</div><div class="opts"><button class="opt" data-v="0">جبل سانت كاترين</button><button class="opt" data-v="1">هضبة الجلف الكبير</button><button class="opt" data-v="2">جبال البحر الأحمر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l12-2"><div class="q">السهول الساحلية على البحر الأحمر ...</div><div class="opts"><button class="opt" data-v="0">واسعة جدًا</button><button class="opt" data-v="1">ضيّقة</button><button class="opt" data-v="2">مش موجودة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l12-3"><div class="q">نهر النيل بيصب في ...</div><div class="opts"><button class="opt" data-v="0">البحر الأحمر</button><button class="opt" data-v="1">البحر المتوسط</button><button class="opt" data-v="2">بحيرة ناصر</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l13">
+<h2>💎 الدرس الرابع: ثروات مصر الطبيعية والبشرية</h2>
+<ul class="pts"><li>الموارد الطبيعية نوعين: موارد متجددة بتتجدد باستمرار وغير قابلة للنفاد زي المياه وطاقة الشمس والرياح، وموارد غير متجددة موجودة بكميات محدودة وبتستغرق آلاف السنين لتتجدد زي البترول والمعادن.</li><li>لازم نحافظ على الموارد غير المتجددة لأنها محدودة: نرشد الاستهلاك، ونعيد التدوير، ومش نسرف في الماء والكهرباء.</li><li>الثروة البشرية هي أهم موارد مصر، والدولة بتهتم بالتعليم والصحة عشان تنميها.</li><li>من النماذج المشرفة: الدكتور طه حسين الأديب الكبير، والدكتور جمال حمدان الجغرافي الشهير، والدكتور مصطفى السيد اللي طوّر علاج للسرطان باستخدام جزيئات الذهب.</li><li>الحفاظ على الموارد الطبيعية هو الطريق للحياة المستدامة اللي بتضمن حق الأجيال الجاية.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> موارد متجددة · موارد غير متجددة · الثروة البشرية · التنمية المستدامة</div>
+<div class="qz" data-answer="1" data-star="l13-1"><div class="q">البترول والمعادن موارد إيه؟</div><div class="opts"><button class="opt" data-v="0">متجددة</button><button class="opt" data-v="1">غير متجددة</button><button class="opt" data-v="2">بشرية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l13-2"><div class="q">مين اللي طوّر علاج للسرطان بجزيئات الذهب؟</div><div class="opts"><button class="opt" data-v="0">د. طه حسين</button><button class="opt" data-v="1">د. مصطفى السيد</button><button class="opt" data-v="2">د. جمال حمدان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l13-3"><div class="q">من الموارد المتجددة ...</div><div class="opts"><button class="opt" data-v="0">المياه وطاقة الشمس</button><button class="opt" data-v="1">البترول</button><button class="opt" data-v="2">الحديد</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l14">
+<h2>🏛️ الدرس الخامس: المعالم التاريخية في مصر</h2>
+<ul class="pts"><li>المعلم التاريخي مبنى أو مكان قديم بيشهد على حضارة من الحضارات وبيعكس هوية البلد.</li><li>من معالم مصر: هرم زوسر المدرج في سقارة بالجيزة (أول بناء حجري ضخم في التاريخ)، وأهرامات الجيزة، ومعابد الكرنك بالأقصر، ودير سانت كاترين في جنوب سيناء، والمسرح الروماني بالإسكندرية، والجامع الأزهر، والمتحف المصري الكبير.</li><li>المعالم التاريخية ثروة قومية: بتعلمنا تاريخ أجدادنا، وبتوفر فرص عمل بالسياحة، وبتزيد مكانة مصر عالميًا.</li><li>واجبنا نحافظ على المعالم: ممنوع نكتب أسماءنا على الآثار، ونحترم قواعد الزيارة، ونكون سفراء لبلدنا ونترك انطباعًا جيدًا عند السائحين.</li><li>كل دولة ليها معالمها الشهيرة: الأهرامات في مصر، وبرج إيفل في فرنسا، والمسجد الأقصى في فلسطين.</li></ul>
+<div class="words"><b>كلمات مهمة:</b> المعلم التاريخي · هرم زوسر · معابد الكرنك · دير سانت كاترين · السياحة</div>
+<div class="qz" data-answer="0" data-star="l14-1"><div class="q">هرم زوسر المدرج موجود فين؟</div><div class="opts"><button class="opt" data-v="0">سقارة بالجيزة</button><button class="opt" data-v="1">الأقصر</button><button class="opt" data-v="2">أسوان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l14-2"><div class="q">أول بناء حجري ضخم في التاريخ هو ...</div><div class="opts"><button class="opt" data-v="0">أهرامات الجيزة</button><button class="opt" data-v="1">هرم زوسر المدرج</button><button class="opt" data-v="2">معابد الكرنك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l14-3"><div class="q">المعالم التاريخية بتوفر للمصريين ...</div><div class="opts"><button class="opt" data-v="0">وظائف بالسياحة</button><button class="opt" data-v="1">بترول</button><button class="opt" data-v="2">معادن</button></div><div class="fb"></div></div>
+</div>
+</div>
+<div class="tabpane" id="pane-assess">
+<div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الثلاث. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="0" data-star="asm-1"><div class="q">المخطط بيفيدنا في إيه؟</div><div class="opts"><button class="opt" data-v="0">معرفة تفاصيل المكان أوضح من الكلام</button><button class="opt" data-v="1">قياس درجة الحرارة</button><button class="opt" data-v="2">معرفة الطقس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-2"><div class="q">بين كل اتجاهين أصليين يوجد ...</div><div class="opts"><button class="opt" data-v="0">اتجاه فرعي</button><button class="opt" data-v="1">اتجاه أصلي تالت</button><button class="opt" data-v="2">نجم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="asm-3"><div class="q">البوصلة فيها إبرة مغناطيسية بتشير دائمًا إلى ...</div><div class="opts"><button class="opt" data-v="0">الجنوب</button><button class="opt" data-v="1">الشمال المغناطيسي</button><button class="opt" data-v="2">الشرق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-4"><div class="q">النجم القطبي في السماء بيشير إلى اتجاه ...</div><div class="opts"><button class="opt" data-v="0">الشمال</button><button class="opt" data-v="1">الغرب</button><button class="opt" data-v="2">الجنوب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-5"><div class="q">الخريطة هي رسم مصغر لسطح الأرض باستخدام ...</div><div class="opts"><button class="opt" data-v="0">الرموز والألوان ومقياس الرسم</button><button class="opt" data-v="1">الأرقام بس</button><button class="opt" data-v="2">الصور بس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-6"><div class="q">عنوان الخريطة بيوضح لنا ...</div><div class="opts"><button class="opt" data-v="0">موضوع الخريطة</button><button class="opt" data-v="1">لون الخريطة</button><button class="opt" data-v="2">سعر الخريطة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-7"><div class="q">اللون البني على الخريطة معناه ...</div><div class="opts"><button class="opt" data-v="0">المناطق المرتفعة</button><button class="opt" data-v="1">البحار</button><button class="opt" data-v="2">السهول</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-8"><div class="q">مريم الإسترلابي تفوقت في ...</div><div class="opts"><button class="opt" data-v="0">علم الفلك</button><button class="opt" data-v="1">الطب</button><button class="opt" data-v="2">الزراعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-9"><div class="q">GPS بيعتمد في تحديد المواقع على ...</div><div class="opts"><button class="opt" data-v="0">الأقمار الصناعية</button><button class="opt" data-v="1">البوصلة المغناطيسية</button><button class="opt" data-v="2">النجوم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-10"><div class="q">الصور الجوية بتتُلتقط بواسطة ...</div><div class="opts"><button class="opt" data-v="0">الطائرات</button><button class="opt" data-v="1">الأقمار الصناعية</button><button class="opt" data-v="2">السفن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-11"><div class="q">البرديات من المصادر ...</div><div class="opts"><button class="opt" data-v="0">الأولية</button><button class="opt" data-v="1">الثانوية</button><button class="opt" data-v="2">الحديثة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-12"><div class="q">«الشمس تشرق من الشرق» العبارة دي ...</div><div class="opts"><button class="opt" data-v="0">حقيقة</button><button class="opt" data-v="1">رأي</button><button class="opt" data-v="2">شائعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-13"><div class="q">المدينة بتتكون من عدة ...</div><div class="opts"><button class="opt" data-v="0">أحياء</button><button class="opt" data-v="1">قرى</button><button class="opt" data-v="2">مزارع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-14"><div class="q">المناطق الترفيهية بتساعد على ...</div><div class="opts"><button class="opt" data-v="0">تنقية الهواء</button><button class="opt" data-v="1">زيادة التلوث</button><button class="opt" data-v="2">بناء المصانع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-15"><div class="q">الكنيسة المعلقة اتسمت كده لأنها اتبنت فوق ...</div><div class="opts"><button class="opt" data-v="0">برجين من بقايا حصن عسكري</button><button class="opt" data-v="1">تلة رملية</button><button class="opt" data-v="2">جزيرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-16"><div class="q">من وسائل المواصلات الحديثة في مصر ...</div><div class="opts"><button class="opt" data-v="0">مترو الأنفاق</button><button class="opt" data-v="1">العربة الحنطور</button><button class="opt" data-v="2">المراكب الشراعية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-17"><div class="q">مبادرة «مليون صحة» هدفها ...</div><div class="opts"><button class="opt" data-v="0">الكشف المبكر عن الأمراض</button><button class="opt" data-v="1">بناء المدارس</button><button class="opt" data-v="2">رصف الطرق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-18"><div class="q">مدينة أخيتاتون موجودة حاليًا في ...</div><div class="opts"><button class="opt" data-v="0">تل العمارنة بالمنيا</button><button class="opt" data-v="1">الإسكندرية</button><button class="opt" data-v="2">أسوان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-19"><div class="q">محافظة أسوان من محافظات ...</div><div class="opts"><button class="opt" data-v="0">الوجه القبلي</button><button class="opt" data-v="1">الوجه البحري</button><button class="opt" data-v="2">الحدود الصحراوية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-20"><div class="q">مملكة الجنوب في مصر القديمة كان شعارها نبات ...</div><div class="opts"><button class="opt" data-v="0">اللوتس</button><button class="opt" data-v="1">البردي</button><button class="opt" data-v="2">القمح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-21"><div class="q">مصر بتحدها من الغرب دولة ...</div><div class="opts"><button class="opt" data-v="0">ليبيا</button><button class="opt" data-v="1">السودان</button><button class="opt" data-v="2">فلسطين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-22"><div class="q">السهل الفيضي بيتكوّن بفعل ...</div><div class="opts"><button class="opt" data-v="0">النهر</button><button class="opt" data-v="1">الرياح</button><button class="opt" data-v="2">البحر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-23"><div class="q">من الموارد غير المتجددة ...</div><div class="opts"><button class="opt" data-v="0">البترول</button><button class="opt" data-v="1">طاقة الشمس</button><button class="opt" data-v="2">المياه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-24"><div class="q">أهرامات الجيزة من ...</div><div class="opts"><button class="opt" data-v="0">المعالم التاريخية</button><button class="opt" data-v="1">المناطق الصناعية</button><button class="opt" data-v="2">الأماكن الخدمية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="asm-25"><div class="q">الحفاظ على المعالم التاريخية واجب على ...</div><div class="opts"><button class="opt" data-v="0">كل مصري</button><button class="opt" data-v="1">وزارة السياحة بس</button><button class="opt" data-v="2">الأجانب</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div>
+</div>
+<div class="tabpane" id="pane-exams">
+<div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">ستة امتحانات كاملة على مواصفات ورقة امتحان الدراسات الاجتماعية للوزارة (30 درجة، 30 مفردة، والوحدات بنسب 30% / 33% / 37%)، كل امتحان باسم محافظة، والأسئلة متغيرة بينهم.</div><div class="tip">الامتحانات الستة هتتنزل هنا على التابات: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div>
 </div>
 
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
