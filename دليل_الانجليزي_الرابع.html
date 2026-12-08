@@ -1,148 +1,324 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل اللغة الإنجليزية الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #06b6d4;
-      --primary-dark: #0e7490;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect 4 · اللغة الإنجليزية الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.95}
+.words{background:#ecfeff;border:1px solid #a5f3fc;border-radius:14px;padding:10px 14px;margin:10px 0;direction:ltr;text-align:left;line-height:2.1}
+.words b{color:#0e7490;direction:rtl;display:block;margin-bottom:4px;text-align:right}
+.words span.w{display:inline-block;margin:2px 14px 2px 0}
+.words span.w i{color:#0e7490;font-style:normal;direction:rtl;unicode-bidi:embed}
+.sents{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:10px 16px;margin:10px 0;direction:ltr;text-align:left}
+.sents b{color:#15803d;direction:rtl;display:block;margin-bottom:6px;text-align:right}
+.sents ul{margin:0;padding-inline-start:20px}
+.sents li{margin:5px 0;font-weight:700}
+.gram{background:#eef2ff;border:1px solid #c7d2fe;border-radius:14px;padding:10px 16px;margin:10px 0}
+.gram b.gt{color:#4338ca;display:block;margin-bottom:6px}
+.gram .en{display:block;direction:ltr;text-align:left;background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;font-family:Poppins,Cairo,sans-serif;font-weight:600}
+.gram .en span{display:block;margin:3px 0}
+.story{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:10px 16px;margin:10px 0}
+.story b{color:#c2410c}
+.story .en{direction:ltr;text-align:left;display:block;margin:6px 0}
+#pane-learn .q,#pane-learn .opt,#pane-assess .q,#pane-assess .opt,#pane-exams .q,#pane-exams .opt{direction:ltr;text-align:left}
+</style>
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج Connect Plus 4 المعتمد</div>
-    <h1 class="hero-title">دليل اللغة الإنجليزية التفاعلي الشامل (Connect Plus 4)</h1>
-    <p class="hero-sub">الوحدات الست كاملة من كتاب المعاصر Connect Plus مع الصور التوضيحية وروابط الشرح التفاعلي والملخصات.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 1: I Feel Good!</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Digestive & respiratory systems, healthy habits, and conjunctions (and / but).</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_English_الرابع_الابتدائي/images/moasser_connect_plus/g4_connect_plus_digestive_respiratory.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit1_I_Feel_Good.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit1_I_Feel_Good.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 2: Desert Animals</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Camels, fennec fox, steppe eagle, rhim gazelle, and comparative adjectives.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_English_الرابع_الابتدائي/images/moasser_connect_plus/g4_connect_plus_ecosystems.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit2_Desert_Animals.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit2_Desert_Animals.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 3: Why Plants Green?</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Plant cells, seed germination, plant habitats in Egypt, and superlative adjectives.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit3_Why_Are_Plants_Green.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit3_Why_Are_Plants_Green.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 4: Where Do You Live?</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Houseboats, apartments, tents, rooms, furniture, and prepositions of place.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit4_Where_Do_You_Live.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit4_Where_Do_You_Live.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 5: Where Do You Work?</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 5</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Electricians, plumbers, mail carriers, garbage collectors, and electrical safety.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit5_Where_Do_You_Work.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit5_Where_Do_You_Work.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>Unit 6: What Do You Do?</span><span class="en" style="font-size:13px; color:var(--primary);">Unit 6</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">Fishing, farming, mining, and tourism industries, and asking/giving directions.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit6_What_Do_You_Do.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Unit6_What_Do_You_Do.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_English_الرابع_الابتدائي/Monthly_Exams_English_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Final_Term_Exams_English_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Final_Revision_English_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_English_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="hero" style="background:linear-gradient(135deg,#0f766e,#0ea5e9 55%,#fde68a)">
+  <div class="badge">اللغة الإنجليزية (Connect 4) · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>English · Connect 4 · الصف الرابع 🎒</h1>
+  <p>الوحدات الستة بترتيب كتاب الوزارة نفسه: كلمات الوحدة، القراءة، القاعدة، والتدريب.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">الشرح بالعربي بسيط، والكلمات والجُمل والأسئلة كلها بالإنجليزي زي الامتحان. كل كارت فيه تدريب بالنجوم، وفي الآخر تقييم كبير وامتحانات محافظات.</span></p>
+  <div class="mascot">🎒</div>
+</div>
+<div class="map"><a class="node" href="#u1">Unit 1</a><a class="node" href="#u1s">Story 1</a><a class="node" href="#u2">Unit 2</a><a class="node" href="#u2c">Unit 2 · Egypt</a><a class="node" href="#u3">Unit 3</a><a class="node" href="#u3s">Story 3</a><a class="node" href="#u4">Unit 4</a><a class="node" href="#u4n">Big Numbers</a><a class="node" href="#u5">Unit 5</a><a class="node" href="#u5j">Jobs</a><a class="node" href="#u6">Unit 6</a><a class="node" href="#gr">Grammar</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn"><div class="card" id="u1">
+<h2>👁️ Unit 1: The Five Senses</h2>
+<div class="sub">الوحدة الأولى: الحواس الخمس، والعادات الصحية، وبنحكي عن يومنا بالترتيب.</div>
+<ul class="pts"><li>إحنا بنعرف الدنيا بحواسنا الخمسة: بنشوف بعنينا، بنسمع بوداننا، بنشم بأنفنا، بندوق بلساننا، وبنلمس بإيدينا.</li><li>العين هي اللي بتشوف، والأذن بتسمع، والأنف بيشم، واللسان بيدوق، والإيد بتلمس. الحواس دي هي اللي بتدينا طاقة ومخ صاحي.</li><li>بنحكي عن العادات اليومية بالـ <b>present simple</b>: <span dir="ltr">I brush my teeth every day.</span></li><li>لو اللي بيتكلم هو أو هي أو حاجة مفردة، بنزوّد على الفعل <b>-s / -es / -ies</b>: <span dir="ltr">He plays · She brushes · She carries.</span></li><li>ولو عايزين نحكي عن الترتيب، بنستخدم كلمات الترتيب: <b>First · Next · Then · After that · Finally</b>.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">taste = يدوق</span><span class="w">smell = يشم</span><span class="w">see = يشوف</span><span class="w">hear = يسمع</span><span class="w">touch = يلمس</span><span class="w">senses = الحواس</span><span class="w">energy = طاقة</span><span class="w">habits = عادات</span><span class="w">sharp mind = مخ صاحي</span><span class="w">healthy = صحي</span><span class="w">owner = صاحب</span><span class="w">greedy = طمّاع</span><span class="w">coin = عملة معدنية</span><span class="w">jingling = رنّة العملات</span><span class="w">share = يشارك</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>I use my eyes to see.</li><li>I use my ears to hear.</li><li>He plays football every day.</li><li>She brushes her teeth every day.</li><li>Some children play sports after school.</li></ul></div>
+<div class="gram"><b class="gt">Present Simple – Affirmative (المضارع البسيط – المثبت)</b><div class="en"><span>I / You / We / They + verb → <b>Some children play sports after school.</b></span><span>He / She / It + verb + s / es / ies → <b>He plays football every day.</b></span><span><b>He brushes</b> his teeth every day. · <b>She carries</b> her backpack every day.</span></div></div>
+<div class="qz" data-answer="0" data-star="u1-1"><div class="q">I use my ears to ___.</div><div class="opts"><button class="opt" data-v="0">hear</button><button class="opt" data-v="1">see</button><button class="opt" data-v="2">smell</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1-2"><div class="q">I ___ food with my tongue.</div><div class="opts"><button class="opt" data-v="0">hear</button><button class="opt" data-v="1">taste</button><button class="opt" data-v="2">touch</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1-3"><div class="q">He ___ his teeth every day.</div><div class="opts"><button class="opt" data-v="0">brush</button><button class="opt" data-v="1">brushing</button><button class="opt" data-v="2">brushes</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1-4"><div class="q">My sister ___ English every day.</div><div class="opts"><button class="opt" data-v="0">studies</button><button class="opt" data-v="1">study</button><button class="opt" data-v="2">studys</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1-5"><div class="q">Sarah does exercises in the ___.</div><div class="opts"><button class="opt" data-v="0">library</button><button class="opt" data-v="1">garden</button><button class="opt" data-v="2">classroom</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1-6"><div class="q">For breakfast, Sarah drinks ___.</div><div class="opts"><button class="opt" data-v="0">tea</button><button class="opt" data-v="1">coffee</button><button class="opt" data-v="2">milk</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1-7"><div class="q">Which word shows the order of events?</div><div class="opts"><button class="opt" data-v="0">Finally</button><button class="opt" data-v="1">Greedy</button><button class="opt" data-v="2">Sharp</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1-8"><div class="q">Read, order and write: plays / he / every day / football</div><div class="opts"><button class="opt" data-v="0">He every day plays football.</button><button class="opt" data-v="1">He plays football every day.</button><button class="opt" data-v="2">Plays he football every day.</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1s">
+<h2>🍲 Story 1: Goha's Great Meal</h2>
+<div class="sub">قصة جحا وريحة الشوربة: الذكاء بيرد على الطمع.</div>
+<ul class="pts"><li>جحا كان جعان جدًا ومكانش معاه فلوس ياكل، فقعد جنب مطعم وبدأ يشم ريحة الشوربة.</li><li>صاحب المطعم طلعله وقاله: إنت بتاكل من ريحة أكلي، لازم تدفع!</li><li>جحا طلّع العملات المعدنية من جيبه وقرقعها جنب ودن الراجل، وقاله: الريحة بتتاكل بالصوت. يعني الصوت بتاع الفلوس ثمن الريحة.</li><li>الدرس: الطمع بيخسر صاحبه، والذكاء بيلاقي حل من غير خناق.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">hungry = جعان</span><span class="w">enough = كفاية</span><span class="w">soup = شوربة</span><span class="w">smell = ريحة / يشم</span><span class="w">owner = صاحب</span><span class="w">pay = يدفع</span><span class="w">coin = عملة</span><span class="w">clever = ذكي</span><span class="w">share = يشارك</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>Goha was walking through the market.</li><li>He didn't have enough money.</li><li>Goha paid the owner the sound of his coins.</li></ul></div>
+<div class="qz" data-answer="2" data-star="u1s-1"><div class="q">Goha felt ___ after smelling the delicious soup.</div><div class="opts"><button class="opt" data-v="0">angrier</button><button class="opt" data-v="1">sleepy</button><button class="opt" data-v="2">less hungry</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1s-2"><div class="q">The owner of the restaurant wanted Goha to ___.</div><div class="opts"><button class="opt" data-v="0">pay for the smell</button><button class="opt" data-v="1">cook the soup</button><button class="opt" data-v="2">clean the table</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1s-3"><div class="q">Goha paid the owner with ___.</div><div class="opts"><button class="opt" data-v="0">real money</button><button class="opt" data-v="1">the sound of his coins</button><button class="opt" data-v="2">a bowl of soup</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1s-4"><div class="q">The owner was happy to see Goha enjoying the smell of the soup.</div><div class="opts"><button class="opt" data-v="0">True</button><button class="opt" data-v="1">False</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1s-5"><div class="q">What is the lesson of the story?</div><div class="opts"><button class="opt" data-v="0">Being clever can solve a problem without a fight.</button><button class="opt" data-v="1">Soup is always free.</button><button class="opt" data-v="2">Never walk in a market.</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2">
+<h2>🤝 Unit 2: My Community</h2>
+<div class="sub">الوحدة التانية: حيّنا ومشاكله وحلولها، وإزاي نساعد.</div>
+<ul class="pts"><li>الحي بيتحسّن لما كل واحد يساعد: نلمّ الزبالة، نزرع، نساعد الناس، ونتطوّع.</li><li>بنعرف مشاكل الحي: زحمة المرور، والزبالة اللي على الأرض.</li><li>الحلول بسيطة: حطّ سلات زبالة في كل مكان، واستخدم أتوبيس المدرسة بدل العربية.</li><li>في القاعدة بنتعلم النفي والسؤال في المضارع البسيط: <span dir="ltr">Cars don't move quickly in the morning.</span> و<span dir="ltr">Do you know how to solve this problem?</span></li><li>ولو الفاعل هو أو هي: <span dir="ltr">He doesn't throw trash. · Does she help?</span></li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">collect = يجمع</span><span class="w">volunteer = يتطوّع</span><span class="w">feed = يطعم</span><span class="w">community = مجتمع / حي</span><span class="w">neighbor = جار</span><span class="w">neighborhood = حي</span><span class="w">solution = حل</span><span class="w">problem = مشكلة</span><span class="w">trash bin = سلة زبالة</span><span class="w">traffic = زحمة</span><span class="w">culture = ثقافة</span><span class="w">festival = مهرجان</span><span class="w">harvest = حصاد</span><span class="w">sugarcane = قصب</span><span class="w">turban = عمامة</span><span class="w">history = تاريخ</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>Cars don't move quickly in the morning.</li><li>Do you know how to solve this problem?</li><li>We put trash in the bins.</li><li>The bus helps reduce traffic.</li></ul></div>
+<div class="gram"><b class="gt">Present Simple – Negative & Questions (النفي والسؤال)</b><div class="en"><span>I / You / We / They <b>don't</b> + verb → <b>Cars don't move quickly.</b></span><span>He / She / It <b>doesn't</b> + verb → <b>He doesn't throw trash on the ground.</b></span><span><b>Do</b> you know how to solve this problem? · <b>Does</b> she help her neighbors?</span></div></div>
+<div class="qz" data-answer="1" data-star="u2-1"><div class="q">Cars ___ move quickly in the morning.</div><div class="opts"><button class="opt" data-v="0">doesn't</button><button class="opt" data-v="1">don't</button><button class="opt" data-v="2">aren't</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2-2"><div class="q">___ you know how to solve this problem?</div><div class="opts"><button class="opt" data-v="0">Does</button><button class="opt" data-v="1">Are</button><button class="opt" data-v="2">Do</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2-3"><div class="q">He ___ throw trash on the ground.</div><div class="opts"><button class="opt" data-v="0">doesn't</button><button class="opt" data-v="1">don't</button><button class="opt" data-v="2">isn't</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2-4"><div class="q">We put trash in the ___.</div><div class="opts"><button class="opt" data-v="0">ground</button><button class="opt" data-v="1">bin</button><button class="opt" data-v="2">street</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2-5"><div class="q">Traffic happens because there are many ___ on the road.</div><div class="opts"><button class="opt" data-v="0">bins</button><button class="opt" data-v="1">trees</button><button class="opt" data-v="2">cars</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2-6"><div class="q">Which is a solution to traffic near schools?</div><div class="opts"><button class="opt" data-v="0">Use the school bus instead of cars.</button><button class="opt" data-v="1">Throw trash on the ground.</button><button class="opt" data-v="2">Walk in the street.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2-7"><div class="q">A person who lives near you is your ___.</div><div class="opts"><button class="opt" data-v="0">teacher</button><button class="opt" data-v="1">neighbor</button><button class="opt" data-v="2">guide</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2c">
+<h2>🇪🇬 Unit 2 · Egypt, My Culture</h2>
+<div class="sub">مصر فيها منطقتين مختلفين في العادات والملابس والأكل.</div>
+<ul class="pts"><li>مصر فيها منطقتين: <b>الدلتا</b> في الشمال، و<b>الصعيد</b> في الجنوب. وكل منطقة ليها تقاليد وثقافة.</li><li>في الدلتا: بيحتفلوا بعيد الربيع، والفلاحين بيزرعوا الأرز والقطن، وناس كتير بتشتغل في المصانع وبتعمل حرف جميلة، والستات بتعمل هدوم.</li><li>في الصعيد: بيحتفلوا بحصاد القصب بمهرجانات كبيرة، وبيعملوا الفخار والسجاد بأيديهم، والبيوت في النوبة ملوّنة بألوان زاهية.</li><li>اللبس: في الدلتا جلابية أو هدوم حديثة، وفي الصعيد جلابية وطربوش/عمامة.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">Delta = الدلتا</span><span class="w">Upper Egypt = الصعيد</span><span class="w">north = شمال</span><span class="w">south = جنوب</span><span class="w">traditions = تقاليد</span><span class="w">rice = أرز</span><span class="w">cotton = قطن</span><span class="w">factory = مصنع</span><span class="w">crafts = حرف</span><span class="w">pottery = فخار</span><span class="w">weave = ينسج</span><span class="w">carpet = سجادة</span><span class="w">Nubia = النوبة</span><span class="w">galabeya = جلابية</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>Egypt has two special regions: the Delta in the north and Upper Egypt in the south.</li><li>Farmers grow rice and cotton.</li><li>People celebrate the sugar cane harvest with big festivals.</li></ul></div>
+<div class="qz" data-answer="2" data-star="u2c-1"><div class="q">Egypt has two special regions: the Delta in the ___ and Upper Egypt in the ___.</div><div class="opts"><button class="opt" data-v="0">south / north</button><button class="opt" data-v="1">east / west</button><button class="opt" data-v="2">north / south</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2c-2"><div class="q">In the Delta, farmers grow ___.</div><div class="opts"><button class="opt" data-v="0">rice and cotton</button><button class="opt" data-v="1">sugar cane</button><button class="opt" data-v="2">bananas and grapes</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2c-3"><div class="q">People in Upper Egypt celebrate the ___ harvest.</div><div class="opts"><button class="opt" data-v="0">rice</button><button class="opt" data-v="1">sugar cane</button><button class="opt" data-v="2">cotton</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2c-4"><div class="q">In Nubia, houses are painted in ___ colors.</div><div class="opts"><button class="opt" data-v="0">dark</button><button class="opt" data-v="1">white</button><button class="opt" data-v="2">bright</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2c-5"><div class="q">In Upper Egypt, people make carpets by ___.</div><div class="opts"><button class="opt" data-v="0">hand</button><button class="opt" data-v="1">machine</button><button class="opt" data-v="2">computer</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2c-6"><div class="q">The Spring Festival is celebrated in the ___.</div><div class="opts"><button class="opt" data-v="0">Nubia</button><button class="opt" data-v="1">Delta</button><button class="opt" data-v="2">Sinai</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3">
+<h2>🦁 Unit 3: Animals in Our World</h2>
+<div class="sub">الوحدة التالتة: الحيوانات وبيوتها وأكلها، ومقارنة بين حيوان وحيوان.</div>
+<ul class="pts"><li>الحيوانات البرية محتاجة مكان آمن ومية نضيفة، والحيوانات الأليفة محتاجة رعاية كل يوم من صاحبها.</li><li>الطبيب البيطري (<b>vet</b>) بيكشف على صحة الحيوانات، ورجال الغابات (<b>forest officers</b>) بيحمّوا الحيوانات وبيوتها.</li><li>بنقارن بين اتنين بالـ <b>comparative adjectives</b>: بنزوّد <b>-er</b> على الصفة القصيرة.</li><li>لو الصفة بآخرها حرف متحرك + ساكن، بنضاعف الساكن: <span dir="ltr">big → bigger</span>.</li><li>ولو بآخرها <b>-e</b> بنزوّد <b>-r</b> بس: <span dir="ltr">safe → safer</span>، ولو بآخرها <b>-y</b> بنحوّلها <b>-i</b> وبنزوّد <b>-er</b>: <span dir="ltr">healthy → healthier</span>.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">forest = غابة</span><span class="w">guide = مرشد</span><span class="w">elephant = فيل</span><span class="w">monkey = قرد</span><span class="w">giraffe = زرافة</span><span class="w">zebra = حمار وحشي</span><span class="w">bear = دب</span><span class="w">vet = طبيب بيطري</span><span class="w">owner = صاحب</span><span class="w">endangered = مهدد بالانقراض</span><span class="w">Arabian Leopard = الفهد العربي</span><span class="w">dugong = الأطوم</span><span class="w">hunt = يصطاد</span><span class="w">weak = ضعيف</span><span class="w">trick = خدعة</span><span class="w">cave = كهف</span><span class="w">footprint = أثر قدم</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>A zebra is shorter than a giraffe.</li><li>Bears are bigger than dogs.</li><li>Cats are safer than lions.</li><li>Rabbits are healthier than other animals.</li><li>Elephants need bigger spaces than monkeys.</li></ul></div>
+<div class="gram"><b class="gt">Comparative Adjectives (المقارنة بين اتنين)</b><div class="en"><span>short → <b>shorter</b> · clean → <b>cleaner</b></span><span>big → <b>bigger</b> · safe → <b>safer</b> · healthy → <b>healthier</b></span><span>Pattern: <b>A is + adjective-er + than + B.</b></span></div></div>
+<div class="qz" data-answer="2" data-star="u3-1"><div class="q">Elephants are ___ than monkeys.</div><div class="opts"><button class="opt" data-v="0">big</button><button class="opt" data-v="1">biggest</button><button class="opt" data-v="2">bigger</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3-2"><div class="q">The weather today is ___ than yesterday.</div><div class="opts"><button class="opt" data-v="0">colder</button><button class="opt" data-v="1">cold</button><button class="opt" data-v="2">coldest</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3-3"><div class="q">Marwa is ___ than her sister.</div><div class="opts"><button class="opt" data-v="0">lazy</button><button class="opt" data-v="1">lazier</button><button class="opt" data-v="2">lazyer</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3-4"><div class="q">He is ___ than his brother.</div><div class="opts"><button class="opt" data-v="0">tall</button><button class="opt" data-v="1">tallest</button><button class="opt" data-v="2">taller</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3-5"><div class="q">Cats are ___ than lions.</div><div class="opts"><button class="opt" data-v="0">safer</button><button class="opt" data-v="1">safe</button><button class="opt" data-v="2">safest</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3-6"><div class="q">Who checks animals' health?</div><div class="opts"><button class="opt" data-v="0">an owner</button><button class="opt" data-v="1">a vet</button><button class="opt" data-v="2">a guide</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3-7"><div class="q">Which animal has a long neck?</div><div class="opts"><button class="opt" data-v="0">a zebra</button><button class="opt" data-v="1">a bear</button><button class="opt" data-v="2">a giraffe</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3s">
+<h2>🦊 Story 3: The Old Lion and The Fox</h2>
+<div class="sub">قصة الأسد العجوز والثعلب: نتعلم من أخطاء غيرنا.</div>
+<ul class="pts"><li>كان فيه أسد عجوز بقى ضعيف ومبقاش يقدر يصطاد، ففكّر في حيلة.</li><li>دخل الكهف وعمل نفسه مريض، ونادى على الحيوانات تزوره. كل حيوان يدخل الكهف مبيطلعش تاني، لأن الأسد كان بياكله.</li><li>الثعلب العاقل وقف برة الكهف وشاف آثار أقدام كتير داخلة ومفيش ولا أثر خارج. فمقالش لنفسه: أنا مش هدخل.</li><li>الأسد قاله: ادخل زورني. الثعلب رد: شكرًا، أنا بتعلم من أخطاء غيري، وجري بعيد وهو بيضحك.</li><li>الدرس: اللي بيبص على تجارب غيره بيسلم من نفس الغلط.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">old = عجوز</span><span class="w">weak = ضعيف</span><span class="w">hunt = يصطاد</span><span class="w">trick = حيلة / خدعة</span><span class="w">cave = كهف</span><span class="w">pretend = يتظاهر</span><span class="w">sick = مريض</span><span class="w">visit = يزور</span><span class="w">wise = عاقل</span><span class="w">footprint = أثر قدم</span><span class="w">entrance = مدخل</span><span class="w">mistake = غلطة</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>He was too weak to catch animals for food.</li><li>The lion pretended to be very sick.</li><li>I learn from the mistakes of others!</li></ul></div>
+<div class="qz" data-answer="0" data-star="u3s-1"><div class="q">Why couldn't the lion hunt?</div><div class="opts"><button class="opt" data-v="0">He was too weak.</button><button class="opt" data-v="1">He was too young.</button><button class="opt" data-v="2">He was too fast.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3s-2"><div class="q">The lion pretended to be ___.</div><div class="opts"><button class="opt" data-v="0">hungry</button><button class="opt" data-v="1">sick</button><button class="opt" data-v="2">happy</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3s-3"><div class="q">How did the fox know it was in danger?</div><div class="opts"><button class="opt" data-v="0">He heard the lion roar.</button><button class="opt" data-v="1">Another animal told him.</button><button class="opt" data-v="2">He saw footprints going in but none coming out.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3s-4"><div class="q">The fox went into the cave to visit the lion.</div><div class="opts"><button class="opt" data-v="0">False</button><button class="opt" data-v="1">True</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3s-5"><div class="q">What does "I learn from the mistakes of others" mean?</div><div class="opts"><button class="opt" data-v="0">I make the same mistake again.</button><button class="opt" data-v="1">I watch what happened to others and stay safe.</button><button class="opt" data-v="2">I don't listen to anyone.</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u4">
+<h2>🏛️ Unit 4: Egypt, My Homeland</h2>
+<div class="sub">الوحدة الرابعة: أشهر أماكن مصر، والأماكن اللي في مدينتنا، وحروف المكان.</div>
+<ul class="pts"><li>بنعرف أماكن مصر الشهيرة: الأهرامات، النيل، برج القاهرة، واحة سيوة، المتحف المصري، وخان الخليلي.</li><li>بنعرف أماكن المدينة: المستشفى، المدرسة، المكتبة، المول، المتحف، ومكتب البريد.</li><li>بنوصف مكان الحاجة بحروف المكان: <b>in · on · in front of · behind · next to · between</b>.</li><li>بنكتب بلوج عن مكان مشهور، وبندوّر على معلومة من نشرة سياحية عن واحة سيوة.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">Pyramids = الأهرامات</span><span class="w">Nile River = نهر النيل</span><span class="w">Cairo Tower = برج القاهرة</span><span class="w">Siwa Oasis = واحة سيوة</span><span class="w">Egyptian Museum = المتحف المصري</span><span class="w">Khan Al-Khalili Bazaar = خان الخليلي</span><span class="w">tour guide = مرشد سياحي</span><span class="w">tourists = سيّاح</span><span class="w">gifts = هدايا</span><span class="w">borrow = يستعير</span><span class="w">post office = مكتب بريد</span><span class="w">shopping mall = مول</span><span class="w">restaurant = مطعم</span><span class="w">monastery = دير</span><span class="w">tent = خيمة</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>The Siwa Oasis has lots of trees and water.</li><li>The Cairo Tower is very tall. We can see Cairo from the top.</li><li>We went to the Khan Al-Khalili Bazaar to buy gifts.</li><li>People used giant stones to build the Pyramids.</li></ul></div>
+<div class="gram"><b class="gt">Prepositions of Place (حروف المكان)</b><div class="en"><span><b>in</b> the box · <b>on</b> the box · <b>in front of</b> the box</span><span><b>behind</b> the box · <b>next to</b> the box · <b>between</b> the boxes</span></div></div>
+<div class="qz" data-answer="2" data-star="u4-1"><div class="q">The Siwa ___ has lots of trees and water.</div><div class="opts"><button class="opt" data-v="0">Tower</button><button class="opt" data-v="1">Bazaar</button><button class="opt" data-v="2">Oasis</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u4-2"><div class="q">The Cairo ___ is very tall.</div><div class="opts"><button class="opt" data-v="0">Tower</button><button class="opt" data-v="1">Oasis</button><button class="opt" data-v="2">Museum</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u4-3"><div class="q">We went to Khan Al-Khalili ___ to buy gifts.</div><div class="opts"><button class="opt" data-v="0">Museum</button><button class="opt" data-v="1">Bazaar</button><button class="opt" data-v="2">River</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u4-4"><div class="q">The cat is ___ the two boxes.</div><div class="opts"><button class="opt" data-v="0">in</button><button class="opt" data-v="1">on</button><button class="opt" data-v="2">between</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u4-5"><div class="q">I couldn't see the cat because it was ___ the boxes.</div><div class="opts"><button class="opt" data-v="0">behind</button><button class="opt" data-v="1">between</button><button class="opt" data-v="2">next to</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u4-6"><div class="q">Where do we borrow books?</div><div class="opts"><button class="opt" data-v="0">a post office</button><button class="opt" data-v="1">a library</button><button class="opt" data-v="2">a restaurant</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u4-7"><div class="q">Who shows tourists famous places?</div><div class="opts"><button class="opt" data-v="0">a vet</button><button class="opt" data-v="1">a carpenter</button><button class="opt" data-v="2">a tour guide</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u4n">
+<h2>🔢 Unit 4 · Big Numbers</h2>
+<div class="sub">الأرقام الكبيرة: المليون والمليار وإزاي نقراها.</div>
+<ul class="pts"><li><b>a billion</b> يعني ألف مليون. يعني <span dir="ltr">1,000,000,000 = one billion</span>.</li><li>بنقرا الرقم من اليمين للشمال في مجموعات: المئات، الآلاف، الملايين، المليارات.</li><li>مثال من الكتاب: <span dir="ltr">8,199,590,341</span> بنقراها: eight billion, one hundred ninety-nine million, five hundred ninety thousand, three hundred and forty-one.</li><li>عدد سكان الصين وصل سنة 1980 لحوالي مليار شخص.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">hundred = مئة</span><span class="w">thousand = ألف</span><span class="w">million = مليون</span><span class="w">billion = مليار</span><span class="w">population = عدد السكان</span><span class="w">reach = يوصل لـ</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>A billion is a thousand million.</li><li>4,000 is four thousand.</li><li>7,000,000,000 is seven billion.</li></ul></div>
+<div class="qz" data-answer="0" data-star="u4n-1"><div class="q">A billion is a thousand ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">hundred</button><button class="opt" data-v="2">thousand</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u4n-2"><div class="q">4,000 is four ___.</div><div class="opts"><button class="opt" data-v="0">hundred</button><button class="opt" data-v="1">thousand</button><button class="opt" data-v="2">million</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u4n-3"><div class="q">7,000,000,000 is seven ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">thousand</button><button class="opt" data-v="2">billion</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u4n-4"><div class="q">73,000,000 is seventy-three ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">billion</button><button class="opt" data-v="2">thousand</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u4n-5"><div class="q">8,199,590,341 — the first part is eight ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">billion</button><button class="opt" data-v="2">thousand</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u5">
+<h2>👷 Unit 5: A Day at Work</h2>
+<div class="sub">الوحدة الخامسة: الوظايف، واللبس، واللي بيعمله كل واحد، والتفضيل بين أكتر من اتنين.</div>
+<ul class="pts"><li>بنعرف وظايف كتير: دكتور، ممرض، مدرس، مهندس، رجل إطفاء، ضابط شرطة، نجار، مصور.</li><li>كل وظيفة ليها لبس وأدوات: الدكتور بالبالطو الأبيض، المهندس بالخوذة الصفراء، ورجل الإطفاء بالبدلة الواقية والخوذة التقيلة.</li><li>النجار بيصلّح ويبني بالخشب، ورجل الإطفاء بيستخدم خراطيم المية والسلالم وأنابيب الأكسجين.</li><li>بنفضّل حاجة على كل اللي حواليها بالـ <b>superlative</b>: بنزوّد <b>the -est</b>.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">doctor = دكتور</span><span class="w">nurse = ممرض</span><span class="w">teacher = مدرس</span><span class="w">engineer = مهندس</span><span class="w">firefighter = رجل إطفاء</span><span class="w">police officer = ضابط شرطة</span><span class="w">design = يصمم</span><span class="w">save people = ينقذ الناس</span><span class="w">mentor = مرشد</span><span class="w">wildlife photographer = مصور حياة برية</span><span class="w">puppets = عرايس</span><span class="w">voice-over actor = ممثل صوتي</span><span class="w">carpenter = نجار</span><span class="w">repair = يصلّح</span><span class="w">hammer = شاكوش</span><span class="w">nail = مسمار</span><span class="w">carelessly = بلا مبالاة</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>A doctor checks the health of sick people.</li><li>A firefighter saves people from fires.</li><li>An engineer designs buildings.</li><li>A nurse helps the doctors and patients.</li></ul></div>
+<div class="gram"><b class="gt">Superlative Adjectives (التفضيل)</b><div class="en"><span>short → <b>the shortest</b> · fast → <b>the fastest</b></span><span>big → <b>the biggest</b> · safe → <b>the safest</b> · healthy → <b>the healthiest</b></span><span>Pattern: <b>A is the + adjective-est + noun.</b></span></div></div>
+<div class="qz" data-answer="2" data-star="u5-1"><div class="q">A doctor ___ the health of sick people.</div><div class="opts"><button class="opt" data-v="0">designs</button><button class="opt" data-v="1">builds</button><button class="opt" data-v="2">checks</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5-2"><div class="q">A firefighter saves people from ___.</div><div class="opts"><button class="opt" data-v="0">fires</button><button class="opt" data-v="1">schools</button><button class="opt" data-v="2">farms</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u5-3"><div class="q">An engineer designs ___.</div><div class="opts"><button class="opt" data-v="0">birds</button><button class="opt" data-v="1">buildings</button><button class="opt" data-v="2">cakes</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u5-4"><div class="q">Who helps doctors and patients?</div><div class="opts"><button class="opt" data-v="0">An engineer</button><button class="opt" data-v="1">A police officer</button><button class="opt" data-v="2">A nurse</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5-5"><div class="q">The cheetah is the ___ animal.</div><div class="opts"><button class="opt" data-v="0">fastest</button><button class="opt" data-v="1">faster</button><button class="opt" data-v="2">fast</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u5-6"><div class="q">A carpenter works with ___.</div><div class="opts"><button class="opt" data-v="0">water</button><button class="opt" data-v="1">wood</button><button class="opt" data-v="2">paper</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u5-7"><div class="q">What does a doctor wear?</div><div class="opts"><button class="opt" data-v="0">a red uniform</button><button class="opt" data-v="1">a blue cap</button><button class="opt" data-v="2">a white coat</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u5j">
+<h2>🎭 Unit 5 · Four Amazing Jobs & Heroes</h2>
+<div class="sub">ناس بتحب شغلها: مرشدة، مصور حياة برية، عرايس، وممثل صوتي، ورجل إطفاء بيحمي حيّه.</div>
+<ul class="pts"><li><b>Noha</b> مرشدة بتساعد الطلبة الخجولين يبقوا شجعان، وبتفرح لما ياخدوا درجات حلوة.</li><li><b>Amr</b> مصور حياة برية بيصور الحيوانات، وبيستنى وقت طويل عشان ياخد أحسن صورة.</li><li><b>Salma</b> بتشتغل بالعرايس وبتحكي بيهم قصص للأطفال.</li><li><b>Adel</b> ممثل صوتي بيعمل أصوات الكرتون: صوت عالي وصوت واطي، سريع وبطيء.</li><li><b>Omar</b> رجل إطفاء: بيلبس بدلة واقية بخطوط صفراء وخوذة تقيلة، وبيستخدم خراطيم مية وسلالم وأنابيب أكسجين عشان ينقذ الناس.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">mentor = مرشد</span><span class="w">shy = خجول</span><span class="w">brave = شجاع</span><span class="w">marks = درجات</span><span class="w">wildlife = حياة برية</span><span class="w">faraway = بعيد</span><span class="w">puppet = عروسة</span><span class="w">voice-over = تعليق صوتي</span><span class="w">uniform = زي رسمي</span><span class="w">stripes = خطوط</span><span class="w">helmet = خوذة</span><span class="w">hose = خرطوم</span><span class="w">ladder = سلم</span><span class="w">oxygen tank = أنبوبة أكسجين</span><span class="w">proud = فخور</span><span class="w">dangerous = خطير</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>Noha helps shy students become brave.</li><li>Amr takes pictures of wild animals.</li><li>Salma uses puppets to tell stories.</li><li>Adel makes voices for cartoons.</li><li>He uses water hoses, ladders, and oxygen tanks to fight fires.</li></ul></div>
+<div class="qz" data-answer="0" data-star="u5j-1"><div class="q">Noha helps ___ students become brave.</div><div class="opts"><button class="opt" data-v="0">shy</button><button class="opt" data-v="1">tall</button><button class="opt" data-v="2">lazy</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u5j-2"><div class="q">Amr takes pictures of ___ animals.</div><div class="opts"><button class="opt" data-v="0">farm</button><button class="opt" data-v="1">wild</button><button class="opt" data-v="2">toy</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u5j-3"><div class="q">Salma uses ___ to tell stories.</div><div class="opts"><button class="opt" data-v="0">cameras</button><button class="opt" data-v="1">hoses</button><button class="opt" data-v="2">puppets</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5j-4"><div class="q">Adel makes voices for ___.</div><div class="opts"><button class="opt" data-v="0">cartoons</button><button class="opt" data-v="1">radios</button><button class="opt" data-v="2">phones</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u5j-5"><div class="q">What tools does Omar use?</div><div class="opts"><button class="opt" data-v="0">puppets and cameras</button><button class="opt" data-v="1">water hoses, ladders and oxygen tanks</button><button class="opt" data-v="2">pens and books</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5j-6"><div class="q">Amr has a safe job.</div><div class="opts"><button class="opt" data-v="0">False</button><button class="opt" data-v="1">True</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u5j-7"><div class="q">Why is Omar proud to be a firefighter?</div><div class="opts"><button class="opt" data-v="0">He likes helping others and making a difference.</button><button class="opt" data-v="1">He likes driving a red truck.</button><button class="opt" data-v="2">He likes wearing a helmet.</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u6">
+<h2>👗 Unit 6: The Hundred Dresses</h2>
+<div class="sub">قصة وندا: مية فستان مرسوم، ودرس في الطيبة والكلام ضد التنمّر.</div>
+<ul class="pts"><li><b>Wanda</b> بنت هادية قاعدة في آخر الفصل، ودايمًا لابسة نفس الفستان الأزرق الباهت، وقالت لكل الناس إن عندها مية فستان جميل في الدولاب.</li><li>البنتين <b>Peggy</b> و<b>Maddie</b> كانوا بيسخروا منها ويسألوها عن الفساتين.</li><li>الأبلة <b>Miss Mason</b> أعلنت مسابقة رسم سنوية، والفايز بنت وولد. ولما جه وقت إعلان الفايزين، لقوا الحيطة مغطّاة بمية رسمة فستان بألوان وتصميمات مختلفة، وكلها موقّعة باسم وندا.</li><li>وندا كسبت المسابقة، لكن مكانتش موجودة تستلم الميدالية لأنها انتقلت مدرسة تانية.</li><li>Peggy وMaddie كتبوا ليها، وهي ردّت إنها مبسوطة في مدرستها الجديدة وقالت لهم يخلّوا الرسومات.</li><li>التجربة غيّرتهم للأبد: عرفوا إن الطيبة أهم من الهدوم الغالية، ووعدوا إنهم هيتكلموا لو شافوا تنمّر.</li></ul>
+<div class="words"><b>كلمات الوحدة</b><span class="w">dress = فستان</span><span class="w">closet = دولاب</span><span class="w">playground = فناء المدرسة</span><span class="w">competition = مسابقة</span><span class="w">drawings = رسومات</span><span class="w">medal = ميدالية</span><span class="w">sign = يوقّع</span><span class="w">letter = خطاب</span><span class="w">announce = يعلن</span><span class="w">winner = فايز</span><span class="w">popular = مشهور</span><span class="w">absent = غايب</span><span class="w">notice = يلاحظ</span><span class="w">apologize = يعتذر</span><span class="w">behavior = سلوك</span><span class="w">bullying = تنمّر</span><span class="w">faded = باهت</span><span class="w">quiet = هادي</span><span class="w">kindness = طيبة</span></div>
+<div class="sents"><b>جُمل من الكتاب</b><ul><li>Wanda always wore the same faded blue dress every day.</li><li>Miss Mason announced that it was time for the annual drawing competition.</li><li>The walls were covered with a hundred beautiful drawings of dresses.</li><li>Kindness matters more than expensive clothes.</li></ul></div>
+<div class="gram"><b class="gt">Story Elements (عناصر القصة)</b><div class="en"><span><b>Setting</b> = where and when the story happens (a small school).</span><span><b>Characters</b> = who is in the story (Wanda, Peggy, Maddie, Miss Mason).</span><span><b>Events</b> = what happens, in order.</span><span><b>Moral</b> = the lesson we learn (be kind, speak up against bullying).</span></div></div>
+<div class="qz" data-answer="1" data-star="u6-1"><div class="q">Wanda always wore the same ___ dress.</div><div class="opts"><button class="opt" data-v="0">new red</button><button class="opt" data-v="1">faded blue</button><button class="opt" data-v="2">long green</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u6-2"><div class="q">Who announced the drawing competition?</div><div class="opts"><button class="opt" data-v="0">Wanda</button><button class="opt" data-v="1">Peggy</button><button class="opt" data-v="2">Miss Mason</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u6-3"><div class="q">How many drawings covered the walls?</div><div class="opts"><button class="opt" data-v="0">a hundred</button><button class="opt" data-v="1">ten</button><button class="opt" data-v="2">fifty</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u6-4"><div class="q">Wanda won the competition but wasn't there to receive her ___.</div><div class="opts"><button class="opt" data-v="0">letter</button><button class="opt" data-v="1">medal</button><button class="opt" data-v="2">dress</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u6-5"><div class="q">What did Peggy and Maddie learn?</div><div class="opts"><button class="opt" data-v="0">Drawing is easy.</button><button class="opt" data-v="1">Winning is everything.</button><button class="opt" data-v="2">Kindness matters more than expensive clothes.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u6-6"><div class="q">The place and time of the story is called the ___.</div><div class="opts"><button class="opt" data-v="0">setting</button><button class="opt" data-v="1">moral</button><button class="opt" data-v="2">character</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u6-7"><div class="q">Wanda told everyone she had a hundred dresses in her ___.</div><div class="opts"><button class="opt" data-v="0">playground</button><button class="opt" data-v="1">closet</button><button class="opt" data-v="2">school bag</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u6-8"><div class="q">They promised to always ___ if there was bullying.</div><div class="opts"><button class="opt" data-v="0">stay quiet</button><button class="opt" data-v="1">laugh</button><button class="opt" data-v="2">speak up</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="gr">
+<h2>🧠 Grammar Review: كل القواعد في كارت واحد</h2>
+<div class="sub">ملخّص سريع لكل قاعدة في الترم، مع أمثلة من الكتاب.</div>
+<ul class="pts"><li><b>Present simple</b> للعادات: <span dir="ltr">I play · He plays · She studies</span>.</li><li>النفي: <span dir="ltr">don't / doesn't + verb</span>، والسؤال: <span dir="ltr">Do / Does …?</span></li><li><b>Comparative</b> لمقارنة اتنين: <span dir="ltr">bigger, safer, healthier than</span>.</li><li><b>Superlative</b> للتفضيل على الكل: <span dir="ltr">the biggest, the safest, the healthiest</span>.</li><li><b>Prepositions of place</b>: <span dir="ltr">in, on, in front of, behind, next to, between</span>.</li><li><b>Sequence words</b>: <span dir="ltr">First, Next, Then, After that, Finally</span>.</li></ul>
+<div class="qz" data-answer="0" data-star="gr-1"><div class="q">She ___ her backpack every day.</div><div class="opts"><button class="opt" data-v="0">carries</button><button class="opt" data-v="1">carry</button><button class="opt" data-v="2">carrying</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="gr-2"><div class="q">___ he help his neighbors?</div><div class="opts"><button class="opt" data-v="0">Do</button><button class="opt" data-v="1">Does</button><button class="opt" data-v="2">Is</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="gr-3"><div class="q">A giraffe is ___ than a zebra.</div><div class="opts"><button class="opt" data-v="0">tall</button><button class="opt" data-v="1">tallest</button><button class="opt" data-v="2">taller</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="gr-4"><div class="q">This is the ___ book in the library.</div><div class="opts"><button class="opt" data-v="0">biggest</button><button class="opt" data-v="1">bigger</button><button class="opt" data-v="2">big</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="gr-5"><div class="q">The cat is ___ the box. (جوه)</div><div class="opts"><button class="opt" data-v="0">on</button><button class="opt" data-v="1">in</button><button class="opt" data-v="2">behind</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="gr-6"><div class="q">___, I wake up at 6:00 a.m.</div><div class="opts"><button class="opt" data-v="0">Finally</button><button class="opt" data-v="1">Next</button><button class="opt" data-v="2">First</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="gr-7"><div class="q">Read, order and write: don't / quickly / cars / move</div><div class="opts"><button class="opt" data-v="0">Cars don't move quickly.</button><button class="opt" data-v="1">Cars move don't quickly.</button><button class="opt" data-v="2">Quickly don't cars move.</button></div><div class="fb"></div></div>
+</div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الستة: كلمات، قراءة، قواعد، وأرقام. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="1" data-star="en4a-1"><div class="q">I use my eyes to ___.</div><div class="opts"><button class="opt" data-v="0">hear</button><button class="opt" data-v="1">see</button><button class="opt" data-v="2">taste</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-2"><div class="q">He ___ football every day.</div><div class="opts"><button class="opt" data-v="0">play</button><button class="opt" data-v="1">playing</button><button class="opt" data-v="2">plays</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-3"><div class="q">My sister ___ English every day.</div><div class="opts"><button class="opt" data-v="0">studies</button><button class="opt" data-v="1">study</button><button class="opt" data-v="2">studys</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-4"><div class="q">She ___ her teeth every day.</div><div class="opts"><button class="opt" data-v="0">brush</button><button class="opt" data-v="1">brushes</button><button class="opt" data-v="2">brushing</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-5"><div class="q">Cars ___ move quickly in the morning.</div><div class="opts"><button class="opt" data-v="0">doesn't</button><button class="opt" data-v="1">aren't</button><button class="opt" data-v="2">don't</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-6"><div class="q">___ you know how to solve this problem?</div><div class="opts"><button class="opt" data-v="0">Do</button><button class="opt" data-v="1">Does</button><button class="opt" data-v="2">Are</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-7"><div class="q">He ___ throw trash on the ground.</div><div class="opts"><button class="opt" data-v="0">don't</button><button class="opt" data-v="1">doesn't</button><button class="opt" data-v="2">isn't</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-8"><div class="q">In the Delta, farmers grow ___.</div><div class="opts"><button class="opt" data-v="0">sugar cane</button><button class="opt" data-v="1">bananas</button><button class="opt" data-v="2">rice and cotton</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-9"><div class="q">People in Upper Egypt celebrate the ___ harvest.</div><div class="opts"><button class="opt" data-v="0">sugar cane</button><button class="opt" data-v="1">rice</button><button class="opt" data-v="2">cotton</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-10"><div class="q">Elephants are ___ than monkeys.</div><div class="opts"><button class="opt" data-v="0">big</button><button class="opt" data-v="1">bigger</button><button class="opt" data-v="2">biggest</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-11"><div class="q">Rabbits are ___ than other animals.</div><div class="opts"><button class="opt" data-v="0">healthy</button><button class="opt" data-v="1">healthiest</button><button class="opt" data-v="2">healthier</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-12"><div class="q">Who checks animals' health?</div><div class="opts"><button class="opt" data-v="0">a vet</button><button class="opt" data-v="1">an owner</button><button class="opt" data-v="2">a guide</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-13"><div class="q">The Siwa ___ has lots of trees and water.</div><div class="opts"><button class="opt" data-v="0">Tower</button><button class="opt" data-v="1">Oasis</button><button class="opt" data-v="2">Bazaar</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-14"><div class="q">The cat is ___ the two boxes.</div><div class="opts"><button class="opt" data-v="0">in</button><button class="opt" data-v="1">on</button><button class="opt" data-v="2">between</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-15"><div class="q">A billion is a thousand ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">hundred</button><button class="opt" data-v="2">thousand</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-16"><div class="q">7,000,000,000 is seven ___.</div><div class="opts"><button class="opt" data-v="0">million</button><button class="opt" data-v="1">billion</button><button class="opt" data-v="2">thousand</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-17"><div class="q">A doctor ___ the health of sick people.</div><div class="opts"><button class="opt" data-v="0">designs</button><button class="opt" data-v="1">builds</button><button class="opt" data-v="2">checks</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-18"><div class="q">An engineer designs ___.</div><div class="opts"><button class="opt" data-v="0">buildings</button><button class="opt" data-v="1">birds</button><button class="opt" data-v="2">cakes</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-19"><div class="q">The cheetah is the ___ animal.</div><div class="opts"><button class="opt" data-v="0">faster</button><button class="opt" data-v="1">fastest</button><button class="opt" data-v="2">fast</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-20"><div class="q">Noha helps ___ students become brave.</div><div class="opts"><button class="opt" data-v="0">tall</button><button class="opt" data-v="1">lazy</button><button class="opt" data-v="2">shy</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-21"><div class="q">Wanda always wore the same ___ dress.</div><div class="opts"><button class="opt" data-v="0">faded blue</button><button class="opt" data-v="1">new red</button><button class="opt" data-v="2">green long</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-22"><div class="q">What did Peggy and Maddie learn?</div><div class="opts"><button class="opt" data-v="0">Winning is everything.</button><button class="opt" data-v="1">Kindness matters more than expensive clothes.</button><button class="opt" data-v="2">Drawing is easy.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="en4a-23"><div class="q">Why couldn't the lion hunt?</div><div class="opts"><button class="opt" data-v="0">He was too young.</button><button class="opt" data-v="1">He was too fast.</button><button class="opt" data-v="2">He was too weak.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="en4a-24"><div class="q">Read, order and write: a / is / this / red / circle</div><div class="opts"><button class="opt" data-v="0">This is a red circle.</button><button class="opt" data-v="1">This a red circle is.</button><button class="opt" data-v="2">A red circle this is.</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="en4a-25"><div class="q">Read, order and write: bigger / are / bears / than dogs</div><div class="opts"><button class="opt" data-v="0">Bears bigger are than dogs.</button><button class="opt" data-v="1">Bears are bigger than dogs.</button><button class="opt" data-v="2">Than dogs bears are bigger.</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">ستة امتحانات على نمط ورقة Connect 4: look and write the missing sound، complete the dialogue، choose the correct answer، read and write T/F، read, order and write، punctuate، look and write a sentence. كل امتحان باسم محافظة.</div><div class="tip">الامتحانات الستة هتتنزل هنا على التاب ده: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div></div></div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
