@@ -3,15 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>اللغة العربية · الصف الأول الابتدائي</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Fredoka:wght@400;600;700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<title>اللغة العربية الصف الأول · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+
+
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.9}
+.words{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:10px 14px;margin:10px 0}
+.words b{color:#92400e}
+.unitbar{background:linear-gradient(135deg,#7c2d12,#b45309);color:#fff;border-radius:18px;padding:14px 20px;margin:22px 0 8px;font-weight:900;font-size:18px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.9;margin-top:4px}
+</style>
+<style>
+#pane-exams .pitem,#pane-exams .blend-sec{direction:rtl;text-align:right}
+#pane-exams .paperhead{direction:rtl}
+#pane-exams .mkline{direction:rtl;text-align:right}
+.passage{background:#f8fafc;border-right:5px solid #6366f1;border-radius:12px;padding:12px 16px;margin:10px 0;line-height:2.1;font-size:15px;direction:rtl;text-align:right}
+.passtitle{font-weight:900;color:#4338ca;margin-bottom:6px}
+.listenbox{background:#fff7ed;border-right:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin:10px 0;line-height:2.1;font-size:15px;direction:rtl;text-align:right}
+.qhead{font-weight:900;font-size:13px;color:#0f172a;margin:14px 0 2px;direction:rtl;text-align:right}
+.copyline{background:#fefce8;border:1px dashed #ca8a04;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:16px;font-weight:700}
+#pane-exams .pitem.sub{padding-right:18px;font-size:14.5px}
+</style>
+<style>
+.unitbar{background:linear-gradient(135deg,#4c1d95,#7c3aed);color:#fff;border-radius:18px;padding:14px 20px;margin:26px 0 10px;font-weight:900;font-size:19px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.92;margin-top:6px;line-height:1.9}
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.9}
+.words{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:10px 14px;margin:10px 0;line-height:2}
+.words b{color:#92400e}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.lcard{background:#faf5ff;border:1px solid #e9d5ff;border-radius:16px;padding:12px 14px}
+.lcard h3{margin:0 0 4px;font-size:18px;color:#5b21b6}
+.lcard .shape{font-size:26px;font-weight:900;color:#7c3aed;letter-spacing:2px}
+.lcard .snd{font-size:13px;color:#4b5563;font-weight:700;margin:2px 0 6px}
+.lcard .pos{font-size:13.5px;line-height:1.95;color:#1f2937}
+</style>
 </head>
 <body>
 <div class="sky"></div>
 <div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
-<div class="cloud" style="top:34%;animation-duration:95s;animation-delay:-30s;font-size:40px">☁️</div>
-<div class="cloud" style="top:62%;animation-duration:120s;animation-delay:-60s;font-size:34px">🎈</div>
 <div class="wrap">
 <div class="top">
   <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -20,97 +98,633 @@
   </div>
   <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-<div class="hero" style="background:linear-gradient(135deg,#6d28d9,#a78bfa 60%,#ddd6fe)">
+<div class="hero" style="background:linear-gradient(135deg,#6d28d9,#a78bfa 55%,#ddd6fe)">
   <div class="badge">التأسيس السليم · لغة عربية · ١ ابتدائي · ترم ١</div>
   <h1>عالم الحروف 🌟</h1>
-  <p>أربع وحدات من كتابك: أسرتي، حيواناتي، أجزاء جسمي، مدرستي — حروف وكلمات ونشيد وقصة القارئ الصغير، بنفس ترتيب الكتاب. اضغط أي حرف أو كلمة تسمعها!</p>
+  <p>الوحدات الأربع بترتيب كتاب الوزارة: أسرتي · حيواناتي · أجزاء جسمي · مدرستي — ٢٨ حرف، وكلمات كل وحدة، ونشيدها وقصتها.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل حرف: صوته وشكله ومواضعه وكلماته وتدريب بالنجوم. وفي الآخر تقييم كبير و٦ امتحانات على مواصفات الوزارة.</span></p>
   <div class="mascot">🐿️</div>
 </div>
-<div class="map"><a class="node" href="#u1">و1</a><a class="node" href="#u2">و2</a><a class="node" href="#u3">و3</a><a class="node" href="#u4">و4</a></div><div class="card" id="u1">
-  <h2>🏠 الوحدة الأولى: أسرتي</h2>
-  <div class="sub">نشيد: أسرتي · قصة الاستماع: أميرة وأسرتها السعيدة</div>
-  <p style="font-size:16px;font-weight:700;color:#1f2937;line-height:1.9">في الوحدة دي بتتعلم حروف: أ، ب، م، ح، ج، خ، د، ت، وتقرأ كلمات عن أسرتك. قصة القارئ الصغير بتحكي عن ولد بيحب أسرته، والنشيد بيردد أسماء أهل البيت.</p>
-  <div style="font-weight:900;color:#6d28d9">حروف الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="أ" data-lang="ar-EG">أ 🔊</button><button class="chip" data-say="ب" data-lang="ar-EG">ب 🔊</button><button class="chip" data-say="م" data-lang="ar-EG">م 🔊</button><button class="chip" data-say="ح" data-lang="ar-EG">ح 🔊</button><button class="chip" data-say="ج" data-lang="ar-EG">ج 🔊</button><button class="chip" data-say="د" data-lang="ar-EG">د 🔊</button><button class="chip" data-say="خ" data-lang="ar-EG">خ 🔊</button><button class="chip" data-say="ت" data-lang="ar-EG">ت 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">كلمات الوحدة</div>
-  <div class="chips"><button class="chip" data-say="أب" data-lang="ar-EG">أب — والدي 🔊</button><button class="chip" data-say="أم" data-lang="ar-EG">أم — والدتي 🔊</button><button class="chip" data-say="أحب" data-lang="ar-EG">أحب — أنا أحب 🔊</button><button class="chip" data-say="جد" data-lang="ar-EG">جد — أبو أبي 🔊</button><button class="chip" data-say="أخ" data-lang="ar-EG">أخ — أخي 🔊</button><button class="chip" data-say="أخت" data-lang="ar-EG">أخت — أختي 🔊</button></div>
-  <div style="font-weight:900;color:#b45309;margin-top:6px">الكلمات الشائعة</div>
-  <div class="chips"><button class="chip" data-say="أسرتي" data-lang="ar-EG">أسرتي 🔊</button><button class="chip" data-say="أنا" data-lang="ar-EG">أنا 🔊</button><button class="chip" data-say="و" data-lang="ar-EG">و 🔊</button><button class="chip" data-say="ي" data-lang="ar-EG">ي 🔊</button></div>
-  <div class="tip">📖 قصة القارئ الصغير: أحب أسرتي</div>
-  <div class="tip">✍️ أكتب الحروف في اتجاهها الصح: أ ب م ح ج خ د ت</div>
-  <div class="tip">📝 إملاء: أكتب الكلمات اللي درستها في الوحدة (أب، أم، أحب، جد، أخ، أخت).</div>
-  <div class="qz" data-answer="1" data-star="ar2-1-0">
-  <div class="q">🧠 أي كلمة فيها حرف الميم؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="ar2-1-1">
-  <div class="q">🧠 «جد» معناها:</div><div class="opts"><button class="opt" data-v="0">أبو أبي</button><button class="opt" data-v="1">أخي</button></div><div class="fb"></div>
+<div class="map"><a class="node" href="#u1">و1</a><a class="node" href="#u2">و2</a><a class="node" href="#u3">و3</a><a class="node" href="#u4">و4</a><a class="node" href="#assess">🎯</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
 </div>
-</div><div class="card" id="u2">
-  <h2>🐾 الوحدة الثانية: حيواناتي</h2>
-  <div class="sub">نشيد: لوحتي الجديدة · قصة الاستماع: عالم الحيوان</div>
-  <p style="font-size:16px;font-weight:700;color:#1f2937;line-height:1.9">الوحدة دي عن الحيوانات: بتتعلم حروف ل، س، ن، ر، ف، ك، ق، وتقرأ أسماء حيوانات وكلمات جديدة. قصة «ماذا تأكل؟» بتسأل عن أكل كل حيوان.</p>
-  <div style="font-weight:900;color:#6d28d9">حروف الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="ل" data-lang="ar-EG">ل 🔊</button><button class="chip" data-say="س" data-lang="ar-EG">س 🔊</button><button class="chip" data-say="ن" data-lang="ar-EG">ن 🔊</button><button class="chip" data-say="ر" data-lang="ar-EG">ر 🔊</button><button class="chip" data-say="ف" data-lang="ar-EG">ف 🔊</button><button class="chip" data-say="ك" data-lang="ar-EG">ك 🔊</button><button class="chip" data-say="ق" data-lang="ar-EG">ق 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">كلمات الوحدة</div>
-  <div class="chips"><button class="chip" data-say="جمل" data-lang="ar-EG">جمل — حيوان الصحراء 🔊</button><button class="chip" data-say="بلح" data-lang="ar-EG">بلح — ثمر النخل 🔊</button><button class="chip" data-say="أسد" data-lang="ar-EG">أسد — ملك الغابة 🔊</button><button class="chip" data-say="نمل" data-lang="ar-EG">نمل — حشرة صغيرة 🔊</button><button class="chip" data-say="نحل" data-lang="ar-EG">نحل — بيعمل العسل 🔊</button><button class="chip" data-say="أرنب" data-lang="ar-EG">أرنب — حيوان بيقفز 🔊</button><button class="chip" data-say="نسر" data-lang="ar-EG">نسر — طير كبير 🔊</button><button class="chip" data-say="نمر" data-lang="ar-EG">نمر — حيوان مفترس 🔊</button><button class="chip" data-say="حجر" data-lang="ar-EG">حجر — من الصخر 🔊</button><button class="chip" data-say="فأر" data-lang="ar-EG">فأر — حيوان صغير 🔊</button><button class="chip" data-say="كلب" data-lang="ar-EG">كلب — حيوان أليف 🔊</button><button class="chip" data-say="بقر" data-lang="ar-EG">بقر — بتدي لبن 🔊</button><button class="chip" data-say="قرد" data-lang="ar-EG">قرد — بيتسلق الشجر 🔊</button><button class="chip" data-say="قلم" data-lang="ar-EG">قلم — بنكتب بيه 🔊</button></div>
-  <div style="font-weight:900;color:#b45309;margin-top:6px">الكلمات الشائعة</div>
-  <div class="chips"><button class="chip" data-say="ماذا" data-lang="ar-EG">ماذا 🔊</button><button class="chip" data-say="ال" data-lang="ar-EG">ال 🔊</button></div>
-  <div class="tip">📖 قصة القارئ الصغير: ماذا تأكل؟</div>
-  <div class="tip">✍️ أكتب: ل س ن ر ف ك ق في أول الكلمة ووسطها وآخرها</div>
-  <div class="tip">📝 إملاء: أكتب أسماء حيوانات الوحدة (أسد، نمر، أرنب، نمل).</div>
-  <div class="qz" data-answer="0" data-star="ar2-2-0">
-  <div class="q">🧠 مين بيعمل العسل؟</div><div class="opts"><button class="opt" data-v="0">النحل</button><button class="opt" data-v="1">الأسد</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="ar2-2-1">
-  <div class="q">🧠 أي كلمة فيها حرف القاف؟</div><div class="opts"><button class="opt" data-v="0">حجر</button><button class="opt" data-v="1">قرد</button></div><div class="fb"></div>
+<div class="tabpane on" id="pane-learn"><div class="card" id="how">
+  <h2>🧭 إزاي تتعلم كل حرف؟ تسع خطوات</h2>
+  <div class="sub">نفس الترتيب اللي في كتاب التأسيس السليم — اتبع الخطوات دي مع كل حرف.</div>
+  <ol class="pts">
+    <li><b>التهيئة:</b> بص على الصور واسمع، وحدّد الصوت المشترك بينها.</li>
+    <li>تعرّف <b>شكل الحرف</b> وصوته ساكنًا.</li>
+    <li>تعرّف شكله وصوته <b>بالحركات</b> (فتح، ضم، كسر).</li>
+    <li>اسمع صوته وشكله في <b>أول الكلمة ووسطها وآخرها</b>.</li>
+    <li>اعرف <b>شكل الحرف</b> في المواضع الثلاثة.</li>
+    <li>اتعلم <b>اتجاهات كتابة الحرف</b> صح.</li>
+    <li><b>ادمج أصوات الحروف</b> لتكوين كلمة، وحلّل الكلمة لأصوات.</li>
+    <li>غني <b>الأغنية</b>.</li>
+    <li>اقرأ <b>القصة</b>.</li>
+  </ol>
 </div>
-</div><div class="card" id="u3">
-  <h2>👀 الوحدة الثالثة: أجزاء جسمي</h2>
-  <div class="sub">نشيد: أحب جسمي · قصة الاستماع: صندوق جدتي</div>
-  <p style="font-size:16px;font-weight:700;color:#1f2937;line-height:1.9">الوحدة دي عن جسمك: بتتعلم حروف ي، ع، ش، و، ه، ذ، ظ، وتسمّي أجزاء جسمك. وبتتعلم تستخدم «هذا» للولد و«هذه» للبنت.</p>
-  <div style="font-weight:900;color:#6d28d9">حروف الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="ي" data-lang="ar-EG">ي 🔊</button><button class="chip" data-say="ع" data-lang="ar-EG">ع 🔊</button><button class="chip" data-say="ش" data-lang="ar-EG">ش 🔊</button><button class="chip" data-say="و" data-lang="ar-EG">و 🔊</button><button class="chip" data-say="ه" data-lang="ar-EG">ه 🔊</button><button class="chip" data-say="ذ" data-lang="ar-EG">ذ 🔊</button><button class="chip" data-say="ظ" data-lang="ar-EG">ظ 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">كلمات الوحدة</div>
-  <div class="chips"><button class="chip" data-say="يد" data-lang="ar-EG">يد — بها أمسك 🔊</button><button class="chip" data-say="بيت" data-lang="ar-EG">بيت — أسكن فيه 🔊</button><button class="chip" data-say="شمس" data-lang="ar-EG">شمس — بتنورنا 🔊</button><button class="chip" data-say="ولد" data-lang="ar-EG">ولد — طفل 🔊</button><button class="chip" data-say="أسود" data-lang="ar-EG">أسود — لونه غامق 🔊</button><button class="chip" data-say="وجه" data-lang="ar-EG">وجه — فيه عيني وفمي 🔊</button><button class="chip" data-say="أذن" data-lang="ar-EG">أذن — بها أسمع 🔊</button><button class="chip" data-say="ظل" data-lang="ar-EG">ظل — مكان من غير شمس 🔊</button><button class="chip" data-say="ظفر" data-lang="ar-EG">ظفر — في طرف صباعي 🔊</button><button class="chip" data-say="عظم" data-lang="ar-EG">عظم — جوه جسمي 🔊</button></div>
-  <div style="font-weight:900;color:#b45309;margin-top:6px">الكلمات الشائعة</div>
-  <div class="chips"><button class="chip" data-say="قال" data-lang="ar-EG">قال 🔊</button><button class="chip" data-say="قالت" data-lang="ar-EG">قالت 🔊</button><button class="chip" data-say="هذا" data-lang="ar-EG">هذا 🔊</button><button class="chip" data-say="هذه" data-lang="ar-EG">هذه 🔊</button></div>
-  <div class="tip">📖 قصة القارئ الصغير: هذا جسمي</div>
-  <div class="tip">✍️ أكتب: ي ع ش و ه ذ ظ واميّز بين الهاء والظاء</div>
-  <div class="tip">📝 إملاء: أكتب كلمات فيها هذا / هذه (هذا وجهي، هذه يدي).</div>
-  <div class="qz" data-answer="0" data-star="ar2-3-0">
-  <div class="q">🧠 بأي حاسة أسمع؟</div><div class="opts"><button class="opt" data-v="0">الأذن</button><button class="opt" data-v="1">العين</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="1" data-star="ar2-3-1">
-  <div class="q">🧠 نقول: ... يدي</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div>
+<div class="unitbar" id="u1">🏠 الوحدة الأولى · أسرتي<small>الوحدة دي بتعلّمك حروف أسرتك: الأول بتتعلم الحرف وصوته، وبعدين شكله في أول الكلمة ووسطها وآخرها، وبعدين تكوّن بيه كلمات. تبدأ بحرفين بس وتكوّن كلمة كاملة زي «أب».</small></div>
+<div class="card"><h2>📋 جدول الوحدة</h2><div class="sub">من توزيع منهج الوزارة — الوحدة كاملة في نظرة.</div><ul class="pts"><li><b>الحروف:</b> أ · ب · م · ح · ج · خ · د · ت</li><li><b>النشيد:</b> أسرتي · <b>قصة الاستماع:</b> أميرة وأسرتها السعيدة · <b>قصة القارئ الصغير:</b> أحب أسرتي</li><li><b>الكلمات الجديدة:</b> أب · أم · أحب · جد · أخ · أخت · دب · خد</li><li><b>الكلمات الشائعة:</b> أسرتي · أنا · و · ي</li><li><b>الخط:</b> كتابة الحروف بالاتجاهات الصحيحة · <b>الإملاء:</b> إملاء الكلمات اللي درستها</li><li><b>التقييم:</b> مراجعة على الوحدة في آخرها</li></ul></div>
+<div class="card"><h2>🔤 حروف الوحدة — اضغط واسمع</h2><div class="sub">8 حروف. كل حرف: شكله في الكلمة، وكلماته، وتدريبين.</div><div class="lgrid"><div class="lcard" id="l-أ"><h3>أ الألف</h3><div class="shape">أ · ـا</div><div class="snd">صوته: أ — زي أول كلمة «أب»</div><div class="pos"><div>في أول الكلمة: أب · أم · أحب · أخ</div><div>في وسط الكلمة: فأر</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="أ" data-lang="ar-EG">أ 🔊</button><button class="chip" data-say="أب" data-lang="ar-EG">أب 🔊</button><button class="chip" data-say="أم" data-lang="ar-EG">أم 🔊</button><button class="chip" data-say="أحب" data-lang="ar-EG">أحب 🔊</button></div><div class="qz" data-answer="0" data-star="أ-in"><div class="q">أي كلمة فيها حرف أ؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">جد</button><button class="opt" data-v="2">دب</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="أ-f"><div class="q">أول حرف في كلمة «أب» هو ...</div><div class="opts"><button class="opt" data-v="0">ب</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">م</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ب"><h3>ب الباء</h3><div class="shape">بـ · ـبـ · ـب</div><div class="snd">صوته: ب — زي أول كلمة «بلح»</div><div class="pos"><div>في أول الكلمة: بلح · بقر · بن · بيت</div><div>في آخر الكلمة: أب · أحب · دب · أرنب</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ب" data-lang="ar-EG">ب 🔊</button><button class="chip" data-say="بلح" data-lang="ar-EG">بلح 🔊</button><button class="chip" data-say="بقر" data-lang="ar-EG">بقر 🔊</button><button class="chip" data-say="بن" data-lang="ar-EG">بن 🔊</button></div><div class="qz" data-answer="2" data-star="ب-in"><div class="q">أي كلمة فيها حرف ب؟</div><div class="opts"><button class="opt" data-v="0">أم</button><button class="opt" data-v="1">جد</button><button class="opt" data-v="2">أب</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ب-f"><div class="q">أول حرف في كلمة «بلح» هو ...</div><div class="opts"><button class="opt" data-v="0">ب</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">م</button></div><div class="fb"></div></div></div><div class="lcard" id="l-م"><h3>م الميم</h3><div class="shape">مـ · ـمـ · ـم</div><div class="snd">صوته: م — زي أول كلمة «ملح»</div><div class="pos"><div>في أول الكلمة: ملح · مقص · مضرب · مثلث</div><div>في وسط الكلمة: جمل · نمل · نمر · شمس</div><div>في آخر الكلمة: أم · قلم · فم · عظم</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="م" data-lang="ar-EG">م 🔊</button><button class="chip" data-say="ملح" data-lang="ar-EG">ملح 🔊</button><button class="chip" data-say="مقص" data-lang="ar-EG">مقص 🔊</button><button class="chip" data-say="مضرب" data-lang="ar-EG">مضرب 🔊</button></div><div class="qz" data-answer="1" data-star="م-in"><div class="q">أي كلمة فيها حرف م؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">أحب</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="م-f"><div class="q">أول حرف في كلمة «ملح» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">م</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ح"><h3>ح الحاء</h3><div class="shape">حـ · ـحـ · ـح</div><div class="snd">صوته: ح — زي أول كلمة «حجر»</div><div class="pos"><div>في أول الكلمة: حجر</div><div>في وسط الكلمة: أحب · نحل</div><div>في آخر الكلمة: بلح · ملح</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ح" data-lang="ar-EG">ح 🔊</button><button class="chip" data-say="حجر" data-lang="ar-EG">حجر 🔊</button><button class="chip" data-say="أحب" data-lang="ar-EG">أحب 🔊</button><button class="chip" data-say="نحل" data-lang="ar-EG">نحل 🔊</button></div><div class="qz" data-answer="0" data-star="ح-in"><div class="q">أي كلمة فيها حرف ح؟</div><div class="opts"><button class="opt" data-v="0">أحب</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ح-f"><div class="q">أول حرف في كلمة «حجر» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ح</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ج"><h3>ج الجيم</h3><div class="shape">جـ · ـجـ · ـج</div><div class="snd">صوته: ج — زي أول كلمة «جد»</div><div class="pos"><div>في أول الكلمة: جد · جمل</div><div>في وسط الكلمة: حجر · رجل · وجه</div><div>في آخر الكلمة: ثلج</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ج" data-lang="ar-EG">ج 🔊</button><button class="chip" data-say="جد" data-lang="ar-EG">جد 🔊</button><button class="chip" data-say="جمل" data-lang="ar-EG">جمل 🔊</button><button class="chip" data-say="حجر" data-lang="ar-EG">حجر 🔊</button></div><div class="qz" data-answer="2" data-star="ج-in"><div class="q">أي كلمة فيها حرف ج؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">جد</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ج-f"><div class="q">أول حرف في كلمة «جد» هو ...</div><div class="opts"><button class="opt" data-v="0">ج</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-خ"><h3>خ الخاء</h3><div class="shape">خـ · ـخـ · ـخ</div><div class="snd">صوته: خ — زي أول كلمة «خد»</div><div class="pos"><div>في أول الكلمة: خد</div><div>في وسط الكلمة: أخت</div><div>في آخر الكلمة: أخ</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="خ" data-lang="ar-EG">خ 🔊</button><button class="chip" data-say="خد" data-lang="ar-EG">خد 🔊</button><button class="chip" data-say="أخت" data-lang="ar-EG">أخت 🔊</button><button class="chip" data-say="أخ" data-lang="ar-EG">أخ 🔊</button></div><div class="qz" data-answer="1" data-star="خ-in"><div class="q">أي كلمة فيها حرف خ؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أخ</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="خ-f"><div class="q">أول حرف في كلمة «خد» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">خ</button></div><div class="fb"></div></div></div><div class="lcard" id="l-د"><h3>د الدال</h3><div class="shape">د · ـد</div><div class="snd">صوته: د — زي أول كلمة «دب»</div><div class="pos"><div>في أول الكلمة: دب</div><div>في آخر الكلمة: جد · خد · أسد · قرد</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="د" data-lang="ar-EG">د 🔊</button><button class="chip" data-say="دب" data-lang="ar-EG">دب 🔊</button><button class="chip" data-say="جد" data-lang="ar-EG">جد 🔊</button><button class="chip" data-say="خد" data-lang="ar-EG">خد 🔊</button></div><div class="qz" data-answer="0" data-star="د-in"><div class="q">أي كلمة فيها حرف د؟</div><div class="opts"><button class="opt" data-v="0">جد</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="د-f"><div class="q">أول حرف في كلمة «دب» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">د</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ت"><h3>ت التاء</h3><div class="shape">تـ · ـتـ · ـت</div><div class="snd">صوته: ت — زي آخر كلمة «أخت»</div><div class="pos"><div>في آخر الكلمة: أخت · بيت</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ت" data-lang="ar-EG">ت 🔊</button><button class="chip" data-say="أخت" data-lang="ar-EG">أخت 🔊</button><button class="chip" data-say="بيت" data-lang="ar-EG">بيت 🔊</button></div><div class="qz" data-answer="2" data-star="ت-in"><div class="q">أي كلمة فيها حرف ت؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">أخت</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ت-l"><div class="q">آخر حرف في كلمة «أخت» هو ...</div><div class="opts"><button class="opt" data-v="0">ت</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div></div></div>
+<div class="card"><h2>📚 كلمات الوحدة</h2><div class="sub">كلمات الوحدة زي ما هي في الكتاب. اضغط على أي كلمة تسمعها.</div><div class="words"><b>كلمات جديدة:</b><div class="chips"><button class="chip" data-say="أب" data-lang="ar-EG">أب 🔊</button><button class="chip" data-say="أم" data-lang="ar-EG">أم 🔊</button><button class="chip" data-say="أحب" data-lang="ar-EG">أحب 🔊</button><button class="chip" data-say="جد" data-lang="ar-EG">جد 🔊</button><button class="chip" data-say="أخ" data-lang="ar-EG">أخ 🔊</button><button class="chip" data-say="أخت" data-lang="ar-EG">أخت 🔊</button><button class="chip" data-say="دب" data-lang="ar-EG">دب 🔊</button><button class="chip" data-say="خد" data-lang="ar-EG">خد 🔊</button></div></div><div class="words"><b>كلمات شائعة:</b><div class="chips"><button class="chip" data-say="أسرتي" data-lang="ar-EG">أسرتي 🔊</button><button class="chip" data-say="أنا" data-lang="ar-EG">أنا 🔊</button><button class="chip" data-say="و" data-lang="ar-EG">و 🔊</button><button class="chip" data-say="ي" data-lang="ar-EG">ي 🔊</button></div></div><div class="tip">📖 قصة القارئ الصغير: «أحب أسرتي» — اقرأها بصوت واضح.</div><div class="tip">🎵 النشيد: «أسرتي» — غنّيه مع أصحابك.</div><div class="tip">🎧 قصة الاستماع: «أميرة وأسرتها السعيدة» — اسمع كويس عشان تجاوب على المدرّس.</div><div class="tip">✍️ الخط: اكتب حروف الوحدة بالاتجاه الصح.</div><div class="tip">📝 الإملاء: المدرّس بيملي عليك كلمات الوحدة، وانت تكتبها.</div><div class="qz" data-answer="1" data-star="u1-w1"><div class="q">أي الكلمات دي فيها حرف أ؟</div><div class="opts"><button class="opt" data-v="0">خد</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">دب</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="u1-w2"><div class="q">كلمة «أم» فيها حرف ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ت</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div>
+<div class="unitbar" id="u2">🐾 الوحدة الثانية · حيواناتي<small>الوحدة دي عن الحيوانات: بتجمع الحروف اللي اتعلمتها وتكوّن أسماء حيوانات، وبتسأل «ماذا تأكل؟» وتجاوب.</small></div>
+<div class="card"><h2>📋 جدول الوحدة</h2><div class="sub">من توزيع منهج الوزارة — الوحدة كاملة في نظرة.</div><ul class="pts"><li><b>الحروف:</b> ل · س · ن · ر · ف · ك · ق</li><li><b>النشيد:</b> لوحتي الجديدة · <b>قصة الاستماع:</b> عالم الحيوان · <b>قصة القارئ الصغير:</b> ماذا تأكل؟</li><li><b>الكلمات الجديدة:</b> جمل · بلح · أسد · نحل · نمل · أرنب · نسر · نمر</li><li><b>الكلمات الشائعة:</b> ماذا · ال</li><li><b>الخط:</b> كتابة الحروف بالاتجاهات الصحيحة · <b>الإملاء:</b> إملاء الكلمات اللي درستها</li><li><b>التقييم:</b> مراجعة على الوحدة في آخرها</li></ul></div>
+<div class="card"><h2>🔤 حروف الوحدة — اضغط واسمع</h2><div class="sub">7 حروف. كل حرف: شكله في الكلمة، وكلماته، وتدريبين.</div><div class="lgrid"><div class="lcard" id="l-ل"><h3>ل اللام</h3><div class="shape">لـ · ـلـ · ـل</div><div class="snd">صوته: ل — زي وسط كلمة «بلح»</div><div class="pos"><div>في وسط الكلمة: بلح · كلب · قلم · ملح</div><div>في آخر الكلمة: جمل · نحل · نمل · رجل</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ل" data-lang="ar-EG">ل 🔊</button><button class="chip" data-say="بلح" data-lang="ar-EG">بلح 🔊</button><button class="chip" data-say="كلب" data-lang="ar-EG">كلب 🔊</button><button class="chip" data-say="قلم" data-lang="ar-EG">قلم 🔊</button></div><div class="qz" data-answer="0" data-star="ل-in"><div class="q">أي كلمة فيها حرف ل؟</div><div class="opts"><button class="opt" data-v="0">جمل</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ل-l"><div class="q">آخر حرف في كلمة «جمل» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ل</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-س"><h3>س السين</h3><div class="shape">سـ · ـسـ · ـس</div><div class="snd">صوته: س — زي أول كلمة «سطر»</div><div class="pos"><div>في أول الكلمة: سطر</div><div>في وسط الكلمة: أسد · نسر · عسل · أسود</div><div>في آخر الكلمة: شمس</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="س" data-lang="ar-EG">س 🔊</button><button class="chip" data-say="سطر" data-lang="ar-EG">سطر 🔊</button><button class="chip" data-say="أسد" data-lang="ar-EG">أسد 🔊</button><button class="chip" data-say="نسر" data-lang="ar-EG">نسر 🔊</button></div><div class="qz" data-answer="2" data-star="س-in"><div class="q">أي كلمة فيها حرف س؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">أسد</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="س-f"><div class="q">أول حرف في كلمة «سطر» هو ...</div><div class="opts"><button class="opt" data-v="0">س</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ن"><h3>ن النون</h3><div class="shape">نـ · ـنـ · ـن</div><div class="snd">صوته: ن — زي أول كلمة «نحل»</div><div class="pos"><div>في أول الكلمة: نحل · نمل · نسر · نمر</div><div>في وسط الكلمة: أرنب</div><div>في آخر الكلمة: بن · عين · أذن</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ن" data-lang="ar-EG">ن 🔊</button><button class="chip" data-say="نحل" data-lang="ar-EG">نحل 🔊</button><button class="chip" data-say="نمل" data-lang="ar-EG">نمل 🔊</button><button class="chip" data-say="نسر" data-lang="ar-EG">نسر 🔊</button></div><div class="qz" data-answer="1" data-star="ن-in"><div class="q">أي كلمة فيها حرف ن؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">نحل</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ن-f"><div class="q">أول حرف في كلمة «نحل» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ر"><h3>ر الراء</h3><div class="shape">ر · ـر</div><div class="snd">صوته: ر — زي أول كلمة «رجل»</div><div class="pos"><div>في أول الكلمة: رجل</div><div>في وسط الكلمة: أرنب · قرد · ظرف · أرز</div><div>في آخر الكلمة: نسر · نمر · حجر · فأر</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ر" data-lang="ar-EG">ر 🔊</button><button class="chip" data-say="رجل" data-lang="ar-EG">رجل 🔊</button><button class="chip" data-say="أرنب" data-lang="ar-EG">أرنب 🔊</button><button class="chip" data-say="قرد" data-lang="ar-EG">قرد 🔊</button></div><div class="qz" data-answer="0" data-star="ر-in"><div class="q">أي كلمة فيها حرف ر؟</div><div class="opts"><button class="opt" data-v="0">أرنب</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ر-f"><div class="q">أول حرف في كلمة «رجل» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ر</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ف"><h3>ف الفاء</h3><div class="shape">فـ · ـفـ · ـف</div><div class="snd">صوته: ف — زي أول كلمة «فأر»</div><div class="pos"><div>في أول الكلمة: فأر · فم · فهد · فصل</div><div>في وسط الكلمة: ظفر · أصفر</div><div>في آخر الكلمة: ظرف</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ف" data-lang="ar-EG">ف 🔊</button><button class="chip" data-say="فأر" data-lang="ar-EG">فأر 🔊</button><button class="chip" data-say="فم" data-lang="ar-EG">فم 🔊</button><button class="chip" data-say="فهد" data-lang="ar-EG">فهد 🔊</button></div><div class="qz" data-answer="2" data-star="ف-in"><div class="q">أي كلمة فيها حرف ف؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">فأر</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ف-f"><div class="q">أول حرف في كلمة «فأر» هو ...</div><div class="opts"><button class="opt" data-v="0">ف</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ك"><h3>ك الكاف</h3><div class="shape">كـ · ـكـ · ـك</div><div class="snd">صوته: ك — زي أول كلمة «كلب»</div><div class="pos"><div>في أول الكلمة: كلب</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ك" data-lang="ar-EG">ك 🔊</button><button class="chip" data-say="كلب" data-lang="ar-EG">كلب 🔊</button></div><div class="qz" data-answer="1" data-star="ك-in"><div class="q">أي كلمة فيها حرف ك؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">كلب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ك-f"><div class="q">أول حرف في كلمة «كلب» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ك</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ق"><h3>ق القاف</h3><div class="shape">قـ · ـقـ · ـق</div><div class="snd">صوته: ق — زي أول كلمة «قرد»</div><div class="pos"><div>في أول الكلمة: قرد · قلم</div><div>في وسط الكلمة: بقر · صقر · مقص</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ق" data-lang="ar-EG">ق 🔊</button><button class="chip" data-say="قرد" data-lang="ar-EG">قرد 🔊</button><button class="chip" data-say="قلم" data-lang="ar-EG">قلم 🔊</button><button class="chip" data-say="بقر" data-lang="ar-EG">بقر 🔊</button></div><div class="qz" data-answer="0" data-star="ق-in"><div class="q">أي كلمة فيها حرف ق؟</div><div class="opts"><button class="opt" data-v="0">بقر</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ق-f"><div class="q">أول حرف في كلمة «قرد» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ق</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div></div></div>
+<div class="card"><h2>📚 كلمات الوحدة</h2><div class="sub">كلمات الوحدة زي ما هي في الكتاب. اضغط على أي كلمة تسمعها.</div><div class="words"><b>كلمات جديدة:</b><div class="chips"><button class="chip" data-say="جمل" data-lang="ar-EG">جمل 🔊</button><button class="chip" data-say="بلح" data-lang="ar-EG">بلح 🔊</button><button class="chip" data-say="أسد" data-lang="ar-EG">أسد 🔊</button><button class="chip" data-say="نحل" data-lang="ar-EG">نحل 🔊</button><button class="chip" data-say="نمل" data-lang="ar-EG">نمل 🔊</button><button class="chip" data-say="أرنب" data-lang="ar-EG">أرنب 🔊</button><button class="chip" data-say="نسر" data-lang="ar-EG">نسر 🔊</button><button class="chip" data-say="نمر" data-lang="ar-EG">نمر 🔊</button><button class="chip" data-say="حجر" data-lang="ar-EG">حجر 🔊</button><button class="chip" data-say="فأر" data-lang="ar-EG">فأر 🔊</button><button class="chip" data-say="كلب" data-lang="ar-EG">كلب 🔊</button><button class="chip" data-say="بقر" data-lang="ar-EG">بقر 🔊</button><button class="chip" data-say="قرد" data-lang="ar-EG">قرد 🔊</button><button class="chip" data-say="قلم" data-lang="ar-EG">قلم 🔊</button><button class="chip" data-say="ملح" data-lang="ar-EG">ملح 🔊</button><button class="chip" data-say="بن" data-lang="ar-EG">بن 🔊</button><button class="chip" data-say="رجل" data-lang="ar-EG">رجل 🔊</button><button class="chip" data-say="فم" data-lang="ar-EG">فم 🔊</button></div></div><div class="words"><b>كلمات شائعة:</b><div class="chips"><button class="chip" data-say="ماذا" data-lang="ar-EG">ماذا 🔊</button><button class="chip" data-say="ال" data-lang="ar-EG">ال 🔊</button></div></div><div class="tip">📖 قصة القارئ الصغير: «ماذا تأكل؟» — اقرأها بصوت واضح.</div><div class="tip">🎵 النشيد: «لوحتي الجديدة» — غنّيه مع أصحابك.</div><div class="tip">🎧 قصة الاستماع: «عالم الحيوان» — اسمع كويس عشان تجاوب على المدرّس.</div><div class="tip">✍️ الخط: اكتب حروف الوحدة بالاتجاه الصح.</div><div class="tip">📝 الإملاء: المدرّس بيملي عليك كلمات الوحدة، وانت تكتبها.</div><div class="qz" data-answer="2" data-star="u2-w1"><div class="q">أي الكلمات دي فيها حرف ل؟</div><div class="opts"><button class="opt" data-v="0">فم</button><button class="opt" data-v="1">رجل</button><button class="opt" data-v="2">جمل</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="u2-w2"><div class="q">كلمة «بلح» فيها حرف ...</div><div class="opts"><button class="opt" data-v="0">س</button><button class="opt" data-v="1">ل</button><button class="opt" data-v="2">ق</button></div><div class="fb"></div></div></div>
+<div class="unitbar" id="u3">👀 الوحدة الثالثة · أجزاء جسمي<small>الوحدة دي عن جسمك: بتسمّي أجزاء جسمك، وبتفرّق بين «هذا» للولد و«هذه» للبنت.</small></div>
+<div class="card"><h2>📋 جدول الوحدة</h2><div class="sub">من توزيع منهج الوزارة — الوحدة كاملة في نظرة.</div><ul class="pts"><li><b>الحروف:</b> ي · ع · ش · و · ه · ذ · ظ</li><li><b>النشيد:</b> أحب جسمي · <b>قصة الاستماع:</b> صندوق جدتي · <b>قصة القارئ الصغير:</b> هذا جسمي</li><li><b>الكلمات الجديدة:</b> يد · عين · شعر · وجه · أذن · ظفر · بيت · عسل</li><li><b>الكلمات الشائعة:</b> قال · قالت · هذا · هذه</li><li><b>الخط:</b> كتابة الحروف بالاتجاهات الصحيحة · <b>الإملاء:</b> إملاء الكلمات اللي درستها</li><li><b>التقييم:</b> مراجعة على الوحدة في آخرها</li></ul></div>
+<div class="card"><h2>🔤 حروف الوحدة — اضغط واسمع</h2><div class="sub">7 حروف. كل حرف: شكله في الكلمة، وكلماته، وتدريبين.</div><div class="lgrid"><div class="lcard" id="l-ي"><h3>ي الياء</h3><div class="shape">يـ · ـيـ · ـي</div><div class="snd">صوته: ي — زي أول كلمة «يد»</div><div class="pos"><div>في أول الكلمة: يد</div><div>في وسط الكلمة: عين · بيت · بيض</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ي" data-lang="ar-EG">ي 🔊</button><button class="chip" data-say="يد" data-lang="ar-EG">يد 🔊</button><button class="chip" data-say="عين" data-lang="ar-EG">عين 🔊</button><button class="chip" data-say="بيت" data-lang="ar-EG">بيت 🔊</button></div><div class="qz" data-answer="1" data-star="ي-in"><div class="q">أي كلمة فيها حرف ي؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">يد</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ي-f"><div class="q">أول حرف في كلمة «يد» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ي</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ع"><h3>ع العين</h3><div class="shape">عـ · ـعـ · ـع</div><div class="snd">صوته: ع — زي أول كلمة «عين»</div><div class="pos"><div>في أول الكلمة: عين · عسل · عظم · عطر</div><div>في وسط الكلمة: شعر</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ع" data-lang="ar-EG">ع 🔊</button><button class="chip" data-say="عين" data-lang="ar-EG">عين 🔊</button><button class="chip" data-say="عسل" data-lang="ar-EG">عسل 🔊</button><button class="chip" data-say="عظم" data-lang="ar-EG">عظم 🔊</button></div><div class="qz" data-answer="0" data-star="ع-in"><div class="q">أي كلمة فيها حرف ع؟</div><div class="opts"><button class="opt" data-v="0">عين</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ع-f"><div class="q">أول حرف في كلمة «عين» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ع</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ش"><h3>ش الشين</h3><div class="shape">شـ · ـشـ · ـش</div><div class="snd">صوته: ش — زي أول كلمة «شعر»</div><div class="pos"><div>في أول الكلمة: شعر · شمس</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ش" data-lang="ar-EG">ش 🔊</button><button class="chip" data-say="شعر" data-lang="ar-EG">شعر 🔊</button><button class="chip" data-say="شمس" data-lang="ar-EG">شمس 🔊</button></div><div class="qz" data-answer="2" data-star="ش-in"><div class="q">أي كلمة فيها حرف ش؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">شعر</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ش-f"><div class="q">أول حرف في كلمة «شعر» هو ...</div><div class="opts"><button class="opt" data-v="0">ش</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-و"><h3>و الواو</h3><div class="shape">و · ـو</div><div class="snd">صوته: و — زي أول كلمة «وجه»</div><div class="pos"><div>في أول الكلمة: وجه · ولد</div><div>في وسط الكلمة: أسود</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="و" data-lang="ar-EG">و 🔊</button><button class="chip" data-say="وجه" data-lang="ar-EG">وجه 🔊</button><button class="chip" data-say="ولد" data-lang="ar-EG">ولد 🔊</button><button class="chip" data-say="أسود" data-lang="ar-EG">أسود 🔊</button></div><div class="qz" data-answer="1" data-star="و-in"><div class="q">أي كلمة فيها حرف و؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">وجه</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="و-f"><div class="q">أول حرف في كلمة «وجه» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">و</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ه"><h3>ه الهاء</h3><div class="shape">هـ · ـهـ · ـه</div><div class="snd">صوته: ه — زي وسط كلمة «فهد»</div><div class="pos"><div>في وسط الكلمة: فهد · ذهب</div><div>في آخر الكلمة: وجه</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ه" data-lang="ar-EG">ه 🔊</button><button class="chip" data-say="فهد" data-lang="ar-EG">فهد 🔊</button><button class="chip" data-say="ذهب" data-lang="ar-EG">ذهب 🔊</button><button class="chip" data-say="وجه" data-lang="ar-EG">وجه 🔊</button></div><div class="qz" data-answer="0" data-star="ه-in"><div class="q">أي كلمة فيها حرف ه؟</div><div class="opts"><button class="opt" data-v="0">وجه</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ه-l"><div class="q">آخر حرف في كلمة «وجه» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ه</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ذ"><h3>ذ الذال</h3><div class="shape">ذ · ـذ</div><div class="snd">صوته: ذ — زي أول كلمة «ذهب»</div><div class="pos"><div>في أول الكلمة: ذهب</div><div>في وسط الكلمة: أذن</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ذ" data-lang="ar-EG">ذ 🔊</button><button class="chip" data-say="ذهب" data-lang="ar-EG">ذهب 🔊</button><button class="chip" data-say="أذن" data-lang="ar-EG">أذن 🔊</button></div><div class="qz" data-answer="2" data-star="ذ-in"><div class="q">أي كلمة فيها حرف ذ؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">أذن</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ذ-f"><div class="q">أول حرف في كلمة «ذهب» هو ...</div><div class="opts"><button class="opt" data-v="0">ذ</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ظ"><h3>ظ الظاء</h3><div class="shape">ظ · ـظ</div><div class="snd">صوته: ظ — زي أول كلمة «ظفر»</div><div class="pos"><div>في أول الكلمة: ظفر · ظرف · ظل</div><div>في وسط الكلمة: عظم</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ظ" data-lang="ar-EG">ظ 🔊</button><button class="chip" data-say="ظفر" data-lang="ar-EG">ظفر 🔊</button><button class="chip" data-say="ظرف" data-lang="ar-EG">ظرف 🔊</button><button class="chip" data-say="ظل" data-lang="ar-EG">ظل 🔊</button></div><div class="qz" data-answer="1" data-star="ظ-in"><div class="q">أي كلمة فيها حرف ظ؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">ظفر</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ظ-f"><div class="q">أول حرف في كلمة «ظفر» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ظ</button></div><div class="fb"></div></div></div></div></div>
+<div class="card"><h2>📚 كلمات الوحدة</h2><div class="sub">كلمات الوحدة زي ما هي في الكتاب. اضغط على أي كلمة تسمعها.</div><div class="words"><b>كلمات جديدة:</b><div class="chips"><button class="chip" data-say="يد" data-lang="ar-EG">يد 🔊</button><button class="chip" data-say="عين" data-lang="ar-EG">عين 🔊</button><button class="chip" data-say="شعر" data-lang="ar-EG">شعر 🔊</button><button class="chip" data-say="وجه" data-lang="ar-EG">وجه 🔊</button><button class="chip" data-say="أذن" data-lang="ar-EG">أذن 🔊</button><button class="chip" data-say="ظفر" data-lang="ar-EG">ظفر 🔊</button><button class="chip" data-say="بيت" data-lang="ar-EG">بيت 🔊</button><button class="chip" data-say="عسل" data-lang="ar-EG">عسل 🔊</button><button class="chip" data-say="ولد" data-lang="ar-EG">ولد 🔊</button><button class="chip" data-say="فهد" data-lang="ar-EG">فهد 🔊</button><button class="chip" data-say="ذهب" data-lang="ar-EG">ذهب 🔊</button><button class="chip" data-say="ظرف" data-lang="ar-EG">ظرف 🔊</button><button class="chip" data-say="شمس" data-lang="ar-EG">شمس 🔊</button><button class="chip" data-say="أسود" data-lang="ar-EG">أسود 🔊</button><button class="chip" data-say="ظل" data-lang="ar-EG">ظل 🔊</button><button class="chip" data-say="عظم" data-lang="ar-EG">عظم 🔊</button></div></div><div class="words"><b>كلمات شائعة:</b><div class="chips"><button class="chip" data-say="قال" data-lang="ar-EG">قال 🔊</button><button class="chip" data-say="قالت" data-lang="ar-EG">قالت 🔊</button><button class="chip" data-say="هذا" data-lang="ar-EG">هذا 🔊</button><button class="chip" data-say="هذه" data-lang="ar-EG">هذه 🔊</button></div></div><div class="tip">📖 قصة القارئ الصغير: «هذا جسمي» — اقرأها بصوت واضح.</div><div class="tip">🎵 النشيد: «أحب جسمي» — غنّيه مع أصحابك.</div><div class="tip">🎧 قصة الاستماع: «صندوق جدتي» — اسمع كويس عشان تجاوب على المدرّس.</div><div class="tip">✍️ الخط: اكتب حروف الوحدة بالاتجاه الصح.</div><div class="tip">📝 الإملاء: المدرّس بيملي عليك كلمات الوحدة، وانت تكتبها.</div><div class="qz" data-answer="0" data-star="u3-w1"><div class="q">أي الكلمات دي فيها حرف ي؟</div><div class="opts"><button class="opt" data-v="0">يد</button><button class="opt" data-v="1">عظم</button><button class="opt" data-v="2">ظل</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="u3-w2"><div class="q">كلمة «عين» فيها حرف ...</div><div class="opts"><button class="opt" data-v="0">ي</button><button class="opt" data-v="1">ع</button><button class="opt" data-v="2">ظ</button></div><div class="fb"></div></div></div>
+<div class="unitbar" id="u4">🎒 الوحدة الرابعة · مدرستي<small>آخر وحدة عن المدرسة: كلمات الفصل والأدوات، و«هو» للولد و«هي» للبنت، و«في» و«إلى».</small></div>
+<div class="card"><h2>📋 جدول الوحدة</h2><div class="sub">من توزيع منهج الوزارة — الوحدة كاملة في نظرة.</div><ul class="pts"><li><b>الحروف:</b> ز · ط · ص · ض · ث · غ</li><li><b>النشيد:</b> أحب مدرستي · <b>قصة الاستماع:</b> يوم في المدرسة · <b>قصة القارئ الصغير:</b> هذه مدرستي</li><li><b>الكلمات الجديدة:</b> زر · أرز · سطر · عطر · صقر · فصل · مقص · أصفر</li><li><b>الكلمات الشائعة:</b> هو · هي · في · إلى</li><li><b>الخط:</b> كتابة الحروف بالاتجاهات الصحيحة · <b>الإملاء:</b> إملاء الكلمات اللي درستها</li><li><b>التقييم:</b> مراجعة على الوحدة في آخرها</li></ul></div>
+<div class="card"><h2>🔤 حروف الوحدة — اضغط واسمع</h2><div class="sub">6 حروف. كل حرف: شكله في الكلمة، وكلماته، وتدريبين.</div><div class="lgrid"><div class="lcard" id="l-ز"><h3>ز الزاي</h3><div class="shape">ز · ـز</div><div class="snd">صوته: ز — زي أول كلمة «زر»</div><div class="pos"><div>في أول الكلمة: زر</div><div>في آخر الكلمة: أرز</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ز" data-lang="ar-EG">ز 🔊</button><button class="chip" data-say="زر" data-lang="ar-EG">زر 🔊</button><button class="chip" data-say="أرز" data-lang="ar-EG">أرز 🔊</button></div><div class="qz" data-answer="2" data-star="ز-in"><div class="q">أي كلمة فيها حرف ز؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">زر</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ز-f"><div class="q">أول حرف في كلمة «زر» هو ...</div><div class="opts"><button class="opt" data-v="0">ز</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ط"><h3>ط الطاء</h3><div class="shape">طـ · ـطـ · ـط</div><div class="snd">صوته: ط — زي وسط كلمة «سطر»</div><div class="pos"><div>في وسط الكلمة: سطر · عطر</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ط" data-lang="ar-EG">ط 🔊</button><button class="chip" data-say="سطر" data-lang="ar-EG">سطر 🔊</button><button class="chip" data-say="عطر" data-lang="ar-EG">عطر 🔊</button></div><div class="qz" data-answer="1" data-star="ط-in"><div class="q">أي كلمة فيها حرف ط؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">سطر</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ط-m"><div class="q">الحرف اللي في وسط كلمة «سطر» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ط</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ص"><h3>ص الصاد</h3><div class="shape">صـ · ـصـ · ـص</div><div class="snd">صوته: ص — زي أول كلمة «صقر»</div><div class="pos"><div>في أول الكلمة: صقر · صمغ</div><div>في وسط الكلمة: فصل · أصفر</div><div>في آخر الكلمة: مقص</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ص" data-lang="ar-EG">ص 🔊</button><button class="chip" data-say="صقر" data-lang="ar-EG">صقر 🔊</button><button class="chip" data-say="صمغ" data-lang="ar-EG">صمغ 🔊</button><button class="chip" data-say="فصل" data-lang="ar-EG">فصل 🔊</button></div><div class="qz" data-answer="0" data-star="ص-in"><div class="q">أي كلمة فيها حرف ص؟</div><div class="opts"><button class="opt" data-v="0">صقر</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="ص-f"><div class="q">أول حرف في كلمة «صقر» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ص</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ض"><h3>ض الضاد</h3><div class="shape">ضـ · ـضـ · ـض</div><div class="snd">صوته: ض — زي وسط كلمة «مضرب»</div><div class="pos"><div>في وسط الكلمة: مضرب</div><div>في آخر الكلمة: بيض</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ض" data-lang="ar-EG">ض 🔊</button><button class="chip" data-say="مضرب" data-lang="ar-EG">مضرب 🔊</button><button class="chip" data-say="بيض" data-lang="ar-EG">بيض 🔊</button></div><div class="qz" data-answer="2" data-star="ض-in"><div class="q">أي كلمة فيها حرف ض؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">أم</button><button class="opt" data-v="2">مضرب</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="ض-l"><div class="q">آخر حرف في كلمة «بيض» هو ...</div><div class="opts"><button class="opt" data-v="0">ض</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div><div class="lcard" id="l-ث"><h3>ث الثاء</h3><div class="shape">ثـ · ـثـ · ـث</div><div class="snd">صوته: ث — زي أول كلمة «ثلج»</div><div class="pos"><div>في أول الكلمة: ثلج</div><div>في وسط الكلمة: مثلث</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="ث" data-lang="ar-EG">ث 🔊</button><button class="chip" data-say="ثلج" data-lang="ar-EG">ثلج 🔊</button><button class="chip" data-say="مثلث" data-lang="ar-EG">مثلث 🔊</button></div><div class="qz" data-answer="1" data-star="ث-in"><div class="q">أي كلمة فيها حرف ث؟</div><div class="opts"><button class="opt" data-v="0">أب</button><button class="opt" data-v="1">مثلث</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="ث-f"><div class="q">أول حرف في كلمة «ثلج» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ب</button><button class="opt" data-v="2">ث</button></div><div class="fb"></div></div></div><div class="lcard" id="l-غ"><h3>غ الغين</h3><div class="shape">غـ · ـغـ · ـغ</div><div class="snd">صوته: غ — زي آخر كلمة «صمغ»</div><div class="pos"><div>في آخر الكلمة: صمغ</div><div><span style="color:#6b7280;font-size:12.5px">(كلمات من منهج الترم الأول)</span></div></div><div class="chips" style="margin-top:8px"><button class="chip" data-say="غ" data-lang="ar-EG">غ 🔊</button><button class="chip" data-say="صمغ" data-lang="ar-EG">صمغ 🔊</button></div><div class="qz" data-answer="0" data-star="غ-in"><div class="q">أي كلمة فيها حرف غ؟</div><div class="opts"><button class="opt" data-v="0">صمغ</button><button class="opt" data-v="1">أب</button><button class="opt" data-v="2">أم</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="غ-l"><div class="q">آخر حرف في كلمة «صمغ» هو ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">غ</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div></div></div></div>
+<div class="card"><h2>📚 كلمات الوحدة</h2><div class="sub">كلمات الوحدة زي ما هي في الكتاب. اضغط على أي كلمة تسمعها.</div><div class="words"><b>كلمات جديدة:</b><div class="chips"><button class="chip" data-say="زر" data-lang="ar-EG">زر 🔊</button><button class="chip" data-say="أرز" data-lang="ar-EG">أرز 🔊</button><button class="chip" data-say="سطر" data-lang="ar-EG">سطر 🔊</button><button class="chip" data-say="عطر" data-lang="ar-EG">عطر 🔊</button><button class="chip" data-say="صقر" data-lang="ar-EG">صقر 🔊</button><button class="chip" data-say="فصل" data-lang="ar-EG">فصل 🔊</button><button class="chip" data-say="مقص" data-lang="ar-EG">مقص 🔊</button><button class="chip" data-say="أصفر" data-lang="ar-EG">أصفر 🔊</button><button class="chip" data-say="مضرب" data-lang="ar-EG">مضرب 🔊</button><button class="chip" data-say="بيض" data-lang="ar-EG">بيض 🔊</button><button class="chip" data-say="مثلث" data-lang="ar-EG">مثلث 🔊</button><button class="chip" data-say="ثلج" data-lang="ar-EG">ثلج 🔊</button><button class="chip" data-say="صمغ" data-lang="ar-EG">صمغ 🔊</button></div></div><div class="words"><b>كلمات شائعة:</b><div class="chips"><button class="chip" data-say="هو" data-lang="ar-EG">هو 🔊</button><button class="chip" data-say="هي" data-lang="ar-EG">هي 🔊</button><button class="chip" data-say="في" data-lang="ar-EG">في 🔊</button><button class="chip" data-say="إلى" data-lang="ar-EG">إلى 🔊</button></div></div><div class="tip">📖 قصة القارئ الصغير: «هذه مدرستي» — اقرأها بصوت واضح.</div><div class="tip">🎵 النشيد: «أحب مدرستي» — غنّيه مع أصحابك.</div><div class="tip">🎧 قصة الاستماع: «يوم في المدرسة» — اسمع كويس عشان تجاوب على المدرّس.</div><div class="tip">✍️ الخط: اكتب حروف الوحدة بالاتجاه الصح.</div><div class="tip">📝 الإملاء: المدرّس بيملي عليك كلمات الوحدة، وانت تكتبها.</div><div class="qz" data-answer="2" data-star="u4-w1"><div class="q">أي الكلمات دي فيها حرف ز؟</div><div class="opts"><button class="opt" data-v="0">صمغ</button><button class="opt" data-v="1">ثلج</button><button class="opt" data-v="2">زر</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="u4-w2"><div class="q">كلمة «أرز» فيها حرف ...</div><div class="opts"><button class="opt" data-v="0">ط</button><button class="opt" data-v="1">ز</button><button class="opt" data-v="2">غ</button></div><div class="fb"></div></div></div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الأربع: الحروف وأصواتها، وكلمات الوحدة، والكلمات الشائعة (هذا · هذه · هو · هي · في · إلى). اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div>
+<div class="qz" data-answer="1" data-star="g1a-1"><div class="q">أول حرف في كلمة «نمل» هو ...</div><div class="opts"><button class="opt" data-v="0">م</button><button class="opt" data-v="1">ن</button><button class="opt" data-v="2">ل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-2"><div class="q">آخر حرف في كلمة «قلم» هو ...</div><div class="opts"><button class="opt" data-v="0">ق</button><button class="opt" data-v="1">ل</button><button class="opt" data-v="2">م</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-3"><div class="q">أي كلمة فيها حرف الشين؟</div><div class="opts"><button class="opt" data-v="0">شمس</button><button class="opt" data-v="1">بيت</button><button class="opt" data-v="2">قلم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-4"><div class="q">كلمة «ماذا» بنسأل بيها عن ...</div><div class="opts"><button class="opt" data-v="0">مكان بنروحه</button><button class="opt" data-v="1">حاجة عايزين نعرفها</button><button class="opt" data-v="2">وقت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-5"><div class="q">نقول للبنت: ... يدي</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هو</button><button class="opt" data-v="2">هذه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-6"><div class="q">نقول للولد: ... ولد نشيط</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button><button class="opt" data-v="2">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-7"><div class="q">كلمة «هو» بنقولها لـ ...</div><div class="opts"><button class="opt" data-v="0">البنت</button><button class="opt" data-v="1">الولد</button><button class="opt" data-v="2">الحاجة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-8"><div class="q">كلمة «هي» بنقولها لـ ...</div><div class="opts"><button class="opt" data-v="0">الولد</button><button class="opt" data-v="1">الأكل</button><button class="opt" data-v="2">البنت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-9"><div class="q">«في» بنقولها عشان نحدد ...</div><div class="opts"><button class="opt" data-v="0">المكان اللي أنا جواه</button><button class="opt" data-v="1">المكان اللي أنا رايح له</button><button class="opt" data-v="2">الوقت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-10"><div class="q">«إلى» بنقولها عشان نحدد ...</div><div class="opts"><button class="opt" data-v="0">المكان اللي أنا جواه</button><button class="opt" data-v="1">المكان اللي أنا رايح له</button><button class="opt" data-v="2">اللون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-11"><div class="q">أي كلمة تبدأ بحرف الميم؟</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">قلم</button><button class="opt" data-v="2">مقص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-12"><div class="q">أي كلمة تبدأ بحرف الباء؟</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">نمل</button><button class="opt" data-v="2">سطر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-13"><div class="q">أي كلمة فيها حرف التاء؟</div><div class="opts"><button class="opt" data-v="0">جمل</button><button class="opt" data-v="1">أخت</button><button class="opt" data-v="2">زر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-14"><div class="q">كلمة «جد» معناها ...</div><div class="opts"><button class="opt" data-v="0">أخي</button><button class="opt" data-v="1">ابني</button><button class="opt" data-v="2">أبو أبي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-15"><div class="q">الظفر مكانه ...</div><div class="opts"><button class="opt" data-v="0">في طرف صباعي</button><button class="opt" data-v="1">في راسي</button><button class="opt" data-v="2">في رجلي بس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-16"><div class="q">العظم موجود ...</div><div class="opts"><button class="opt" data-v="0">في الشنطة</button><button class="opt" data-v="1">جوه جسمي</button><button class="opt" data-v="2">في الكراسة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-17"><div class="q">المقص بنستخدمه في ...</div><div class="opts"><button class="opt" data-v="0">أكل العيش</button><button class="opt" data-v="1">غسل الإيد</button><button class="opt" data-v="2">قص الورق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-18"><div class="q">الصمغ بنستخدمه في ...</div><div class="opts"><button class="opt" data-v="0">لزق الورق</button><button class="opt" data-v="1">رسم الصور</button><button class="opt" data-v="2">شرب الميه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-19"><div class="q">الثلج هو ...</div><div class="opts"><button class="opt" data-v="0">ميه سخنة</button><button class="opt" data-v="1">ميه متجمدة</button><button class="opt" data-v="2">رمل ناعم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-20"><div class="q">النحل بيعمل ...</div><div class="opts"><button class="opt" data-v="0">اللبن</button><button class="opt" data-v="1">الخبز</button><button class="opt" data-v="2">العسل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-21"><div class="q">النسر هو ...</div><div class="opts"><button class="opt" data-v="0">طير كبير</button><button class="opt" data-v="1">حيوان بحري</button><button class="opt" data-v="2">حشرة صغيرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-22"><div class="q">البقر بتدينا ...</div><div class="opts"><button class="opt" data-v="0">عسل</button><button class="opt" data-v="1">لبن</button><button class="opt" data-v="2">بيض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="g1a-23"><div class="q">أي كلمة فيها حرف الظاء؟</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">قلم</button><button class="opt" data-v="2">ظل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="g1a-24"><div class="q">أي كلمة فيها حرف الغين؟</div><div class="opts"><button class="opt" data-v="0">صمغ</button><button class="opt" data-v="1">سطر</button><button class="opt" data-v="2">يد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="g1a-25"><div class="q">الكلمة اللي فيها حرف الضاد هي ...</div><div class="opts"><button class="opt" data-v="0">أسد</button><button class="opt" data-v="1">مضرب</button><button class="opt" data-v="2">نمل</button></div><div class="fb"></div></div>
+<button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="govpaper1">
+<h2>📄 امتحان محافظة القاهرة — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>ذهبَ سامي مع أبيه إلى الحقل. شاف نمل بيمشي في سطر طويل. قال سامي: النمل بيشتغل مع بعضه! ضحك أبوه وقال: إحنا كمان أسرة بنساعد بعض.</div>
+<div class="paperq"><div class="mkline">1) أجب عن الأسئلة الآتية: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="2" data-star="p-89"><div class="q">(1) أين ذهب سامي؟</div><div class="opts"><button class="opt" data-v="0">إلى المدرسة</button><button class="opt" data-v="1">إلى السوق</button><button class="opt" data-v="2">إلى الحقل</button></div><div class="fb"></div></div>
 </div>
-</div><div class="card" id="u4">
-  <h2>🎒 الوحدة الرابعة: مدرستي</h2>
-  <div class="sub">نشيد: أحب مدرستي · قصة الاستماع: يوم في المدرسة</div>
-  <p style="font-size:16px;font-weight:700;color:#1f2937;line-height:1.9">آخر وحدة عن المدرسة: حروف ز، ط، ص، ض، ث، غ، وكلمات عن الفصل والأدوات. وبتتعلم «هو» للولد و«هي» للبنت، و«في» و«إلى».</p>
-  <div style="font-weight:900;color:#6d28d9">حروف الوحدة — اضغط واسمع</div>
-  <div class="chips"><button class="chip" data-say="ز" data-lang="ar-EG">ز 🔊</button><button class="chip" data-say="ط" data-lang="ar-EG">ط 🔊</button><button class="chip" data-say="ص" data-lang="ar-EG">ص 🔊</button><button class="chip" data-say="ض" data-lang="ar-EG">ض 🔊</button><button class="chip" data-say="ث" data-lang="ar-EG">ث 🔊</button><button class="chip" data-say="غ" data-lang="ar-EG">غ 🔊</button></div>
-  <div style="font-weight:900;color:#0e7490;margin-top:6px">كلمات الوحدة</div>
-  <div class="chips"><button class="chip" data-say="زر" data-lang="ar-EG">زر — في القميص 🔊</button><button class="chip" data-say="أرز" data-lang="ar-EG">أرز — أكل 🔊</button><button class="chip" data-say="سطر" data-lang="ar-EG">سطر — في الكراسة 🔊</button><button class="chip" data-say="عطر" data-lang="ar-EG">عطر — ريحة حلوة 🔊</button><button class="chip" data-say="صقر" data-lang="ar-EG">صقر — طير جارح 🔊</button><button class="chip" data-say="فصل" data-lang="ar-EG">فصل — مكان الدرس 🔊</button><button class="chip" data-say="مقص" data-lang="ar-EG">مقص — بنقص بيه 🔊</button><button class="chip" data-say="أصفر" data-lang="ar-EG">أصفر — لون 🔊</button><button class="chip" data-say="مضرب" data-lang="ar-EG">مضرب — بنضرب بيه الكورة 🔊</button><button class="chip" data-say="بيض" data-lang="ar-EG">بيض — من الفرخة 🔊</button><button class="chip" data-say="مثلث" data-lang="ar-EG">مثلث — شكل 🔊</button><button class="chip" data-say="ثلج" data-lang="ar-EG">ثلج — ميه متجمدة 🔊</button><button class="chip" data-say="صمغ" data-lang="ar-EG">صمغ — بيلزق 🔊</button></div>
-  <div style="font-weight:900;color:#b45309;margin-top:6px">الكلمات الشائعة</div>
-  <div class="chips"><button class="chip" data-say="هو" data-lang="ar-EG">هو 🔊</button><button class="chip" data-say="هي" data-lang="ar-EG">هي 🔊</button><button class="chip" data-say="في" data-lang="ar-EG">في 🔊</button><button class="chip" data-say="إلى" data-lang="ar-EG">إلى 🔊</button></div>
-  <div class="tip">📖 قصة القارئ الصغير: هذه مدرستي</div>
-  <div class="tip">✍️ أكتب: ز ط ص ض ث غ واميّز بين الثاء والتاء</div>
-  <div class="tip">📝 إملاء: أكتب كلمات الوحدة (فصل، مقص، مثلث، ثلج).</div>
-  <div class="qz" data-answer="0" data-star="ar2-4-0">
-  <div class="q">🧠 بنقص الورق بـ:</div><div class="opts"><button class="opt" data-v="0">المقص</button><button class="opt" data-v="1">المضرب</button></div><div class="fb"></div>
-</div><div class="qz" data-answer="0" data-star="ar2-4-1">
-  <div class="q">🧠 نقول عن البنت:</div><div class="opts"><button class="opt" data-v="0">هي</button><button class="opt" data-v="1">هو</button></div><div class="fb"></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-90"><div class="q">(1) ماذا رأى سامي في الحقل؟</div><div class="opts"><button class="opt" data-v="0">نمل بيمشي</button><button class="opt" data-v="1">أسد</button><button class="opt" data-v="2">سيارة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-91"><div class="q">(2) النمل كان بيمشي في ...</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">سطر</button><button class="opt" data-v="2">فصل</button></div><div class="fb"></div></div>
 </div>
-</div><div class="card">
-  <h2>🎮 لعبة الحروف: اربط الحرف بالكلمة</h2>
-  <div class="match" data-star="ar2-match">
-    <button class="mcard" data-pair="1" data-say="ألف" data-lang="ar-EG">أ</button>
-    <button class="mcard" data-pair="1">🐰 أرنب</button>
-    <button class="mcard" data-pair="2" data-say="باء" data-lang="ar-EG">ب</button>
-    <button class="mcard" data-pair="2">🏠 بيت</button>
-    <button class="mcard" data-pair="3" data-say="ميم" data-lang="ar-EG">م</button>
-    <button class="mcard" data-pair="3">💧 ماء</button>
-  </div>
-</div><footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-92"><div class="q">مين اللي قال: «إحنا كمان أسرة بنساعد بعض»؟</div><div class="opts"><button class="opt" data-v="0">سامي</button><button class="opt" data-v="1">المدرّس</button><button class="opt" data-v="2">الأب</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... نمل</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... سطر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... قلم</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... بيت</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-93"><div class="q">(1) حرف الألف (أ) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">أخت</button><button class="opt" data-v="1">بيت</button><button class="opt" data-v="2">سطر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-94"><div class="q">(2) حرف الباء (ب) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">نمل</button><button class="opt" data-v="1">بيت</button><button class="opt" data-v="2">قلم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-95"><div class="q">(3) حرف الميم (م) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">أسد</button><button class="opt" data-v="1">زر</button><button class="opt" data-v="2">مقص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-96"><div class="q">(4) حرف السين (س) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">سطر</button><button class="opt" data-v="1">جد</button><button class="opt" data-v="2">عين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-97"><div class="q">(5) حرف النون (ن) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بقر</button><button class="opt" data-v="1">نمل</button><button class="opt" data-v="2">صمغ</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أ ... ت  (أخت)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ن م ...  (نمل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ق ... م  (قلم)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ب ي ...  (بيت)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ... د  (يد)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> ش ... س  (شمس)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-98"><div class="q">(1) سطر تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ش</button><button class="opt" data-v="1">ص</button><button class="opt" data-v="2">س</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-99"><div class="q">(2) بيت تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ب</button><button class="opt" data-v="1">ت</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-100"><div class="q">(3) يد تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ب</button><button class="opt" data-v="1">ي</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-101"><div class="q">(4) قلم تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ف</button><button class="opt" data-v="1">ك</button><button class="opt" data-v="2">ق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-102"><div class="q">(5) ظل تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ظ</button><button class="opt" data-v="1">ز</button><button class="opt" data-v="2">ذ</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-103"><div class="q">(1) أسد</div><div class="opts"><button class="opt" data-v="0">بيشتغل في الحقل</button><button class="opt" data-v="1">ملك الغابة</button><button class="opt" data-v="2">بيطير</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-104"><div class="q">(2) نحل</div><div class="opts"><button class="opt" data-v="0">بيدّي لبن</button><button class="opt" data-v="1">بينبح</button><button class="opt" data-v="2">بيعمل العسل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-105"><div class="q">(3) بقر</div><div class="opts"><button class="opt" data-v="0">بتدينا لبن</button><button class="opt" data-v="1">بتطير</button><button class="opt" data-v="2">بتقرأ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-106"><div class="q">(4) نسر</div><div class="opts"><button class="opt" data-v="0">حشرة صغيرة</button><button class="opt" data-v="1">طير كبير</button><button class="opt" data-v="2">سمكة</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-107"><div class="q">(1) بنكتب بـ ...</div><div class="opts"><button class="opt" data-v="0">المقص</button><button class="opt" data-v="1">القلم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-108"><div class="q">(2) بنقص الورق بـ ...</div><div class="opts"><button class="opt" data-v="0">المقص</button><button class="opt" data-v="1">الصمغ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-109"><div class="q">(3) بنلزق الورق بـ ...</div><div class="opts"><button class="opt" data-v="0">القلم</button><button class="opt" data-v="1">الصمغ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-110"><div class="q">(4) بنشم الـ ...</div><div class="opts"><button class="opt" data-v="0">العطر</button><button class="opt" data-v="1">الأرز</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-111"><div class="q">(5) بنشرب ...</div><div class="opts"><button class="opt" data-v="0">الرمل</button><button class="opt" data-v="1">الميه</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> م · ل · ن  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ت · ب · ي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ل · م · ق  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> س · ش · م  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-112"><div class="q">(1) أنا ... أسرتي</div><div class="opts"><button class="opt" data-v="0">أحب</button><button class="opt" data-v="1">أكره</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-113"><div class="q">(2) ... يدي</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-114"><div class="q">(3) ... ولد نشيط</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-115"><div class="q">(4) النمل بيمشي في ...</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">سطر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-116"><div class="q">(5) بروح ... المدرسة</div><div class="opts"><button class="opt" data-v="0">إلى</button><button class="opt" data-v="1">في</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-117"><div class="q">(1) «هي» بنقولها للبنت</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-118"><div class="q">(2) «النسر» حشرة صغيرة</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أحب أسرتي</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أسرتي / أحب  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> نمل / في / سطر / بيمشي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> هذه / يدي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> البقر / بتدينا / لبن  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن ولد بيساعد أمه في البيت: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) الحقل · 2) نمل بيمشي · سطر · 3) الأب<br>4) ن · س · ق · ب<br>5) أخت · بيت · مقص · سطر · نمل<br>6) أ · ل · ل · ت · ي · م<br>7) س · ب · ي · ق · ظ<br>8) أسد: ملك الغابة · نحل: بيعمل العسل · بقر: بتدينا لبن · نسر: طير كبير<br>9) القلم · المقص · الصمغ · العطر · الميه<br>10) نمل · بيت · قلم · شمس<br>11) أحب · هذه · هذا · سطر · إلى<br>12) صح · غلط<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) أحب أسرتي · النمل بيمشي في سطر · هذه يدي · البقر بتدينا لبن · والجملة الأخيرة تُقاس على وضوح الفكرة وسلامة الرسم (5 درجات).</div></details>
+</div></div>
+<div class="card" id="govpaper2">
+<h2>📄 امتحان محافظة الجيزة — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>خرجت مريم مع أمها إلى السوق. شافت بلح في سلة كبيرة. قالت مريم: البلح حلو! قالت أمها: النخل بيطرح البلح في الصيف.</div>
+<div class="paperq"><div class="mkline">1) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-119"><div class="q">أين خرجت مريم؟</div><div class="opts"><button class="opt" data-v="0">إلى الحقل</button><button class="opt" data-v="1">إلى المدرسة</button><button class="opt" data-v="2">إلى السوق</button></div><div class="fb"></div></div></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-120"><div class="q">(1) ماذا شافت مريم في السلة؟</div><div class="opts"><button class="opt" data-v="0">بلح</button><button class="opt" data-v="1">أرز</button><button class="opt" data-v="2">بيض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-121"><div class="q">(2) النخل بيطرح البلح في ...</div><div class="opts"><button class="opt" data-v="0">الشتاء</button><button class="opt" data-v="1">الصيف</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-122"><div class="q">مين اللي كانت مع مريم؟</div><div class="opts"><button class="opt" data-v="0">أختها</button><button class="opt" data-v="1">المدرّس</button><button class="opt" data-v="2">أمها</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... سد</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... حل</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... لب</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... مر</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-123"><div class="q">(1) حرف اللام (ل) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بلح</button><button class="opt" data-v="1">أسد</button><button class="opt" data-v="2">قرد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-124"><div class="q">(2) حرف النون (ن) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">كلب</button><button class="opt" data-v="1">نحل</button><button class="opt" data-v="2">فأر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-125"><div class="q">(3) حرف الراء (ر) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">جمل</button><button class="opt" data-v="1">نمل</button><button class="opt" data-v="2">رجل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-126"><div class="q">(4) حرف الفاء (ف) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">فم</button><button class="opt" data-v="1">بقر</button><button class="opt" data-v="2">حجر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-127"><div class="q">(5) حرف الكاف (ك) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">قلم</button><button class="opt" data-v="1">كلب</button><button class="opt" data-v="2">ملح</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... سد  (أسد)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ن ... ل  (نمل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ك ... ب  (كلب)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ج ... ل  (جمل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ... ر  (فأر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> ق ... د  (قرد)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-128"><div class="q">(1) نحل تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ل</button><button class="opt" data-v="1">م</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-129"><div class="q">(2) جمل تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ج</button><button class="opt" data-v="1">ح</button><button class="opt" data-v="2">خ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-130"><div class="q">(3) كلب تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ق</button><button class="opt" data-v="1">ك</button><button class="opt" data-v="2">ل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-131"><div class="q">(4) أسد تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">س</button><button class="opt" data-v="1">د</button><button class="opt" data-v="2">أ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-132"><div class="q">(5) قرد تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ق</button><button class="opt" data-v="1">ك</button><button class="opt" data-v="2">ف</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-133"><div class="q">(1) جمل</div><div class="opts"><button class="opt" data-v="0">بيطير</button><button class="opt" data-v="1">سفينة الصحراء</button><button class="opt" data-v="2">بيسبح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-134"><div class="q">(2) أرنب</div><div class="opts"><button class="opt" data-v="0">حيوان بحري</button><button class="opt" data-v="1">طير كبير</button><button class="opt" data-v="2">حيوان بيقفز</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-135"><div class="q">(3) نمر</div><div class="opts"><button class="opt" data-v="0">حيوان مفترس</button><button class="opt" data-v="1">حشرة صغيرة</button><button class="opt" data-v="2">ثمر النخل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-136"><div class="q">(4) بلح</div><div class="opts"><button class="opt" data-v="0">بيت الحيوان</button><button class="opt" data-v="1">ثمر النخل</button><button class="opt" data-v="2">أداة كتابة</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-137"><div class="q">(1) النحل بيعمل ...</div><div class="opts"><button class="opt" data-v="0">لبن</button><button class="opt" data-v="1">عسل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-138"><div class="q">(2) الأسد ملك ...</div><div class="opts"><button class="opt" data-v="0">الغابة</button><button class="opt" data-v="1">البحر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-139"><div class="q">(3) النسر ...</div><div class="opts"><button class="opt" data-v="0">بيسبح</button><button class="opt" data-v="1">بيطير</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-140"><div class="q">(4) القرد بيتسلق ...</div><div class="opts"><button class="opt" data-v="0">الشجر</button><button class="opt" data-v="1">الميه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-141"><div class="q">(5) البقر بتدينا ...</div><div class="opts"><button class="opt" data-v="0">عسل</button><button class="opt" data-v="1">لبن</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> م · ل · ج  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ل · ح · ب  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> س · أ · د  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ق · ر · د  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-142"><div class="q">(1) الأسد ... حيوان مفترس</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-143"><div class="q">(2) النملة ... حشرة صغيرة</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-144"><div class="q">(3) الجمل بيمشي ... الرمل</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-145"><div class="q">(4) بروح ... المدرسة</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-146"><div class="q">(5) ... ماذا تأكل؟</div><div class="opts"><button class="opt" data-v="0">الحيوانات</button><button class="opt" data-v="1">الحيوان</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-147"><div class="q">(1) النمل حشرة صغيرة</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-148"><div class="q">(2) البقر بتدينا عسل</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> الأسد ملك الغابة</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أسد / في / الغابة / بيعيش  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> نحل / بيعمل / عسل  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> النمل / بيمشي / في / سطر  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> هذه / نحلة  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن ولد بيرسم أسد: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) السوق · 2) بلح · الصيف · 3) أمها<br>4) أ · ن · ك · ج<br>5) بلح · نحل · رجل · فم · كلب<br>6) أ · م · ل · م · ف · ر<br>7) ن · ج · ك · أ · ق<br>8) جمل: سفينة الصحراء · أرنب: حيوان بيقفز · نمر: حيوان مفترس · بلح: ثمر النخل<br>9) عسل · الغابة · بيطير · الشجر · لبن<br>10) جمل · بلح · أسد · قرد<br>11) هو · هي · في · إلى · الحيوانات<br>12) صح · غلط<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) الأسد بيعيش في الغابة · النحل بيعمل عسل · النمل بيمشي في سطر · هذه نحلة · والجملة الأخيرة تُقاس على وضوح الفكرة (5 درجات).</div></details>
+</div></div>
+<div class="card" id="govpaper3">
+<h2>📄 امتحان محافظة الإسكندرية — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>فتحت ليلى صندوق جدتها. لقت فيه مقص وعطر وصمغ. قالت الجدة: خدي المقص للفصل. شكرت ليلى جدتها وخرجت تجري.</div>
+<div class="paperq"><div class="mkline">1) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-149"><div class="q">مين اللي فتحت الصندوق؟</div><div class="opts"><button class="opt" data-v="0">الجدة</button><button class="opt" data-v="1">مريم</button><button class="opt" data-v="2">ليلى</button></div><div class="fb"></div></div></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-150"><div class="q">(1) ماذا وجدت ليلى في الصندوق؟</div><div class="opts"><button class="opt" data-v="0">مقص وعطر وصمغ</button><button class="opt" data-v="1">كتب وأقلام</button><button class="opt" data-v="2">ألعاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-151"><div class="q">(2) ماذا قالت الجدة؟</div><div class="opts"><button class="opt" data-v="0">اذهبي إلى الحقل</button><button class="opt" data-v="1">خدي المقص للفصل</button><button class="opt" data-v="2">اشربي اللبن</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-152"><div class="q">ماذا فعلت ليلى بعد كلام الجدة؟</div><div class="opts"><button class="opt" data-v="0">نامت</button><button class="opt" data-v="1">أكلت الغدا</button><button class="opt" data-v="2">شكرت جدتها وخرجت تجري</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... د</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... ين</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... عر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... جه</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-153"><div class="q">(1) حرف الياء (ي) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">يد</button><button class="opt" data-v="1">عين</button><button class="opt" data-v="2">وجه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-154"><div class="q">(2) حرف العين (ع) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">أذن</button><button class="opt" data-v="1">عين</button><button class="opt" data-v="2">شمس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-155"><div class="q">(3) حرف الشين (ش) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">ذهب</button><button class="opt" data-v="2">شعر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-156"><div class="q">(4) حرف الواو (و) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">وجه</button><button class="opt" data-v="1">ظل</button><button class="opt" data-v="2">عظم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-157"><div class="q">(5) حرف الهاء (ه) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">يد</button><button class="opt" data-v="1">هذه</button><button class="opt" data-v="2">ذهب</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... د  (يد)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ع ... ن  (عين)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ش ... ر  (شعر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> و ... ه  (وجه)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ... ذن  (أذن)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> ظ ... ر  (ظفر)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-158"><div class="q">(1) عين تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">غ</button><button class="opt" data-v="1">ح</button><button class="opt" data-v="2">ع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-159"><div class="q">(2) شعر تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ش</button><button class="opt" data-v="1">س</button><button class="opt" data-v="2">ص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-160"><div class="q">(3) وجه تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ه</button><button class="opt" data-v="1">و</button><button class="opt" data-v="2">ي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-161"><div class="q">(4) ظل تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ذ</button><button class="opt" data-v="1">ز</button><button class="opt" data-v="2">ظ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-162"><div class="q">(5) بيت تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ب</button><button class="opt" data-v="1">ت</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-163"><div class="q">(1) يد</div><div class="opts"><button class="opt" data-v="0">بها أسمع</button><button class="opt" data-v="1">بها أمسك</button><button class="opt" data-v="2">في طرف الصباع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-164"><div class="q">(2) عين</div><div class="opts"><button class="opt" data-v="0">بها أسمع</button><button class="opt" data-v="1">في راسي</button><button class="opt" data-v="2">بها أشوف</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-165"><div class="q">(3) أذن</div><div class="opts"><button class="opt" data-v="0">بها أسمع</button><button class="opt" data-v="1">بها أشوف</button><button class="opt" data-v="2">في إيدي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-166"><div class="q">(4) ظفر</div><div class="opts"><button class="opt" data-v="0">في راسي</button><button class="opt" data-v="1">في طرف صباعي</button><button class="opt" data-v="2">في كراسي</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-167"><div class="q">(1) بأي حاسة أسمع؟</div><div class="opts"><button class="opt" data-v="0">العين</button><button class="opt" data-v="1">الأذن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-168"><div class="q">(2) بأي حاسة أشوف؟</div><div class="opts"><button class="opt" data-v="0">العين</button><button class="opt" data-v="1">الأذن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-169"><div class="q">(3) «شمس» بتنورنا ...</div><div class="opts"><button class="opt" data-v="0">بالليل</button><button class="opt" data-v="1">بالنهار</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-170"><div class="q">(4) «ظل» مكان ...</div><div class="opts"><button class="opt" data-v="0">من غير شمس</button><button class="opt" data-v="1">فيه شمس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-171"><div class="q">(5) العسل بيعمله ...</div><div class="opts"><button class="opt" data-v="0">البقر</button><button class="opt" data-v="1">النحل</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> د · ي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ن · ي · ع  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> م · ش · س  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ه · و · ج  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-172"><div class="q">(1) ... يدي</div><div class="opts"><button class="opt" data-v="0">هذه</button><button class="opt" data-v="1">هذا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-173"><div class="q">(2) ... وجهي</div><div class="opts"><button class="opt" data-v="0">هذه</button><button class="opt" data-v="1">هذا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-174"><div class="q">(3) البنت ... ذكية</div><div class="opts"><button class="opt" data-v="0">هي</button><button class="opt" data-v="1">هو</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-175"><div class="q">(4) عيني ... وجهي</div><div class="opts"><button class="opt" data-v="0">إلى</button><button class="opt" data-v="1">في</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-176"><div class="q">(5) بروح ... البيت</div><div class="opts"><button class="opt" data-v="0">إلى</button><button class="opt" data-v="1">في</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-177"><div class="q">(1) «هذا» بنقولها للبنت</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">غلط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-178"><div class="q">(2) الظفر في طرف الصباع</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">غلط</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> هذا جسمي</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> يدي / هذه  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> بها / أسمع / أذني  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> في / عيني / وجهي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> هو / ولد / نشيط  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن بنت بتغسل إيديها: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) ليلى · 2) مقص وعطر وصمغ · خدي المقص للفصل · 3) شكرت جدتها وخرجت تجري<br>4) ي · ع · ش · و<br>5) يد · عين · شعر · وجه · هذه<br>6) ي · ي · ع · ه · أ · ف<br>7) ع · ش · و · ظ · ب<br>8) يد: بها أمسك · عين: بها أشوف · أذن: بها أسمع · ظفر: في طرف صباعي<br>9) الأذن · العين · بالنهار · من غير شمس · النحل<br>10) يد · عين · شمس · وجه<br>11) هذه · هذا · هي · في · إلى<br>12) غلط · صح<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) هذه يدي · أذني بها أسمع · عيني في وجهي · هو ولد نشيط · والجملة الأخيرة تُقاس على وضوح الفكرة (5 درجات).</div></details>
+</div></div>
+<div class="card" id="govpaper4">
+<h2>📄 امتحان محافظة الشرقية — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>في أول يوم في المدرسة، شاف يوسف سطر جديد في الكراسة. كتب عليه: أحب مدرستي. ثم رسم مقص وصمغ وثلج. ضحك المدرّس وقال: رسمك جميل يا يوسف.</div>
+<div class="paperq"><div class="mkline">1) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-179"><div class="q">أين كان يوسف؟</div><div class="opts"><button class="opt" data-v="0">في السوق</button><button class="opt" data-v="1">في الحقل</button><button class="opt" data-v="2">في المدرسة</button></div><div class="fb"></div></div></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-180"><div class="q">(1) ماذا كتب يوسف على السطر؟</div><div class="opts"><button class="opt" data-v="0">أحب مدرستي</button><button class="opt" data-v="1">أحب أسرتي</button><button class="opt" data-v="2">أحب جسمي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-181"><div class="q">(2) ماذا رسم يوسف؟</div><div class="opts"><button class="opt" data-v="0">أسد ونمر</button><button class="opt" data-v="1">مقص وصمغ وثلج</button><button class="opt" data-v="2">شمس وقمر</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-182"><div class="q">ماذا قال المدرّس ليوسف؟</div><div class="opts"><button class="opt" data-v="0">اخرج من الفصل</button><button class="opt" data-v="1">اكتب تاني</button><button class="opt" data-v="2">رسمك جميل يا يوسف</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... ر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... طر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... ل</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... قص</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-183"><div class="q">(1) حرف الزاي (ز) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">زر</button><button class="opt" data-v="1">سطر</button><button class="opt" data-v="2">فصل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-184"><div class="q">(2) حرف الطاء (ط) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">مقص</button><button class="opt" data-v="1">سطر</button><button class="opt" data-v="2">ثلج</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-185"><div class="q">(3) حرف الصاد (ص) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">زر</button><button class="opt" data-v="1">فصل</button><button class="opt" data-v="2">صمغ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-186"><div class="q">(4) حرف الضاد (ض) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">مضرب</button><button class="opt" data-v="1">عطر</button><button class="opt" data-v="2">بيض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-187"><div class="q">(5) حرف الثاء (ث) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">مقص</button><button class="opt" data-v="1">ثلج</button><button class="opt" data-v="2">أرز</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... ر  (زر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> أ ... ز  (أرز)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> س ... ر  (سطر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> م ... ص  (مقص)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ث ... ج  (ثلج)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> ف ... ل  (فصل)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-188"><div class="q">(1) صقر تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">س</button><button class="opt" data-v="1">ض</button><button class="opt" data-v="2">ص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-189"><div class="q">(2) عطر تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ع</button><button class="opt" data-v="1">غ</button><button class="opt" data-v="2">ح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-190"><div class="q">(3) مضرب تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ن</button><button class="opt" data-v="1">م</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-191"><div class="q">(4) بيض تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ي</button><button class="opt" data-v="1">ن</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-192"><div class="q">(5) صمغ تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ص</button><button class="opt" data-v="1">س</button><button class="opt" data-v="2">ز</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-193"><div class="q">(1) مقص</div><div class="opts"><button class="opt" data-v="0">بيلزق الورق</button><button class="opt" data-v="1">بنقص بيه الورق</button><button class="opt" data-v="2">بنكتب عليه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-194"><div class="q">(2) صمغ</div><div class="opts"><button class="opt" data-v="0">بنقص بيه</button><button class="opt" data-v="1">مكان الدرس</button><button class="opt" data-v="2">بيلزق الورق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-195"><div class="q">(3) سطر</div><div class="opts"><button class="opt" data-v="0">بنكتب عليه</button><button class="opt" data-v="1">بنقص بيه</button><button class="opt" data-v="2">بنتعلم فيه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-196"><div class="q">(4) فصل</div><div class="opts"><button class="opt" data-v="0">أداة كتابة</button><button class="opt" data-v="1">مكان الدرس</button><button class="opt" data-v="2">نوع أكل</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-197"><div class="q">(1) بنكتب في ...</div><div class="opts"><button class="opt" data-v="0">الكوباية</button><button class="opt" data-v="1">الكراسة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-198"><div class="q">(2) الفصل فيه ...</div><div class="opts"><button class="opt" data-v="0">سبورة</button><button class="opt" data-v="1">سرير</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-199"><div class="q">(3) بنقص الورق بـ ...</div><div class="opts"><button class="opt" data-v="0">الصمغ</button><button class="opt" data-v="1">المقص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-200"><div class="q">(4) المثلث ...</div><div class="opts"><button class="opt" data-v="0">شكل</button><button class="opt" data-v="1">لون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-201"><div class="q">(5) الثلج ...</div><div class="opts"><button class="opt" data-v="0">ميه سخنة</button><button class="opt" data-v="1">ميه متجمدة</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ر · ز  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ط · ر · س  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ص · ق · م  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ج · ل · ث  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-202"><div class="q">(1) ... ولد</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-203"><div class="q">(2) ... بنت</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-204"><div class="q">(3) هو ... الفصل</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-205"><div class="q">(4) بروح ... الفصل</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-206"><div class="q">(5) البنت ... مجتهدة</div><div class="opts"><button class="opt" data-v="0">هي</button><button class="opt" data-v="1">هو</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-207"><div class="q">(1) الصمغ بنستخدمه في لزق الورق</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-208"><div class="q">(2) الثلج ميه سخنة</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أحب مدرستي</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> في / الفصل / سبورة  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> بنقص / الورق / بالمقص  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> هذه / كراسة  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> هو / في / الفصل  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن ولد بيكتب في الكراسة: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) في المدرسة · 2) أحب مدرستي · مقص وصمغ وثلج · 3) رسمك جميل يا يوسف<br>4) ز · س · ف · م<br>5) زر · سطر · صمغ · مضرب · ثلج<br>6) ز · ر · ط · ق · ل · ص<br>7) ص · ع · م · ب · ص<br>8) مقص: بنقص بيه الورق · صمغ: بيلزق الورق · سطر: بنكتب عليه · فصل: مكان الدرس<br>9) الكراسة · سبورة · المقص · شكل · ميه متجمدة<br>10) زر · سطر · مقص · ثلج<br>11) هذا · هذه · في · إلى · هي<br>12) صح · غلط<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) في الفصل سبورة · بنقص الورق بالمقص · هذه كراسة · هو في الفصل · والجملة الأخيرة تُقاس على وضوح الفكرة (5 درجات).</div></details>
+</div></div>
+<div class="card" id="govpaper5">
+<h2>📄 امتحان محافظة الدقهلية — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>رجع سامي من المدرسة. حكى لأمه: النملة شالت حبة أرز أكبر منها! قالت أمه: النمل بيشتغل مع بعضه. قال سامي: زي إحنا في البيت.</div>
+<div class="paperq"><div class="mkline">1) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-209"><div class="q">من أين رجع سامي؟</div><div class="opts"><button class="opt" data-v="0">من السوق</button><button class="opt" data-v="1">من الحقل</button><button class="opt" data-v="2">من المدرسة</button></div><div class="fb"></div></div></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-210"><div class="q">(1) ماذا شالت النملة؟</div><div class="opts"><button class="opt" data-v="0">حبة أرز</button><button class="opt" data-v="1">حبة بلح</button><button class="opt" data-v="2">ورقة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-211"><div class="q">(2) ماذا قالت الأم؟</div><div class="opts"><button class="opt" data-v="0">النمل كسول</button><button class="opt" data-v="1">النمل بيشتغل مع بعضه</button><button class="opt" data-v="2">النمل بياكل كتير</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-212"><div class="q">سامي شبّه النمل بـ ...</div><div class="opts"><button class="opt" data-v="0">الأسد</button><button class="opt" data-v="1">النسر</button><button class="opt" data-v="2">إحنا في البيت</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... سد</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... لم</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... مس</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... يت</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-213"><div class="q">(1) حرف الألف (أ) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">أخت</button><button class="opt" data-v="1">قرد</button><button class="opt" data-v="2">شمس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-214"><div class="q">(2) حرف القاف (ق) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بقر</button><button class="opt" data-v="1">قرد</button><button class="opt" data-v="2">جمل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-215"><div class="q">(3) حرف الشين (ش) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بيت</button><button class="opt" data-v="1">أسد</button><button class="opt" data-v="2">شمس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-216"><div class="q">(4) حرف الباء (ب) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">بقر</button><button class="opt" data-v="1">جمل</button><button class="opt" data-v="2">نمل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-217"><div class="q">(5) حرف الجيم (ج) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">شمس</button><button class="opt" data-v="1">جمل</button><button class="opt" data-v="2">أخت</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... خت  (أخت)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... رد  (قرد)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ش ... س  (شمس)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ب ... ت  (بيت)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ج ... ل  (جمل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> أ ... د  (أسد)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-218"><div class="q">(1) خد تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ح</button><button class="opt" data-v="1">ج</button><button class="opt" data-v="2">خ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-219"><div class="q">(2) ذهب تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ذ</button><button class="opt" data-v="1">ز</button><button class="opt" data-v="2">د</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-220"><div class="q">(3) أذن تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ذ</button><button class="opt" data-v="1">أ</button><button class="opt" data-v="2">ن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-221"><div class="q">(4) عظم تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">غ</button><button class="opt" data-v="1">ح</button><button class="opt" data-v="2">ع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-222"><div class="q">(5) ظرف تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ظ</button><button class="opt" data-v="1">ز</button><button class="opt" data-v="2">ذ</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-223"><div class="q">(1) أخت</div><div class="opts"><button class="opt" data-v="0">أبو أبي</button><button class="opt" data-v="1">بنت في الأسرة</button><button class="opt" data-v="2">في الوش</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-224"><div class="q">(2) جد</div><div class="opts"><button class="opt" data-v="0">بنت في الأسرة</button><button class="opt" data-v="1">جوه الجسم</button><button class="opt" data-v="2">أبو أبي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-225"><div class="q">(3) خد</div><div class="opts"><button class="opt" data-v="0">في الوش</button><button class="opt" data-v="1">جوه الجسم</button><button class="opt" data-v="2">أداة كتابة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-226"><div class="q">(4) عظم</div><div class="opts"><button class="opt" data-v="0">في الوش</button><button class="opt" data-v="1">جوه الجسم</button><button class="opt" data-v="2">نوع أكل</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-227"><div class="q">(1) أختي ... بنت</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-228"><div class="q">(2) جدي ... كبير</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-229"><div class="q">(3) بنكتب بـ ...</div><div class="opts"><button class="opt" data-v="0">المقص</button><button class="opt" data-v="1">القلم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-230"><div class="q">(4) النمل بيمشي في ...</div><div class="opts"><button class="opt" data-v="0">سطر</button><button class="opt" data-v="1">بيت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-231"><div class="q">(5) بنشرب ...</div><div class="opts"><button class="opt" data-v="0">الرمل</button><button class="opt" data-v="1">الميه</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ت · خ · أ  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> د · ج  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> م · ش · س  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ن · ذ · أ  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-232"><div class="q">(1) ... أختي</div><div class="opts"><button class="opt" data-v="0">هذه</button><button class="opt" data-v="1">هذا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-233"><div class="q">(2) ... جدي</div><div class="opts"><button class="opt" data-v="0">هذه</button><button class="opt" data-v="1">هذا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-234"><div class="q">(3) الأسرة ... البيت</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-235"><div class="q">(4) بروح ... المدرسة</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-236"><div class="q">(5) أختي ... صغيرة</div><div class="opts"><button class="opt" data-v="0">هي</button><button class="opt" data-v="1">هو</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-237"><div class="q">(1) «جد» معناه أبو أبي</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-238"><div class="q">(2) «هو» بنقولها للبنت</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أنا أحب أسرتي</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> أحب / أسرتي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> أبو / أبي / جد  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> أختي / صغيرة  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> هو / جدي  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن أسرة بتاكل مع بعض: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) من المدرسة · 2) حبة أرز · النمل بيشتغل مع بعضه · 3) إحنا في البيت<br>4) أ · ق · ش · ب<br>5) أخت · قرد · شمس · بقر · جمل<br>6) أ · ق · م · ي · م · س<br>7) خ · ذ · أ · ع · ظ<br>8) أخت: بنت في الأسرة · جد: أبو أبي · خد: في الوش · عظم: جوه الجسم<br>9) هي · هو · القلم · سطر · الميه<br>10) أخت · جد · شمس · أذن<br>11) هذه · هذا · في · إلى · هي<br>12) صح · غلط<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) أحب أسرتي · جدي أبو أبي · أختي صغيرة · هو جدي · والجملة الأخيرة تُقاس على وضوح الفكرة (5 درجات).</div></details>
+</div></div>
+<div class="card" id="govpaper6">
+<h2>📄 امتحان محافظة أسيوط — اللغة العربية · الصف الأول الابتدائي · الترم الأول</h2>
+<div class="sub">ورقة على مواصفات الوزارة لامتحان اللغة العربية للصف الأول: استماع 8 · الوعي بالحروف والأصوات 20 · القراءة وفك الرموز 20 · الخط 2 · التعبير الكتابي 10 = 60 درجة. الزمن: ساعة ونصف. كل الأسئلة من منهج الكتاب (الوحدات الأربع)، والكلام مكتوب بكلامنا.</div>
+<div class="paperhead"><div class="phrow"><span>الزمن المقترح: ساعة ونصف</span><span>الدرجة الكلية: 60 درجة</span></div><div class="phnote">توزيع الدرجات على المستويات: تذكر 15 · فهم 18 · تطبيق 24 · مستويات عليا 3.</div></div>
+<div class="blend">
+<div class="blend-sec">السؤال الأول · الاستماع <span class="mk">(8 درجات)</span></div>
+<div class="listenbox"><div class="passtitle">🎧 نص الاستماع (يقرأه المعلم مرتين بتأنٍّ)</div>ذهب يوسف مع جده إلى الحقل. شاف جمل بيمشي في الرمل، ونسر بيطير فوق. قال الجد: الجمل سفينة الصحراء.</div>
+<div class="paperq"><div class="mkline">1) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-239"><div class="q">مع مين ذهب يوسف إلى الحقل؟</div><div class="opts"><button class="opt" data-v="0">مع أبيه</button><button class="opt" data-v="1">مع أخيه</button><button class="opt" data-v="2">مع جده</button></div><div class="fb"></div></div></div>
+<div class="paperq"><div class="mkline">2) أكمل: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="0" data-star="p-240"><div class="q">(1) ماذا شاف يوسف؟</div><div class="opts"><button class="opt" data-v="0">جمل بيمشي في الرمل</button><button class="opt" data-v="1">أسد</button><button class="opt" data-v="2">سيارة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-241"><div class="q">(2) النسر كان ...</div><div class="opts"><button class="opt" data-v="0">بيسبح</button><button class="opt" data-v="1">بيطير فوق</button><button class="opt" data-v="2">بيمشي في السطر</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">3) <span class="mk">(2)</span></div><div class="qz" data-answer="2" data-star="p-242"><div class="q">ماذا قال الجد عن الجمل؟</div><div class="opts"><button class="opt" data-v="0">الجمل بيطير</button><button class="opt" data-v="1">الجمل حشرة</button><button class="opt" data-v="2">الجمل سفينة الصحراء</button></div><div class="fb"></div></div></div>
+<div class="blend-sec">السؤال الثاني · الوعي بالحروف والأصوات <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">4) <span class="mk">(4)</span></div><div class="pitem">اكتب الحرف الأول من كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ... مل</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ... سر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ... قر</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... د</div>
+</div>
+<div class="paperq"><div class="mkline">5) صل الحرف بالكلمة اللي فيها الحرف: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-243"><div class="q">(1) حرف النون (ن) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">نسر</button><button class="opt" data-v="1">جمل</button><button class="opt" data-v="2">صقر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-244"><div class="q">(2) حرف الصاد (ص) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">أرز</button><button class="opt" data-v="1">صقر</button><button class="opt" data-v="2">يد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-245"><div class="q">(3) حرف الياء (ي) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">ظل</button><button class="opt" data-v="1">هو</button><button class="opt" data-v="2">يد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-246"><div class="q">(4) حرف الظاء (ظ) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">ظل</button><button class="opt" data-v="1">يد</button><button class="opt" data-v="2">هو</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-247"><div class="q">(5) حرف الهاء (ه) — الكلمة هي ...</div><div class="opts"><button class="opt" data-v="0">يد</button><button class="opt" data-v="1">هو</button><button class="opt" data-v="2">ظل</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">6) <span class="mk">(6)</span></div><div class="pitem">اكتب الحرف الناقص في كل كلمة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ج ... ل  (جمل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ن ... ر  (نسر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ص ... ر  (صقر)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ... د  (يد)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> ظ ...  (ظل)</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(6)</b> ه ...  (هو)</div>
+</div>
+<div class="paperq"><div class="mkline">7) اختر الحرف اللي تبدأ بيه الكلمة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="2" data-star="p-248"><div class="q">(1) بلح تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ل</button><button class="opt" data-v="1">ن</button><button class="opt" data-v="2">ب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-249"><div class="q">(2) أرز تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">أ</button><button class="opt" data-v="1">ر</button><button class="opt" data-v="2">ز</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-250"><div class="q">(3) مثلث تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ث</button><button class="opt" data-v="1">م</button><button class="opt" data-v="2">ت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-251"><div class="q">(4) مضرب تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ض</button><button class="opt" data-v="1">ر</button><button class="opt" data-v="2">م</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-252"><div class="q">(5) عطر تبدأ بـ ...</div><div class="opts"><button class="opt" data-v="0">ع</button><button class="opt" data-v="1">ط</button><button class="opt" data-v="2">ر</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الثالث · القراءة وفك الرموز <span class="mk">(20 درجة)</span></div>
+<div class="paperq"><div class="mkline">8) صل الكلمة بمعناها: <span class="mk">(4)</span></div>
+<div class="qz" data-answer="1" data-star="p-253"><div class="q">(1) جمل</div><div class="opts"><button class="opt" data-v="0">طير جارح</button><button class="opt" data-v="1">سفينة الصحراء</button><button class="opt" data-v="2">أكل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="p-254"><div class="q">(2) نسر</div><div class="opts"><button class="opt" data-v="0">حيوان أليف</button><button class="opt" data-v="1">نوع أكل</button><button class="opt" data-v="2">طير كبير</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-255"><div class="q">(3) صقر</div><div class="opts"><button class="opt" data-v="0">طير جارح</button><button class="opt" data-v="1">حشرة صغيرة</button><button class="opt" data-v="2">أداة كتابة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-256"><div class="q">(4) أرز</div><div class="opts"><button class="opt" data-v="0">طير</button><button class="opt" data-v="1">أكل</button><button class="opt" data-v="2">لون</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">9) اقرأ واختر الكلمة الصح: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="1" data-star="p-257"><div class="q">(1) الجمل بيمشي في ...</div><div class="opts"><button class="opt" data-v="0">الميه</button><button class="opt" data-v="1">الرمل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-258"><div class="q">(2) النسر ...</div><div class="opts"><button class="opt" data-v="0">بيطير</button><button class="opt" data-v="1">بيسبح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-259"><div class="q">(3) بنطبخ الأرز ونـ ...</div><div class="opts"><button class="opt" data-v="0">نشربه</button><button class="opt" data-v="1">أكله</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-260"><div class="q">(4) الصقر ...</div><div class="opts"><button class="opt" data-v="0">طير جارح</button><button class="opt" data-v="1">حيوان أليف</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-261"><div class="q">(5) العطر ريحته ...</div><div class="opts"><button class="opt" data-v="0">وحشة</button><button class="opt" data-v="1">حلوة</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">10) <span class="mk">(4)</span></div><div class="pitem">رتّب حروف الكلمة لتكوين كلمة صحيحة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> ل · م · ج  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> ر · س · ن  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> ر · ق · ص  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> ز · ر · أ  ←  ......</div>
+</div>
+<div class="paperq"><div class="mkline">11) اقرأ الجملة واختر الكلمة الناقصة: <span class="mk">(5)</span></div>
+<div class="qz" data-answer="0" data-star="p-262"><div class="q">(1) الجمل ... سفينة الصحراء</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-263"><div class="q">(2) النملة ... صغيرة</div><div class="opts"><button class="opt" data-v="0">هو</button><button class="opt" data-v="1">هي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-264"><div class="q">(3) بيمشي ... الرمل</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="p-265"><div class="q">(4) بروح ... المدرسة</div><div class="opts"><button class="opt" data-v="0">في</button><button class="opt" data-v="1">إلى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-266"><div class="q">(5) ... نسر</div><div class="opts"><button class="opt" data-v="0">هذا</button><button class="opt" data-v="1">هذه</button></div><div class="fb"></div></div>
+</div>
+<div class="paperq"><div class="mkline">12) اقرأ واختر صح أو غلط: <span class="mk">(2)</span></div>
+<div class="qz" data-answer="1" data-star="p-267"><div class="q">(1) النسر طير كبير</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="p-268"><div class="q">(2) الجمل بيعيش في الميه</div><div class="opts"><button class="opt" data-v="0">غلط</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="blend-sec">السؤال الرابع · الخط <span class="mk">(درجتان)</span></div>
+<div class="paperq"><div class="mkline">13) <span class="mk">(2)</span></div><div class="pitem">اكتب بخط واضح وجميل:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> الجمل سفينة الصحراء</div>
+</div>
+<div class="blend-sec">السؤال الخامس · التعبير الكتابي <span class="mk">(10 درجات)</span></div>
+<div class="paperq"><div class="mkline">14) <span class="mk">(10)</span></div><div class="pitem">رتّب الكلمات لتكوين جملة، ثم اكتب جملة من عندك عن الصورة:</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(1)</b> في / الصحراء / الجمل / بيعيش  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(2)</b> فوق / بيطير / النسر  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(3)</b> هذا / صقر  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(4)</b> هو / جمل  ←  ......</div>
+<div class="pitem sub" style="margin-inline-start:18px"><b>(5)</b> اكتب جملة واحدة عن ولد بيركب جمل: ......</div>
+</div>
+<div class="blend-sec">🔑 مفتاح الإجابات الكامل</div>
+<details class="ansbox"><summary>اضغط لعرض كل الإجابات</summary><div>1) مع جده · 2) جمل بيمشي في الرمل · بيطير فوق · 3) الجمل سفينة الصحراء<br>4) ج · ن · ص · ي<br>5) نسر · صقر · يد · ظل · هو<br>6) م · س · ق · ي · ل · و<br>7) ب · أ · م · م · ع<br>8) جمل: سفينة الصحراء · نسر: طير كبير · صقر: طير جارح · أرز: أكل<br>9) الرمل · بيطير · أكله · طير جارح · حلوة<br>10) جمل · نسر · صقر · أرز<br>11) هو · هي · في · إلى · هذا<br>12) صح · غلط<br>13) تُقاس على وضوح الرسم واستقامة السطر (درجتان).<br>14) الجمل بيعيش في الصحراء · النسر بيطير فوق · هذا صقر · هو جمل · والجملة الأخيرة تُقاس على وضوح الفكرة (5 درجات).</div></details>
+</div></div></div><footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
 </div>
 <script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
