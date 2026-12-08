@@ -1,140 +1,381 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل التربية الإسلامية الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #16a34a;
-      --primary-dark: #166534;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التربية الدينية الإسلامية · الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.95}
+.words{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:14px;padding:10px 14px;margin:10px 0}
+.words b{color:#065f46}
+.unitbar{background:linear-gradient(135deg,#065f46,#0d9488);color:#fff;border-radius:18px;padding:14px 20px;margin:22px 0 8px;font-weight:900;font-size:18px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.92;margin-top:4px}
+</style>
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج التربية الإسلامية المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل التربية الإسلامية التفاعلي الشامل</h1>
-    <p class="hero-sub">الوحدات الأربع كاملة: العقيدة وبديع الخلق، السير وبناء الكعبة، الطهارة والوضوء، والمجتمع، بالصور وروابط الشرح.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة 1: العقيدة وبديع الخلق</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">الإيمان بالله وملائكته ووظائفهم، تفسير سورة التين وحفظها، وبديع صنع الله في الإنسان.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/images/isl4_creation_adam_angels.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/images/isl4_surat_at_teen_tafseer.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit1_Aqeedah_Creation.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit1_Aqeedah_Creation.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة 2: السير وبناء الكعبة</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">قصة هود وقوم عاد في الأحقاف، وحكمة النبي محمد في وضع الحجر الأسود.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/images/isl4_prophet_hood_aad.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit2_Seerah_Hood_Kaaba.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit2_Seerah_Hood_Kaaba.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة 3: الطهارة والوضوء</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">الماء الطهور، فرائض وسنن ومبطلات الوضوء، وأهمية ومكانة الصلاة في الإسلام.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/images/isl4_wudu_faraid_sunan.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit3_Ibadat_Taharah_Salah.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit3_Ibadat_Taharah_Salah.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الوحدة 4: المحور الثاني والمجتمع</span><span class="en" style="font-size:13px; color:var(--primary);">الوحدة 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">سورة البلد، قصة أصحاب الكهف، فضل الزكاة والصدقة، وآداب المسجد والمحافظة على البيئة.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit4_Balad_Kahf_Zakat.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Unit4_Balad_Kahf_Zakat.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Monthly_Exams_Islamic_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Final_Term_Exams_Islamic_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Final_Revision_Islamic_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_التربية_الإسلامية_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="hero" style="background:linear-gradient(135deg,#065f46,#0d9488 55%,#fde68a)">
+  <div class="badge">التربية الدينية الإسلامية · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>التربية الإسلامية الصف الرابع 🕌</h1>
+  <p>الوحدات الثلاث بترتيب كتاب الوزارة: الدين والكرم، الأخوة في الدين، الدين وقبول الآخر.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل درس: العقيدة، والقرآن والتفسير، والتجويد، والعبادات، والسيرة، والقيم. وكل كارت فيه تدريب بالنجوم، وفي الآخر تقييم كبير وامتحانات.</span></p>
+  <div class="mascot">🕌</div>
+</div>
+<div class="map"><a class="node" href="#u1a">الوحدة 1</a><a class="node" href="#u2a">الوحدة 2</a><a class="node" href="#u3a">الوحدة 3</a><a class="node" href="#assess">تقييم</a><a class="node" href="#ministry">امتحانات</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn"><div class="unitbar">الوحدة الأولى: الدين والكرم<small>العقيدة · القرآن والتفسير · التجويد · العبادات · السيرة · القيم</small></div>
+<div class="card" id="u1a">
+<h2>🕌 الوحدة الأولى · العقيدة: الإيمان بالرسل</h2>
+<div class="sub">الركن الرابع من أركان الإيمان، وإزاي الرسول بيوصّل رسالة ربنا.</div>
+<ul class="pts"><li>الإيمان بالرسل هو الركن الرابع من أركان الإيمان، بعد الإيمان بالله وملائكته وكتبه.</li><li>الرسل بشر اصطفاهم الله، يعبدون الله ويبلّغون رسالاته، ويوضحون للناس كيف يعبدون ربهم.</li><li>الله أرسل الرسل لهداية الناس ودعوتهم لعبادة الله وحده، ليكونوا نورًا يهدي إلى الخير، ويبيّنوا طريق الحق ويحذّروا من الباطل.</li><li>الرسل أُمناء على الوحي: يبلّغون كلام الله بصدق ووضوح، ولا يكتمون منه حرفًا.</li><li>عدد الرسل المذكورين في القرآن خمسة وعشرون، منهم: آدم، إدريس، نوح، هود، إبراهيم، إسماعيل، إسحاق، يعقوب، يوسف، يونس، شعيب، موسى، عيسى عليهم السلام.</li><li>خاتم الأنبياء والمرسلين هو سيدنا محمد ﷺ، ورسالته باقية إلى يوم القيامة.</li><li>أيّد الله الأنبياء والرسل بالمعجزات لتكون دليلًا على صدق رسالتهم، وأعظم معجزة لنبينا ﷺ هي القرآن الكريم.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> الرسالة · الوحي · المعجزة · خاتم النبيين · اصطفى · يبلّغون</div>
+<div class="ex">قال تعالى: ﴿مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ وَلَكِنْ رَسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ﴾ (الأحزاب: 40)</div>
+<div class="qz" data-answer="0" data-star="u1a-1"><div class="q">الإيمان بالرسل هو الركن ___ من أركان الإيمان.</div><div class="opts"><button class="opt" data-v="0">الرابع</button><button class="opt" data-v="1">الأول</button><button class="opt" data-v="2">الثالث</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1a-2"><div class="q">الرسل بشر اصطفاهم الله لـ ___.</div><div class="opts"><button class="opt" data-v="0">الجلوس في المسجد فقط</button><button class="opt" data-v="1">تبليغ رسالاته وهداية الناس</button><button class="opt" data-v="2">جمع المال</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1a-3"><div class="q">عدد الرسل المذكورين في القرآن الكريم:</div><div class="opts"><button class="opt" data-v="0">عشرة رسل</button><button class="opt" data-v="1">مئة رسول</button><button class="opt" data-v="2">خمسة وعشرون رسولًا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1a-4"><div class="q">خاتم الأنبياء والمرسلين هو:</div><div class="opts"><button class="opt" data-v="0">محمد ﷺ</button><button class="opt" data-v="1">موسى عليه السلام</button><button class="opt" data-v="2">عيسى عليه السلام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1a-5"><div class="q">أعظم معجزة لنبينا محمد ﷺ هي:</div><div class="opts"><button class="opt" data-v="0">الناقة</button><button class="opt" data-v="1">القرآن الكريم</button><button class="opt" data-v="2">عصا موسى</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1a-6"><div class="q">الرسل يكتمون بعض كلام الله عن الناس.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1b">
+<h2>📖 الوحدة الأولى · القرآن: سورة الانفطار</h2>
+<div class="sub">سورة مكية، تسع عشرة آية، بتحكي أهوال يوم القيامة.</div>
+<ul class="pts"><li>سورة الانفطار سورة مكية، عدد آياتها تسع عشرة آية.</li><li>بتعرض مشهدًا مهيبًا لانهيار الكون وانتهاء الحياة، وتصف بعض أهوال يوم القيامة: الشمس تُكوَّر، والنجوم تتناثر، والجبال تُسجَّر، والبحار تُفجَّر وتُخرج ما فيها.</li><li>المشهد ده إعلام ببدء القيامة وبداية الحساب.</li><li>قال رسول الله ﷺ: «من سرّه أن ينظر إلى يوم القيامة كأنه رأي عين فليقرأ: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾، ﴿وَإِذَا السَّمَاءُ انْفَطَرَتْ﴾، ﴿وَإِذَا السَّمَاءُ انْشَقَّتْ﴾» (رواه الترمذي).</li><li>السورة تذكّر الإنسان بنعم الله عليه، وتحذّر من ارتكاب المعاصي والآثام، وتبيّن مصير الأبرار وسوء عاقبة الفجّار.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> انفطرت · كُوِّرت · انتثرت · فُجِّرت · الأبرار · الفجّار · معنى الآيات</div>
+<div class="ex">﴿إِذَا السَّمَاءُ انْفَطَرَتْ ۝ وَإِذَا الْكَوَاكِبُ انْتَثَرَتْ﴾</div>
+<div class="qz" data-answer="0" data-star="u1b-1"><div class="q">سورة الانفطار سورة ___.</div><div class="opts"><button class="opt" data-v="0">مكية</button><button class="opt" data-v="1">مدنية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1b-2"><div class="q">عدد آيات سورة الانفطار:</div><div class="opts"><button class="opt" data-v="0">عشر آيات</button><button class="opt" data-v="1">تسع عشرة آية</button><button class="opt" data-v="2">تسع وعشرون آية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1b-3"><div class="q">من أهوال يوم القيامة التي تصفها السورة:</div><div class="opts"><button class="opt" data-v="0">الأمطار تنزل</button><button class="opt" data-v="1">الزرع ينمو</button><button class="opt" data-v="2">الجبال تُسجَّر والبحار تُفجَّر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1b-4"><div class="q">السورة تحذّر الإنسان من ___.</div><div class="opts"><button class="opt" data-v="0">ارتكاب المعاصي والآثام</button><button class="opt" data-v="1">قراءة القرآن</button><button class="opt" data-v="2">الصدقة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1b-5"><div class="q">الحديث الشريف يذكر أن من قرأ هذه السورة كأنه نظر إلى ___.</div><div class="opts"><button class="opt" data-v="0">الجنة</button><button class="opt" data-v="1">يوم القيامة</button><button class="opt" data-v="2">النجوم</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1c">
+<h2>🔤 الوحدة الأولى · التجويد: أحكام لام (أل)</h2>
+<div class="sub">اللام الشمسية واللام القمرية، وإزاي ننطق «ال» صح في التلاوة.</div>
+<ul class="pts"><li>أمر الله نبيه ﷺ أن يرتّل القرآن ترتيلًا، فقال: ﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾ (المزمل: 4).</li><li>من أحكام التلاوة: أحكام لام (أل) التعريفية، وتكون اللام إما شمسية أو قمرية.</li><li>اللام القمرية: يقع بعدها أحد الحروف (أ ب ج ح خ ع غ ف ق ك م هـ) المجموعة في جملة «ابغِ حجك وخف عقيمه»، وتُسمّى حروف الإظهار، يعني بننطق اللام ساكنة واضحة. مثال: الْأَكْرَمُ · الْحَمْدُ.</li><li>اللام الشمسية: يقع بعدها حرف من الحروف (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) المجموعة في البيت: «طب ثم صل رحما تفضل ذا نعم · دع سوء ظن زر شريفًا للكرم»، وتُسمّى حروف الإدغام، يعني اللام بتدخل في الحرف اللي بعدها ومبتنطقش. مثال: التَّوَّابُ · الرَّحْمَنُ.</li><li>الطريقة السريعة: لو بعد اللام شدة على الحرف اللي بعدها، فهي شمسية، ولو اللام ظاهرة في النطق فهي قمرية.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> ترتيلًا · لام التعريف · الشمسية · القمرية · الإدغام · الإظهار</div>
+<div class="ex">شمسية: التَّوَّابُ · الرَّحْمَنُ &nbsp;|&nbsp; قمرية: الْأَكْرَمُ · الْحَمْدُ · الْقُرْآنُ</div>
+<div class="qz" data-answer="1" data-star="u1c-1"><div class="q">في كلمة «التَّوَّابُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">قمرية</button><button class="opt" data-v="1">شمسية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1c-2"><div class="q">في كلمة «الْحَمْدُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">قمرية</button><button class="opt" data-v="1">شمسية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1c-3"><div class="q">حروف اللام الشمسية تُسمّى حروف ___.</div><div class="opts"><button class="opt" data-v="0">الإظهار</button><button class="opt" data-v="1">الإدغام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1c-4"><div class="q">من حروف اللام القمرية:</div><div class="opts"><button class="opt" data-v="0">التاء</button><button class="opt" data-v="1">الدال</button><button class="opt" data-v="2">الحاء</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1c-5"><div class="q">في «الرَّحْمَنُ» ننطق اللام ___.</div><div class="opts"><button class="opt" data-v="0">ساكنة واضحة</button><button class="opt" data-v="1">مدغمة في الراء</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1d">
+<h2>💰 الوحدة الأولى · العبادات: الزكاة</h2>
+<div class="sub">الركن الثالث من أركان الإسلام، وحقّ الفقير في مال الغني.</div>
+<ul class="pts"><li>الزكاة هي الركن الثالث من أركان الإسلام، قال تعالى: ﴿وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ﴾ (البقرة: 43).</li><li>قال رسول الله ﷺ: «بُني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمدًا عبده ورسوله، وإقام الصلاة، وإيتاء الزكاة، وحج البيت، وصوم رمضان» (متفق عليه).</li><li>الزكاة فريضة واجبة على كل مسلم يملك مالًا يبلغ النصاب، والنصاب هو مقدار المال الذي تُخرج عنه الزكاة.</li><li>حذّر الله من تأخير إخراج الزكاة؛ لأنها حق للمحتاجين في المجتمع، وليست منحة أو فضلًا من الغني.</li><li>الزكاة تعين على إصلاح المجتمع: بتخفف معاناة الفقراء والمحتاجين، وتزيد ترابط المجتمع وتماسكه.</li><li>وهي نافعة للغني كمان: تطهّر نفسه من البخل، وتزيد ماله بركة، قال النبي ﷺ: «ما نقصت صدقة من مال» (رواه مسلم).</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> النصاب · فريضة · إيتاء · البخل · التكافل · بركة</div>
+<div class="ex">قال ﷺ: «ما نقصت صدقة من مال» (رواه مسلم)</div>
+<div class="qz" data-answer="1" data-star="u1d-1"><div class="q">الزكاة هي الركن ___ من أركان الإسلام.</div><div class="opts"><button class="opt" data-v="0">الأول</button><button class="opt" data-v="1">الثالث</button><button class="opt" data-v="2">الخامس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1d-2"><div class="q">مقدار المال الذي تُخرج عنه الزكاة يُسمّى ___.</div><div class="opts"><button class="opt" data-v="0">الصدقة</button><button class="opt" data-v="1">الوقف</button><button class="opt" data-v="2">النصاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1d-3"><div class="q">الزكاة حق لـ ___ في المجتمع.</div><div class="opts"><button class="opt" data-v="0">الفقراء والمحتاجين</button><button class="opt" data-v="1">الأغنياء فقط</button><button class="opt" data-v="2">المسافرين فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1d-4"><div class="q">الزكاة تطهّر نفس الغني من ___.</div><div class="opts"><button class="opt" data-v="0">الكرم</button><button class="opt" data-v="1">البخل</button><button class="opt" data-v="2">الصبر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1d-5"><div class="q">قال ﷺ: «ما نقصت صدقة من ___».</div><div class="opts"><button class="opt" data-v="0">صحة</button><button class="opt" data-v="1">علم</button><button class="opt" data-v="2">مال</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1d-6"><div class="q">يجوز تأخير إخراج الزكاة عن وقتها.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1e">
+<h2>🕌 الوحدة الأولى · السيرة: بناء المسجد النبوي وأبو أيوب الأنصاري</h2>
+<div class="sub">أول عمل عمله النبي ﷺ في المدينة، والصحابي اللي نزل النبي ﷺ في بيته.</div>
+<ul class="pts"><li>أول عمل قام به النبي ﷺ عند وصوله المدينة المنورة هو بناء المسجد؛ لأن المسلمين كانوا محتاجين مكان يجتمعون فيه، يكون مكانًا للعبادة ومدرسة لتعلّم أمور الدين ومجلسًا للتشاور.</li><li>شارك النبي ﷺ بنفسه في البناء، فكان ينقل الحجارة جنبًا إلى جنب مع أصحابه؛ درس في التواضع والإخلاص.</li><li>كان بناء المسجد غاية في البساطة: أعمدته وسقفه من جذوع النخل وسعفه.</li><li>أدّى المسجد دورًا مهمًا في حياة المسلمين: كان جامعة يتعلّم فيها الصحابة أمور دينهم، ومنصة لتعليم الناس، ومنارة للهداية، ومكانًا للحكم والقضاء، ومنطلقًا للجيش لنشر رسالة الإسلام.</li><li>قال عثمان بن عفان رضي الله عنه: قال رسول الله ﷺ: «من بنى مسجدًا يبتغي به وجه الله بنى الله له بيتًا في الجنة» (متفق عليه).</li><li>لما وصل النبي ﷺ المدينة تسابق الأنصار لاستضافته، فوقفت ناقته المباركة أمام دار أبي أيوب الأنصاري رضي الله عنه، ففرح فرحًا شديدًا ودخلت الناقة.</li><li>أقام النبي ﷺ في الطابق السفلي من بيت أبي أيوب، وأبو أيوب مكنش بيرتاح إنه فوق رسول الله ﷺ، فطلب منه النبي ﷺ ينتقل للطابق العلوي.</li><li>ظل أبو أيوب مجاهدًا مع النبي ﷺ في المعارك وحمل رايته، وبعد وفاة النبي ﷺ ظل مجاهدًا، واستُشهد وهو في طريقه إلى القسطنطينية (إسطنبول الآن).</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> المؤاخاة · الطابق السفلي · راية · استشهد · القسطنطينية · جامعة</div>
+<div class="ex">«من بنى مسجدًا يبتغي به وجه الله بنى الله له بيتًا في الجنة» (متفق عليه)</div>
+<div class="qz" data-answer="1" data-star="u1e-1"><div class="q">أول عمل قام به النبي ﷺ في المدينة هو ___.</div><div class="opts"><button class="opt" data-v="0">حفر بئر</button><button class="opt" data-v="1">بناء المسجد</button><button class="opt" data-v="2">بناء سوق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1e-2"><div class="q">شارك النبي ﷺ في بناء المسجد بـ ___.</div><div class="opts"><button class="opt" data-v="0">إعطاء المال فقط</button><button class="opt" data-v="1">إرسال من ينوب عنه</button><button class="opt" data-v="2">نفسه مع أصحابه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1e-3"><div class="q">نزل النبي ﷺ في بيت ___.</div><div class="opts"><button class="opt" data-v="0">أبي أيوب الأنصاري</button><button class="opt" data-v="1">عثمان بن عفان</button><button class="opt" data-v="2">عبد الرحمن بن عوف</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1e-4"><div class="q">كان سقف المسجد النبوي من ___.</div><div class="opts"><button class="opt" data-v="0">الرخام</button><button class="opt" data-v="1">جذوع النخل وسعفه</button><button class="opt" data-v="2">الحديد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1e-5"><div class="q">استُشهد أبو أيوب الأنصاري وهو في طريقه إلى ___.</div><div class="opts"><button class="opt" data-v="0">مكة</button><button class="opt" data-v="1">الطائف</button><button class="opt" data-v="2">القسطنطينية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1e-6"><div class="q">كان المسجد النبوي مكانًا للحكم والقضاء.</div><div class="opts"><button class="opt" data-v="0">خطأ</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1f">
+<h2>🤲 الوحدة الأولى · القيم: إكرام الضيف</h2>
+<div class="sub">خُلق كريم اشتهر بيه العرب، ودليل على طيب القلب وصدق الإيمان.</div>
+<ul class="pts"><li>إكرام الضيف خُلق كريم اشتُهر بيه العرب، وهو دليل على حسن الخلق وطيب القلب، ويعكس الأصالة وحسن التربية وصدق الإيمان.</li><li>إكرام الضيف يعني: استقباله بالوجه البشوش، وإظهار السرور بقدومه، والتودد إليه بالحديث، وجعله يشعر بالراحة والألفة.</li><li>ومن إكرامه كمان: حسن استقباله وتقديم الطعام والشراب له، والحرص على بقائه أطول مدة، ودعوته بملاطفة، والمبادرة بتقديم الطعام والشراب.</li><li>كان الأنبياء والصالحون أكثر الناس خُلقًا، ومنهم سيدنا إبراهيم عليه السلام، اللي كان مثالًا في الكرم والجود: لا ينتظر من الضيف أن يطلب شيئًا، بل يسارع من تلقاء نفسه بتقديم أفضل ما لديه.</li><li>درس القيم: الضيف أمانة، وإكرامه بيفرّح القلب وبيقرّب الناس.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> إكرام · الضيف · البشوش · التودد · المبادرة · الأصالة</div>
+<div class="ex">قال تعالى في وصف إبراهيم عليه السلام: ﴿هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ﴾</div>
+<div class="qz" data-answer="1" data-star="u1f-1"><div class="q">إكرام الضيف دليل على ___.</div><div class="opts"><button class="opt" data-v="0">كثرة المال</button><button class="opt" data-v="1">حسن الخلق وصدق الإيمان</button><button class="opt" data-v="2">القرابة فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1f-2"><div class="q">من صور إكرام الضيف:</div><div class="opts"><button class="opt" data-v="0">تركه يقف على الباب</button><button class="opt" data-v="1">الحديث في أمور تضايقه</button><button class="opt" data-v="2">استقباله بالوجه البشوش وتقديم الطعام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1f-3"><div class="q">من أكثر الناس خُلقًا في إكرام الضيف:</div><div class="opts"><button class="opt" data-v="0">الأنبياء والصالحون</button><button class="opt" data-v="1">الأغنياء</button><button class="opt" data-v="2">التجار</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1f-4"><div class="q">كان سيدنا إبراهيم عليه السلام ___.</div><div class="opts"><button class="opt" data-v="0">يطلب من الضيف أن يطلب أولًا</button><button class="opt" data-v="1">مثالًا في الكرم والجود</button><button class="opt" data-v="2">يقدّم الطعام فقط للغني</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1f-5"><div class="q">إكرام الضيف يعني الحرص على بقائه أطول مدة.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="unitbar">الوحدة الثانية: الأخوة في الدين<small>العقيدة · القرآن والتفسير · التجويد · العبادات · السيرة · القيم</small></div>
+<div class="card" id="u2a">
+<h2>🕊️ الوحدة الثانية · العقيدة: وظيفة الرسل</h2>
+<div class="sub">ليه ربنا أرسل الرسل؟ وإيه الأمانة اللي شايلينها؟</div>
+<ul class="pts"><li>الإيمان بالرسل هو الركن الرابع من أركان الإيمان بعد الإيمان بالله وملائكته وكتبه.</li><li>أرسل الله الرسل لهداية الناس ودعوتهم إلى عبادة الله وحده، ليكونوا نورًا يهدي الناس إلى الخير، ويبيّنوا لهم طريق الحق، ويحذّروهم من طريق الباطل.</li><li>وظيفة الرسل كمان: يعرّفوا الناس بدينهم ويعلموهم كيف يعبدون الله.</li><li>الرسل أُمناء على الوحي: يبلّغون كلام الله بصدق ووضوح، ولا يكتمون منه حرفًا.</li><li>الرسل بشر، لكن الله اختارهم واصطفاهم، وأيّدهم بالمعجزات دليلًا على صدق رسالتهم.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> وظيفة · هداية · أمناء · الوحي · الباطل · اصطفى</div>
+<div class="ex">قال تعالى: ﴿رُسُلًا مُبَشِّرِينَ وَمُنْذِرِينَ﴾</div>
+<div class="qz" data-answer="0" data-star="u2a-1"><div class="q">الإيمان بالرسل هو الركن ___ من أركان الإيمان.</div><div class="opts"><button class="opt" data-v="0">الرابع</button><button class="opt" data-v="1">الثاني</button><button class="opt" data-v="2">السادس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2a-2"><div class="q">من وظائف الرسل:</div><div class="opts"><button class="opt" data-v="0">جمع المال</button><button class="opt" data-v="1">هداية الناس إلى عبادة الله وحده</button><button class="opt" data-v="2">بناء المدن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2a-3"><div class="q">الرسل أُمناء على ___.</div><div class="opts"><button class="opt" data-v="0">الأموال</button><button class="opt" data-v="1">الأسواق</button><button class="opt" data-v="2">الوحي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2a-4"><div class="q">الرسل يبلّغون كلام الله بصدق ولا يكتمون منه ___.</div><div class="opts"><button class="opt" data-v="0">حرفًا</button><button class="opt" data-v="1">كلمة واحدة فقط</button><button class="opt" data-v="2">آية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2a-5"><div class="q">هل الرسل بشر؟</div><div class="opts"><button class="opt" data-v="0">لا، هم ملائكة</button><button class="opt" data-v="1">نعم، لكن الله اصطفاهم</button><button class="opt" data-v="2">لا، هم نور</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2b">
+<h2>📖 الوحدة الثانية · القرآن: سورة التكوير</h2>
+<div class="sub">سورة مكية، تسع وعشرون آية، وفيها مشهد تكوير الشمس.</div>
+<ul class="pts"><li>سورة التكوير سورة مكية، عدد آياتها تسع وعشرون آية.</li><li>تبدأ بأهوال يوم القيامة: ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾ أي لُفّت وذهب ضوؤها، ﴿وَإِذَا النُّجُومُ انْكَدَرَتْ﴾ أي تساقطت.</li><li>وفيها ﴿وَإِذَا الْجَحِيمُ سُعِّرَتْ﴾ و﴿وَإِذَا الْجَنَّةُ أُزْلِفَتْ﴾، فتعرف كل نفس ما قدّمت.</li><li>السورة تقسم بالنجوم والليل والصبح على أن القرآن قول رسول كريم، وأنه ذكر للعالمين.</li><li>فيها ﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ﴾: الاستقامة اختيار، والعبد يحتاج توفيق الله.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> كُوِّرت · انكدرت · سُعِّرت · أُزلفت · يستقيم · ذكر للعالمين</div>
+<div class="ex">﴿إِذَا الشَّمْسُ كُوِّرَتْ ۝ وَإِذَا النُّجُومُ انْكَدَرَتْ﴾</div>
+<div class="qz" data-answer="0" data-star="u2b-1"><div class="q">سورة التكوير سورة ___.</div><div class="opts"><button class="opt" data-v="0">مكية</button><button class="opt" data-v="1">مدنية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2b-2"><div class="q">عدد آيات سورة التكوير:</div><div class="opts"><button class="opt" data-v="0">تسع وعشرون آية</button><button class="opt" data-v="1">تسع عشرة آية</button><button class="opt" data-v="2">عشرون آية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2b-3"><div class="q">معنى ﴿كُوِّرَتْ﴾ في ﴿إِذَا الشَّمْسُ كُوِّرَتْ﴾:</div><div class="opts"><button class="opt" data-v="0">أشرقت</button><button class="opt" data-v="1">لُفّت وذهب ضوؤها</button><button class="opt" data-v="2">غربت فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2b-4"><div class="q">﴿وَإِذَا النُّجُومُ انْكَدَرَتْ﴾ أي ___.</div><div class="opts"><button class="opt" data-v="0">لمعت</button><button class="opt" data-v="1">زادت</button><button class="opt" data-v="2">تساقطت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2b-5"><div class="q">السورة تصف القرآن بأنه ___.</div><div class="opts"><button class="opt" data-v="0">ذكر للعالمين</button><button class="opt" data-v="1">شعر</button><button class="opt" data-v="2">حكاية</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2c">
+<h2>🔤 الوحدة الثانية · التجويد: الإظهار الحلقي</h2>
+<div class="sub">أحكام النون الساكنة والتنوين: الإظهار الحلقي وحروفه الستة.</div>
+<ul class="pts"><li>النون الساكنة: حرف أصلي من الحروف الهجائية، يأتي في الكلمة ساكنًا خاليًا من الحركات الثلاث، مثل: أَمَنْ · مِنْ.</li><li>التنوين: صوت نون ساكنة يقع آخر الاسم، وعلامته (ــً ــٍ ــٌ)، مثل: خَيْمَةٌ · نَارًا.</li><li>للنون الساكنة والتنوين أحكام عند التلاوة هي: الإظهار الحلقي · الإدغام · الإقلاب · الإخفاء.</li><li>الإظهار: هو الإيضاح والبيان. إذا وقع حرف من حروف الإظهار الحلقي الستة بعد النون الساكنة في كلمة أو كلمتين أو بعد التنوين، وجب إظهارها وإلحاقها من مخرجها بدون غُنّة.</li><li>حروف الإظهار الحلقي: الهمزة (ء) · الهاء (هـ) · العين (ع) · الحاء (ح) · الغين (غ) · الخاء (خ).</li><li>أمثلة: مَنْ آمَنَ (ء) · إِنَّهُ (هـ) · يَنْعَلِي (ع) · يَنْحَرُونَ (ح) · يَبْغَوْا خَيْرًا (غ) · يَبْغُونَ خَيْرًا (خ).</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> النون الساكنة · التنوين · الإظهار · الحلقي · الغُنّة · المخرج</div>
+<div class="ex">مَنْ آمَنَ · إِنَّهُ · يَنْحَرُونَ · خَيْمَةٌ</div>
+<div class="qz" data-answer="1" data-star="u2c-1"><div class="q">حروف الإظهار الحلقي عددها:</div><div class="opts"><button class="opt" data-v="0">أربعة</button><button class="opt" data-v="1">ستة</button><button class="opt" data-v="2">عشرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2c-2"><div class="q">من حروف الإظهار الحلقي:</div><div class="opts"><button class="opt" data-v="0">التاء والدال</button><button class="opt" data-v="1">اللام والراء</button><button class="opt" data-v="2">الهمزة والهاء والعين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2c-3"><div class="q">الإظهار معناه ___.</div><div class="opts"><button class="opt" data-v="0">الإيضاح والبيان</button><button class="opt" data-v="1">إدخال النون في الحرف</button><button class="opt" data-v="2">قلب النون ميمًا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2c-4"><div class="q">في «مَنْ آمَنَ» نُظهر النون لأن بعدها ___.</div><div class="opts"><button class="opt" data-v="0">باء</button><button class="opt" data-v="1">همزة من حروف الحلق</button><button class="opt" data-v="2">لام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2c-5"><div class="q">التنوين علامته:</div><div class="opts"><button class="opt" data-v="0">الفتحة فقط</button><button class="opt" data-v="1">الكسرة فقط</button><button class="opt" data-v="2">ــً ــٍ ــٌ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2c-6"><div class="q">أحكام النون الساكنة والتنوين أربعة.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2d">
+<h2>💰 الوحدة الثانية · العبادات: شروط الزكاة</h2>
+<div class="sub">إيه الشروط اللي لازم تتوفر عشان الزكاة تجب على المسلم.</div>
+<ul class="pts"><li>الزكاة فريضة عظيمة في الإسلام مثل الصلاة والصيام، وهي عبادة مالية يؤديها المسلم من ماله إيمانًا بالله وطاعةً لربه ورغبةً في ثوابه.</li><li>قال تعالى: ﴿وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ﴾ (البقرة: 43).</li><li>الشرط الأول: الإسلام؛ فالزكاة فريضة في أموال المسلمين فقط، ولا تُفرض على أموال غيرهم.</li><li>الشرط الثاني: الملك التام للمال، يعني المال يكون ملكه بتمامه.</li><li>الزكاة ساعدت على التوازن بين الغني والفقير، وبتقوّي التكافل بين الناس.</li><li>الأموال اللي بتزكى: النقود (ذهب وفضة وأوراق نقدية)، وعروض التجارة، والزروع والثمار، والأنعام (الإبل والبقر والغنم) إذا كملت شروطها.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> شروط · الملك التام · الأنعام · عروض التجارة · التكافل · تُفرض</div>
+<div class="ex">قال تعالى: ﴿وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ﴾ (البقرة: 43)</div>
+<div class="qz" data-answer="1" data-star="u2d-1"><div class="q">الشرط الأول لوجوب الزكاة هو ___.</div><div class="opts"><button class="opt" data-v="0">السن</button><button class="opt" data-v="1">الإسلام</button><button class="opt" data-v="2">السفر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2d-2"><div class="q">الشرط الثاني لوجوب الزكاة هو ___.</div><div class="opts"><button class="opt" data-v="0">أن يكون المال كبيرًا جدًا</button><button class="opt" data-v="1">أن يكون في المدينة</button><button class="opt" data-v="2">الملك التام للمال</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2d-3"><div class="q">الزكاة فريضة في أموال المسلمين فقط.</div><div class="opts"><button class="opt" data-v="0">خطأ</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2d-4"><div class="q">من الأموال التي تزكى:</div><div class="opts"><button class="opt" data-v="0">البيت الذي نسكن فيه</button><button class="opt" data-v="1">الأنعام والزروع وعروض التجارة</button><button class="opt" data-v="2">الملابس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2d-5"><div class="q">الزكاة عبادة ___.</div><div class="opts"><button class="opt" data-v="0">بدنية فقط</button><button class="opt" data-v="1">قولية فقط</button><button class="opt" data-v="2">مالية</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2e">
+<h2>🤝 الوحدة الثانية · السيرة: المواخاة بين المهاجرين والأنصار</h2>
+<div class="sub">أول حلّ عملي لمشكلة الغربة بعد الهجرة، وواحد من العشرة المبشرين بالجنة.</div>
+<ul class="pts"><li>بعد هجرة النبي ﷺ وأصحابه من مكة إلى المدينة، واجه المهاجرون صعوبات كبيرة بسبب ابتعادهم عن وطنهم؛ تركوا ديارهم وممتلكاتهم اللي كانوا يعتمدون عليها في معيشتهم.</li><li>سعى النبي ﷺ لتخفيف مشاعر الغربة، فكان الحل في «المؤاخاة»: آخى بين المهاجرين والأنصار، فلكل مهاجر أخٌ من الأنصار.</li><li>كانوا يتقاسمان الطعام والمال، ويتعاونان في شؤون الحياة؛ فالمؤاخاة نموذج رائع لقيمة الأخوة في الإسلام، ليشعر الجميع بالمحبة والانتماء.</li><li>قال تعالى: ﴿إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ﴾ (الحجرات: 10)، وقال النبي ﷺ: «المسلم أخو المسلم، لا يظلمه ولا يخذله» (متفق عليه).</li><li>عبد الرحمن بن عوف رضي الله عنه صحابي جليل من العشرة المبشرين بالجنة، جمع بين النجاح في الدنيا والعمل للآخرة.</li><li>كان تاجرًا اشتهر بصدقه وأمانته وحسن خُلقه، ولما آخى النبي ﷺ بينه وبين سعد بن الربيع وعرض عليه سعد أن يقاسمه ماله، قال عبد الرحمن: بارك الله لك في مالك، دلّوني على السوق.</li><li>كان اسمه يوم مولده عبد عمرو، فسمّاه النبي ﷺ عبد الرحمن، وكان من أوائل المسلمين.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> المؤاخاة · المهاجرين · الأنصار · الغربة · المبشرين بالجنة · أمانة</div>
+<div class="ex">«المسلم أخو المسلم، لا يظلمه ولا يخذله» (متفق عليه)</div>
+<div class="qz" data-answer="0" data-star="u2e-1"><div class="q">المؤاخاة كانت بين ___.</div><div class="opts"><button class="opt" data-v="0">المهاجرين والأنصار</button><button class="opt" data-v="1">المسلمين وأهل مكة</button><button class="opt" data-v="2">التجار والفلاحين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2e-2"><div class="q">الحل اللي اختاره النبي ﷺ لمشكلة غربة المهاجرين هو ___.</div><div class="opts"><button class="opt" data-v="0">بناء سوق</button><button class="opt" data-v="1">المؤاخاة</button><button class="opt" data-v="2">تقسيم المدينة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2e-3"><div class="q">قال تعالى: ﴿إِنَّمَا الْمُؤْمِنُونَ ___﴾.</div><div class="opts"><button class="opt" data-v="0">أصحاب</button><button class="opt" data-v="1">جيران</button><button class="opt" data-v="2">إخوة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2e-4"><div class="q">عبد الرحمن بن عوف من ___.</div><div class="opts"><button class="opt" data-v="0">العشرة المبشرين بالجنة</button><button class="opt" data-v="1">الأنصار</button><button class="opt" data-v="2">أهل الكتاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2e-5"><div class="q">عبد الرحمن بن عوف كان مشهورًا بـ ___.</div><div class="opts"><button class="opt" data-v="0">الشعر</button><button class="opt" data-v="1">الصدق والأمانة</button><button class="opt" data-v="2">الطب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2e-6"><div class="q">المسلم أخو المسلم لا يظلمه ولا يخذله.</div><div class="opts"><button class="opt" data-v="0">خطأ</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2f">
+<h2>💪 الوحدة الثانية · القيم: الاعتماد على النفس</h2>
+<div class="sub">قيمة أساسية في الإسلام، وسرّ النجاح والتقدّم.</div>
+<ul class="pts"><li>الاعتماد على النفس مبدأ أساسي في الإسلام، وهو سرّ النجاح والتفوّق وطريق التقدّم في الحياة.</li><li>القادر اللي يعتمد على غيره يعيش في ضعف وعجز، بينما اللي يثق بقدراته ويسعى لتحقيق أهدافه بجد واجتهاد ينفع نفسه ويحقق النجاح.</li><li>قال تعالى: ﴿وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى﴾ (النجم: 39)، وقال: ﴿إِنَّا لَا نُضِيعُ أَجْرَ مَنْ أَحْسَنَ عَمَلًا﴾ (الكهف: 30).</li><li>القاعدة: النجاح يعتمد على العمل الجاد، وأنه لا يُعطى دون تعب، بل يُكتسب بالإرادة والجهد.</li><li>من صورها في حياة النبي ﷺ وأصحابه: العمل بجد، والكسب من الحلال، وعدم الاتكال على الآخرين.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> الاعتماد على النفس · عجز · سعى · أجر · إرادة · اجتهاد</div>
+<div class="ex">﴿وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى﴾ (النجم: 39)</div>
+<div class="qz" data-answer="0" data-star="u2f-1"><div class="q">الاعتماد على النفس سرّ ___.</div><div class="opts"><button class="opt" data-v="0">النجاح والتقدّم</button><button class="opt" data-v="1">الراحة</button><button class="opt" data-v="2">الغنى السريع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2f-2"><div class="q">الذي يعتمد على غيره دائمًا يعيش في ___.</div><div class="opts"><button class="opt" data-v="0">قوة</button><button class="opt" data-v="1">ضعف وعجز</button><button class="opt" data-v="2">سعادة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2f-3"><div class="q">﴿وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى﴾ من سورة ___.</div><div class="opts"><button class="opt" data-v="0">البقرة</button><button class="opt" data-v="1">الإسراء</button><button class="opt" data-v="2">النجم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2f-4"><div class="q">النجاح يُكتسب بـ ___.</div><div class="opts"><button class="opt" data-v="0">الإرادة والجهد</button><button class="opt" data-v="1">الحظ فقط</button><button class="opt" data-v="2">طلب المساعدة دائمًا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2f-5"><div class="q">الاعتماد على النفس قيمة إسلامية.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="unitbar">الوحدة الثالثة: الدين وقبول الآخر<small>العقيدة · القرآن والتفسير · التجويد · العبادات · السيرة · القيم</small></div>
+<div class="card" id="u3a">
+<h2>🕊️ الوحدة الثالثة · العقيدة: بين النبوة والرسالة</h2>
+<div class="sub">إيه الفرق بين النبي والرسول؟ ومين خاتم النبيين؟</div>
+<ul class="pts"><li>النبوة والرسالة مقام عظيم لا يناله الإنسان بالاجتهاد أو السعي، بل هما هبة من الله يختار بها من يشاء من عباده ليحملوا الأمانة الكبيرة، ويكونوا قدوة للناس ومصدرًا للهداية.</li><li>الرسول: هو إنسان أوحى الله إليه بشريعة جديدة، وأمره بتبليغها، وأنزل عليه كتابًا سماويًا؛ فهو نبي ورسول في نفس الوقت، لأن كل رسول نبي.</li><li>من الرسل: سيدنا إبراهيم، وموسى، وعيسى عليهم السلام.</li><li>النبي: هو من أوحى الله إليه بشريعة، لكن لم يؤمر بالتبليغ؛ فالنبي يذكّر الناس بدينهم، ومنهم: آدم، وإدريس، وإسحاق، ويعقوب.</li><li>ختم الله النبوة والرسالة برسول واحد هو سيدنا محمد ﷺ، قال تعالى: ﴿مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ وَلَكِنْ رَسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ﴾ (الأحزاب: 40).</li><li>اكتمل الدين برسالة النبي محمد ﷺ، وهي باقية نورًا وهداية إلى يوم القيامة.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> النبوة · الرسالة · شريعة · خاتم النبيين · يبلّغ · هبة</div>
+<div class="ex">كل رسول نبي، وليس كل نبي رسولًا.</div>
+<div class="qz" data-answer="2" data-star="u3a-1"><div class="q">الرسول هو من أوحى الله إليه بشريعة جديدة و___.</div><div class="opts"><button class="opt" data-v="0">أمره بكتمها</button><button class="opt" data-v="1">لم يؤمر بشيء</button><button class="opt" data-v="2">أمره بتبليغها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3a-2"><div class="q">كل رسول نبي، وليس كل نبي رسولًا.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3a-3"><div class="q">من الأنبياء الذين لم يؤمروا بالتبليغ:</div><div class="opts"><button class="opt" data-v="0">موسى وعيسى</button><button class="opt" data-v="1">آدم وإدريس ويعقوب</button><button class="opt" data-v="2">محمد ﷺ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3a-4"><div class="q">خاتم النبيين هو ___.</div><div class="opts"><button class="opt" data-v="0">عيسى عليه السلام</button><button class="opt" data-v="1">إبراهيم عليه السلام</button><button class="opt" data-v="2">محمد ﷺ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3a-5"><div class="q">النبوة والرسالة تكون بـ ___.</div><div class="opts"><button class="opt" data-v="0">اختيار الله وهبته</button><button class="opt" data-v="1">الاجتهاد والمال</button><button class="opt" data-v="2">القرابة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3b">
+<h2>📖 الوحدة الثالثة · القرآن: سورة عبس</h2>
+<div class="sub">عتاب ربنا لنبيه ﷺ في موقف عبد الله بن أم مكتوم.</div>
+<ul class="pts"><li>سورة عبس من السور المكية.</li><li>تصوّر حرص النبي ﷺ الشديد على دعوة كبار قريش للإسلام؛ طمعًا في إيمانهم ليهتدي بهم قومهم.</li><li>في أحد الأيام كان النبي ﷺ يعرض الإسلام على كبار قريش ويحاول هدايتهم، ولكنهم أعرضوا عنه وكذّبوه.</li><li>وفي تلك اللحظة جاء الصحابي الجليل عبد الله بن أم مكتوم رضي الله عنه — وكان كفيفًا — راغبًا في السماع للعلم، فأعرض النبي ﷺ عنه واهتم بكبار القوم.</li><li>فعاتب الله تعالى نبيه ﷺ عتابًا رفيقًا، وافتُتحت سورة عبس بذكر هذا الموقف.</li><li>الدرس: الفقير والغني، والكفيف والبصير، كلهم سواء في حق التعلّم والسماع، والاهتمام يكون بالتقوى لا بالمكانة.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> عبس · تولّى · الأعمى · كفيف · عتاب · يزّكّى</div>
+<div class="ex">﴿عَبَسَ وَتَوَلَّى ۝ أَنْ جَاءَهُ الْأَعْمَى﴾</div>
+<div class="qz" data-answer="0" data-star="u3b-1"><div class="q">سورة عبس من السور ___.</div><div class="opts"><button class="opt" data-v="0">المكية</button><button class="opt" data-v="1">المدنية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3b-2"><div class="q">الصحابي الذي جاء راغبًا في السماع للعلم كان ___.</div><div class="opts"><button class="opt" data-v="0">عثمان بن عفان</button><button class="opt" data-v="1">أبو أيوب</button><button class="opt" data-v="2">عبد الله بن أم مكتوم</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3b-3"><div class="q">كان عبد الله بن أم مكتوم ___.</div><div class="opts"><button class="opt" data-v="0">كفيفًا</button><button class="opt" data-v="1">أعرج</button><button class="opt" data-v="2">صغيرًا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3b-4"><div class="q">عتاب الله لنبيه ﷺ في السورة كان ___.</div><div class="opts"><button class="opt" data-v="0">قاسيًا</button><button class="opt" data-v="1">رفيقًا</button><button class="opt" data-v="2">غير موجود</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3b-5"><div class="q">الدرس المستفاد من السورة:</div><div class="opts"><button class="opt" data-v="0">الاهتمام بالأغنياء فقط</button><button class="opt" data-v="1">ترك الفقراء</button><button class="opt" data-v="2">الجميع سواء في حق التعلم، والاهتمام بالتقوى</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3c">
+<h2>🔤 الوحدة الثالثة · مراجعة: أحكام لام (أل) والإظهار الحلقي</h2>
+<div class="sub">مراجعة سريعة للقواعد اللي اتعلّمناها في التجويد.</div>
+<ul class="pts"><li>اللام القمرية: يقع بعدها أحد الحروف (أ ب ج ح خ ع غ ف ق ك م هـ) المجموعة في «ابغِ حجك وخف عقيمه»، وتُسمّى حروف الإظهار، يعني ننطق اللام ساكنة واضحة. مثال: الْأَكْرَمُ · الْحَمْدُ.</li><li>اللام الشمسية: يقع بعدها حرف من (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) المجموعة في «طب ثم صل رحما تفضل ذا نعم · دع سوء ظن زر شريفًا للكرم»، وتُسمّى حروف الإدغام، يعني اللام تدخل في الحرف اللي بعدها. مثال: التَّوَّابُ · الرَّحْمَنُ.</li><li>الإظهار: هو الإيضاح والبيان؛ إذا وقع حرف من حروف الإظهار الحلقي الستة بعد النون الساكنة أو التنوين، وجب إظهارها من مخرجها بدون غُنّة.</li><li>حروف الإظهار الحلقي: الهمزة · الهاء · العين · الحاء · الغين · الخاء.</li><li>أمثلة على الإظهار: إِنَّهُ · مَنْ آمَنَ · قَوْلًا · يُوَلُّونَهُ الْأَدْبَارَ · فَأَجْمِعُوا · تَجْزُونَ.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> القمرية · الشمسية · الإظهار · الإدغام · الغُنّة</div>
+<div class="ex">قمرية: الْقُرْآنُ &nbsp;|&nbsp; شمسية: الشَّمْسُ &nbsp;|&nbsp; إظهار: مَنْ آمَنَ</div>
+<div class="qz" data-answer="1" data-star="u3c-1"><div class="q">في «الْقُرْآنُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">شمسية</button><button class="opt" data-v="1">قمرية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3c-2"><div class="q">في «الشَّمْسُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">شمسية</button><button class="opt" data-v="1">قمرية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3c-3"><div class="q">حروف الإظهار الحلقي عددها:</div><div class="opts"><button class="opt" data-v="0">أربعة عشر</button><button class="opt" data-v="1">عشرة</button><button class="opt" data-v="2">ستة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3c-4"><div class="q">من حروف اللام الشمسية:</div><div class="opts"><button class="opt" data-v="0">الشين والراء</button><button class="opt" data-v="1">الحاء والخاء</button><button class="opt" data-v="2">الهمزة والهاء</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3c-5"><div class="q">الإظهار يكون بدون ___.</div><div class="opts"><button class="opt" data-v="0">حركة</button><button class="opt" data-v="1">غُنّة</button><button class="opt" data-v="2">سكتة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3d">
+<h2>💰 الوحدة الثالثة · العبادات: أنواع الزكاة</h2>
+<div class="sub">حكمة الزكاة، والأموال اللي بتزكى، ومين مش بتجب عليه.</div>
+<ul class="pts"><li>حكمة إخراج الزكاة: طُهرة للمال وزيادة في البركة، وتطهير للنفس من البخل، وتخفيف للمحتاجين، وتحقيق العدالة بين الناس، وتقوية التعاون والتكافل في المجتمع.</li><li>أنواع الأموال التي تُخرج منها الزكاة: النقود بكل أنواعها (ذهب وفضة وأوراق نقدية)، وعروض التجارة (البضائع اللي بتتباع وتُشترى)، والزروع والثمار حين تُحصد، والأنعام (الإبل والبقر والغنم) إذا كملت شروطها.</li><li>الأنعام هي الإبل والبقر والغنم اللي بتُستخدم في حياتنا، وليست الحيوانات اللي بنربيها للزينة.</li><li>ومَن لا تجب عليه الزكاة: الذي لا يملك مالًا يبلغ النصاب، أو الذي عليه دَين يستغرق ماله.</li><li>قال ﷺ: «ما نقصت صدقة من مال»، فالزكاة تزيد المال بركة.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> حكمة · عروض التجارة · الأنعام · النصاب · دَين · بركة</div>
+<div class="ex">الزكاة طُهرة للمال، وبركة في الرزق، وتكافل بين الناس.</div>
+<div class="qz" data-answer="2" data-star="u3d-1"><div class="q">من حكمة الزكاة ___.</div><div class="opts"><button class="opt" data-v="0">زيادة البخل</button><button class="opt" data-v="1">جمع المال</button><button class="opt" data-v="2">تطهير المال والنفس وتخفيف المحتاجين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3d-2"><div class="q">عروض التجارة هي ___.</div><div class="opts"><button class="opt" data-v="0">البضائع التي تُشترى وتُباع</button><button class="opt" data-v="1">البيوت</button><button class="opt" data-v="2">الملابس الشخصية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3d-3"><div class="q">الأنعام هي ___.</div><div class="opts"><button class="opt" data-v="0">الطيور</button><button class="opt" data-v="1">الإبل والبقر والغنم</button><button class="opt" data-v="2">الأسماك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3d-4"><div class="q">من لا تجب عليه الزكاة:</div><div class="opts"><button class="opt" data-v="0">كل تاجر</button><button class="opt" data-v="1">كل مسلم</button><button class="opt" data-v="2">من لا يملك مالًا يبلغ النصاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3d-5"><div class="q">الزكاة تزيد المال ___.</div><div class="opts"><button class="opt" data-v="0">بركة</button><button class="opt" data-v="1">نقصانًا</button><button class="opt" data-v="2">لا تأثير لها</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3e">
+<h2>📜 الوحدة الثالثة · السيرة: وثيقة المدينة</h2>
+<div class="sub">أول دستور مكتوب في الإسلام، وأسس الدولة الإسلامية.</div>
+<ul class="pts"><li>بعد هجرة النبي ﷺ إلى المدينة، كانت المدينة مجتمعًا متنوعًا يجمع بين المسلمين من المهاجرين والأنصار، وإلى جانبهم اليهود.</li><li>أراد النبي ﷺ بحكمته وعدالته أن ينظّم هذا المجتمع على أسس تقوم على تقسيم الحقوق والواجبات، فوضع نظامًا شاملًا ينظّم العلاقات بين مختلف سكان المدينة؛ لضمان الاستقرار والعدل للجميع.</li><li>كُتب هذا النظام في صحيفة عُرفت بـ«وثيقة المدينة»، التي تُعد أول دستور مكتوب في الإسلام.</li><li>أهم بنودها: أن يعيش الجميع في سلام، وأن يدافعوا عن المدينة متعاونين، وأن المسلمين أمة واحدة متعاونة متضامنة، وأن يحتفظ اليهود بحريتهم في العقيدة وممارسة عباداتهم، وأن العدل يشمل الجميع.</li><li>تعلّمنا من وثيقة المدينة: التسامح والسلام مع الآخرين، والعدل والمساواة، والتعاون والتكافل، واحترام العقيدة.</li><li>كانت وثيقة المدينة مثالًا رائدًا على العدل والرحمة، وما زال تعليمها يقدّم نموذجًا لكيفية بناء مجتمعات قائمة على الأخوة والتعاون والاحترام المتبادل.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> وثيقة · دستور · صحيفة · بنود · متضامنة · التسامح</div>
+<div class="ex">وثيقة المدينة = أول دستور مكتوب في الإسلام، نظّم الحقوق والواجبات بين كل سكان المدينة.</div>
+<div class="qz" data-answer="1" data-star="u3e-1"><div class="q">وثيقة المدينة تُعد ___.</div><div class="opts"><button class="opt" data-v="0">أول كتاب في التجويد</button><button class="opt" data-v="1">أول دستور مكتوب في الإسلام</button><button class="opt" data-v="2">أول مسجد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3e-2"><div class="q">الوثيقة نظّمت العلاقات بين ___.</div><div class="opts"><button class="opt" data-v="0">المسلمين فقط</button><button class="opt" data-v="1">التجار فقط</button><button class="opt" data-v="2">كل سكان المدينة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3e-3"><div class="q">من بنود الوثيقة:</div><div class="opts"><button class="opt" data-v="0">أن يعيش الجميع في سلام ويدافعوا عن المدينة</button><button class="opt" data-v="1">إخراج اليهود من المدينة</button><button class="opt" data-v="2">منع التجارة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3e-4"><div class="q">من القيم المستفادة من الوثيقة:</div><div class="opts"><button class="opt" data-v="0">الظلم</button><button class="opt" data-v="1">العدل والمساواة والتسامح</button><button class="opt" data-v="2">التحيّز</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3e-5"><div class="q">الوثيقة احتفظت لليهود بحريتهم في العقيدة.</div><div class="opts"><button class="opt" data-v="0">خطأ</button><button class="opt" data-v="1">صح</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3f">
+<h2>🌟 الوحدة الثالثة · الشخصيات: عثمان بن عفان</h2>
+<div class="sub">الصحابي الكريم، وجامع القرآن، وأخلاقه العالية.</div>
+<ul class="pts"><li>وُلد عثمان بن عفان رضي الله عنه في مكة المكرمة، في أسرة كريمة، ونشأ على الأخلاق الرفيعة.</li><li>اشتهر قبل الإسلام بحسن الخلق وأمانته؛ فقد كان يُعرف بحسنه الشديد، وكان محبوبًا بين الناس.</li><li>كان عثمان من أوائل الذين دخلوا الإسلام، فقد أسلم على يد أبي بكر الصديق رضي الله عنه، وذهب معه إلى النبي ﷺ فأسلم.</li><li>تزوّج رقية بنت رسول الله ﷺ، وهاجر معها إلى الحبشة، فرارًا بدينه من أذى قريش، ثم هاجر إلى المدينة.</li><li>ساهم في تأسيس المجتمع الإسلامي، وشهد جميع الغزوات مع النبي ﷺ.</li><li>اشتُهر بكرمه الشديد؛ فمن مواقفه أنه جهّز جيش العسرة (غزوة تبوك) بماله، وقال النبي ﷺ: «ما ضرّ عثمان ما عمل بعد اليوم».</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> أسلم · رقية · الحبشة · جيش العسرة · غزوة تبوك · السخاء</div>
+<div class="ex">قال النبي ﷺ في عثمان رضي الله عنه: «ما ضرّ عثمان ما عمل بعد اليوم».</div>
+<div class="qz" data-answer="0" data-star="u3f-1"><div class="q">أسلم عثمان بن عفان على يد ___.</div><div class="opts"><button class="opt" data-v="0">أبي بكر الصديق</button><button class="opt" data-v="1">عمر بن الخطاب</button><button class="opt" data-v="2">علي بن أبي طالب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3f-2"><div class="q">تزوّج عثمان بن عفان ___.</div><div class="opts"><button class="opt" data-v="0">فاطمة بنت رسول الله ﷺ</button><button class="opt" data-v="1">رقية بنت رسول الله ﷺ</button><button class="opt" data-v="2">عائشة رضي الله عنها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3f-3"><div class="q">هاجر عثمان إلى الحبشة ___.</div><div class="opts"><button class="opt" data-v="0">للتجارة</button><button class="opt" data-v="1">للعلاج</button><button class="opt" data-v="2">فرارًا بدينه من أذى قريش</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3f-4"><div class="q">جهّز عثمان جيش العسرة بـ ___.</div><div class="opts"><button class="opt" data-v="0">ماله</button><button class="opt" data-v="1">سيفه فقط</button><button class="opt" data-v="2">لم يشارك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3f-5"><div class="q">شهد عثمان بن عفان جميع الغزوات مع النبي ﷺ.</div><div class="opts"><button class="opt" data-v="0">صح</button><button class="opt" data-v="1">خطأ</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u3g">
+<h2>🤲 الوحدة الثالثة · القيم: السخاء</h2>
+<div class="sub">العطاء من غير انتظار مقابل، ودليل طهارة القلب.</div>
+<ul class="pts"><li>السخاء هو العطاء دون مَنٍّ أو انتظار مكافأة، وهو دليل واضح على طهارة القلب من البخل.</li><li>والمُنفقون يُنفقون ابتغاء الله، فهو يُعطي لأنه يثق أن الرزق بيد الله وحده، قال تعالى: ﴿وَمَا أَنْفَقْتُمْ مِنْ شَيْءٍ فَهُوَ يُخْلِفُهُ وَهُوَ خَيْرُ الرَّازِقِينَ﴾ (سبأ: 39).</li><li>الإحساس بالمحتاج يولّد في القلب شعورًا بالمسؤولية، وإحساسًا بالحيوية تجاه الآخرين، مما يدفعهم للعطاء.</li><li>العطاء يكون دون خوف أو تردد، طمعًا في رضا الله ورجاءً لبركته، وقال النبي ﷺ: «والصدقة برهان» (رواه مسلم).</li><li>السخاء مش بس فلوس: ابتسامة، ومساعدة، ووقت بتديه لغيرك.</li></ul>
+<div class="words"><b>كلمات ومعاني:</b> السخاء · مَنٍّ · يُخلفه · يُنفقون · برهان · الرازقين</div>
+<div class="ex">﴿وَمَا أَنْفَقْتُمْ مِنْ شَيْءٍ فَهُوَ يُخْلِفُهُ وَهُوَ خَيْرُ الرَّازِقِينَ﴾ (سبأ: 39)</div>
+<div class="qz" data-answer="2" data-star="u3g-1"><div class="q">السخاء هو العطاء دون ___.</div><div class="opts"><button class="opt" data-v="0">نية</button><button class="opt" data-v="1">حساب</button><button class="opt" data-v="2">مَنٍّ أو انتظار مكافأة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3g-2"><div class="q">السخاء دليل على ___.</div><div class="opts"><button class="opt" data-v="0">طهارة القلب من البخل</button><button class="opt" data-v="1">كثرة المال</button><button class="opt" data-v="2">القرابة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u3g-3"><div class="q">قال تعالى: ﴿وَمَا أَنْفَقْتُمْ مِنْ شَيْءٍ فَهُوَ ___﴾.</div><div class="opts"><button class="opt" data-v="0">يُضَاعِفُهُ فقط</button><button class="opt" data-v="1">يُخْلِفُهُ</button><button class="opt" data-v="2">ينقص</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u3g-4"><div class="q">قال ﷺ: «والصدقة ___».</div><div class="opts"><button class="opt" data-v="0">دَين</button><button class="opt" data-v="1">تجارة</button><button class="opt" data-v="2">برهان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u3g-5"><div class="q">من صور السخاء:</div><div class="opts"><button class="opt" data-v="0">مساعدة الآخرين ولو بابتسامة</button><button class="opt" data-v="1">إعطاء المال فقط</button><button class="opt" data-v="2">الحديث عن الكرم فقط</button></div><div class="fb"></div></div>
+</div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الثلاث: العقيدة، القرآن، التجويد، العبادات، السيرة، والقيم. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="1" data-star="isl4a-1"><div class="q">الإيمان بالرسل هو الركن ___ من أركان الإيمان.</div><div class="opts"><button class="opt" data-v="0">الأول</button><button class="opt" data-v="1">الرابع</button><button class="opt" data-v="2">الثالث</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-2"><div class="q">الرسل أُمناء على ___.</div><div class="opts"><button class="opt" data-v="0">الأموال</button><button class="opt" data-v="1">الأسواق</button><button class="opt" data-v="2">الوحي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-3"><div class="q">خاتم الأنبياء والمرسلين هو ___.</div><div class="opts"><button class="opt" data-v="0">محمد ﷺ</button><button class="opt" data-v="1">موسى عليه السلام</button><button class="opt" data-v="2">عيسى عليه السلام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-4"><div class="q">سورة الانفطار عدد آياتها ___.</div><div class="opts"><button class="opt" data-v="0">تسع وعشرون آية</button><button class="opt" data-v="1">تسع عشرة آية</button><button class="opt" data-v="2">عشر آيات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-5"><div class="q">في «التَّوَّابُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">شمسية</button><button class="opt" data-v="1">قمرية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-6"><div class="q">في «الْحَمْدُ» اللام ___.</div><div class="opts"><button class="opt" data-v="0">شمسية</button><button class="opt" data-v="1">قمرية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-7"><div class="q">الزكاة هي الركن ___ من أركان الإسلام.</div><div class="opts"><button class="opt" data-v="0">الثاني</button><button class="opt" data-v="1">الثالث</button><button class="opt" data-v="2">الخامس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-8"><div class="q">مقدار المال الذي تُخرج عنه الزكاة يُسمّى ___.</div><div class="opts"><button class="opt" data-v="0">الصدقة</button><button class="opt" data-v="1">الوقف</button><button class="opt" data-v="2">النصاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-9"><div class="q">أول عمل قام به النبي ﷺ في المدينة هو ___.</div><div class="opts"><button class="opt" data-v="0">بناء المسجد</button><button class="opt" data-v="1">حفر بئر</button><button class="opt" data-v="2">بناء سوق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-10"><div class="q">نزل النبي ﷺ في بيت ___.</div><div class="opts"><button class="opt" data-v="0">عثمان بن عفان</button><button class="opt" data-v="1">أبي أيوب الأنصاري</button><button class="opt" data-v="2">عبد الرحمن بن عوف</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-11"><div class="q">إكرام الضيف دليل على ___.</div><div class="opts"><button class="opt" data-v="0">كثرة المال</button><button class="opt" data-v="1">القرابة</button><button class="opt" data-v="2">حسن الخلق وصدق الإيمان</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-12"><div class="q">من وظائف الرسل:</div><div class="opts"><button class="opt" data-v="0">هداية الناس إلى عبادة الله وحده</button><button class="opt" data-v="1">جمع المال</button><button class="opt" data-v="2">بناء المدن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-13"><div class="q">سورة التكوير سورة ___.</div><div class="opts"><button class="opt" data-v="0">مكية</button><button class="opt" data-v="1">مدنية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-14"><div class="q">حروف الإظهار الحلقي عددها ___.</div><div class="opts"><button class="opt" data-v="0">أربعة</button><button class="opt" data-v="1">عشرة</button><button class="opt" data-v="2">ستة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-15"><div class="q">في «مَنْ آمَنَ» نُظهر النون لأن بعدها ___.</div><div class="opts"><button class="opt" data-v="0">همزة من حروف الحلق</button><button class="opt" data-v="1">باء</button><button class="opt" data-v="2">لام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-16"><div class="q">الشرط الأول لوجوب الزكاة هو ___.</div><div class="opts"><button class="opt" data-v="0">السفر</button><button class="opt" data-v="1">الإسلام</button><button class="opt" data-v="2">السن</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-17"><div class="q">الحل الذي اختاره النبي ﷺ لمشكلة غربة المهاجرين هو ___.</div><div class="opts"><button class="opt" data-v="0">بناء سوق</button><button class="opt" data-v="1">تقسيم المدينة</button><button class="opt" data-v="2">المؤاخاة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-18"><div class="q">عبد الرحمن بن عوف من ___.</div><div class="opts"><button class="opt" data-v="0">العشرة المبشرين بالجنة</button><button class="opt" data-v="1">الأنصار</button><button class="opt" data-v="2">أهل الكتاب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-19"><div class="q">﴿وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى﴾ من سورة ___.</div><div class="opts"><button class="opt" data-v="0">البقرة</button><button class="opt" data-v="1">النجم</button><button class="opt" data-v="2">الإسراء</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-20"><div class="q">الرسول هو من أوحى الله إليه بشريعة جديدة و___.</div><div class="opts"><button class="opt" data-v="0">أمره بكتمها</button><button class="opt" data-v="1">لم يؤمر بشيء</button><button class="opt" data-v="2">أمره بتبليغها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-21"><div class="q">الصحابي الذي جاء راغبًا في السماع للعلم في سورة عبس هو ___.</div><div class="opts"><button class="opt" data-v="0">عبد الله بن أم مكتوم</button><button class="opt" data-v="1">عثمان بن عفان</button><button class="opt" data-v="2">أبو أيوب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-22"><div class="q">وثيقة المدينة تُعد ___.</div><div class="opts"><button class="opt" data-v="0">أول كتاب في التجويد</button><button class="opt" data-v="1">أول دستور مكتوب في الإسلام</button><button class="opt" data-v="2">أول مسجد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="isl4a-23"><div class="q">أسلم عثمان بن عفان على يد ___.</div><div class="opts"><button class="opt" data-v="0">عمر بن الخطاب</button><button class="opt" data-v="1">علي بن أبي طالب</button><button class="opt" data-v="2">أبي بكر الصديق</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="isl4a-24"><div class="q">السخاء هو العطاء دون ___.</div><div class="opts"><button class="opt" data-v="0">مَنٍّ أو انتظار مكافأة</button><button class="opt" data-v="1">نية</button><button class="opt" data-v="2">حساب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="isl4a-25"><div class="q">من الأموال التي تُخرج منها الزكاة:</div><div class="opts"><button class="opt" data-v="0">البيت الذي نسكن فيه</button><button class="opt" data-v="1">عروض التجارة والأنعام والزروع</button><button class="opt" data-v="2">الملابس</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">ستة امتحانات على نمط ورقة التربية الدينية للصفوف 3-6: أكمل، اختار، صح وخطأ، وصّل، ومن القرآن والتجويد. كل امتحان باسم محافظة.</div><div class="tip">الامتحانات هتتنزل هنا على التاب ده: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div></div></div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
