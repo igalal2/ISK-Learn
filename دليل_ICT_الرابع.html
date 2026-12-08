@@ -1,208 +1,279 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل تكنولوجيا المعلومات الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #0284c7;
-      --primary-dark: #075985;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تكنولوجيا المعلومات ICT · الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.95}
+.words{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:10px 14px;margin:10px 0}
+.words b{color:#1d4ed8}
+.unitbar{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:18px;padding:14px 20px;margin:22px 0 8px;font-weight:900;font-size:18px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.92;margin-top:4px}
+</style>
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج ICT المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل تكنولوجيا المعلومات والاتصالات (ICT Primary 4)</h1>
-    <p class="hero-sub">الوحدات الست كاملة: من عتاد الحاسب وأنظمة التشغيل حتى الأمن السيبراني والمشروعات الرقمية.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 1 و 2: المستكشف وعتاد الحاسب</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">ألبرت لين، أدوات الاستكشاف (الرادار المخترق، مقياس المغناطيسية، GPS)، ومكونات الكمبيوتر.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict4_albert_lin_exploration.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_exploration_tools.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict4_computer_cpu_hardware.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module1_Exploration_Hardware.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module1_Exploration_Hardware.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 3 و 4: أنظمة التشغيل والتكنولوجيا المساعدة</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">وحدة المعالجة المركزية CPU، نظام التشغيل، برمجيات تكبير الشاشة، وسماعات الأذن الطبية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_operating_system_cpu.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict4_assistive_tech_screen_reader.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_assistive_wheelchair.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module2_OS_AssistiveTech.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module2_OS_AssistiveTech.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 5 و 6: جمع البيانات وحل المشكلات</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">استراتيجيات استكشاف أخطاء الكمبيوتر الشائعة وحلها، جمع وتحليل البيانات، والرسوم البيانية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_tech_problems.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_data_collection.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_excel_charts.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module3_TechProblems_DataAnalysis.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module3_TechProblems_DataAnalysis.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 7 و 8: مخاطر الإنترنت والتواصل الرقمي</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">أنيكا أوول، خطة الأمان الرقمي، كلمات المرور القوية، مكافحة التنمر الإلكتروني، وحماية الهوية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_internet_safety.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_strong_passwords.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_child_helpline.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module4_InternetRisks_Ethics.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module4_InternetRisks_Ethics.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 9 و 10: البحث المتقدم والأمن السيبراني</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 5</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">محركات البحث المخصصة للأطفال، المصادر الموثوقة وغير الموثوقة، وتجنب الروابط المشبوهة.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_online_search.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_cybersecurity_passwords.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_cyber_threats.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module5_AdvancedSearch_CyberSecurity.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module5_AdvancedSearch_CyberSecurity.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الدرس 11 و 12: المشروعات الرقمية والعروض</span><span class="en" style="font-size:13px; color:var(--primary);">Mod 6</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">برنامج العروض التقديمية PowerPoint، تصميم الملصقات الإعلانية، والتوثيق وحقوق الملكية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_computer_overview.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_ICT_الرابع_الابتدائي/images/ict_digital_ethics.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module6_ComprehensiveReview_Projects.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Module6_ComprehensiveReview_Projects.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Monthly_Exams_ICT_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Final_Term_Exams_ICT_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Final_Revision_ICT_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_ICT_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="hero" style="background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#67e8f9)">
+  <div class="badge">تكنولوجيا المعلومات والاتصالات (ICT) · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>تكنولوجيا المعلومات ICT الصف الرابع 💻</h1>
+  <p>الوحدتين بترتيب كتاب الوزارة: دور تكنولوجيا المعلومات في حياتنا، واحتياطات الأمن والسلامة الرقمية. 12 درس.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل درس: أهم الأفكار، والمصطلحات بالإنجليزي، وتدريب بالنجوم. وفي الآخر تقييم كبير وامتحانات.</span></p>
+  <div class="mascot">💻</div>
+</div>
+<div class="map"><a class="node" href="#u1l1">الوحدة 1</a><a class="node" href="#u2l1">الوحدة 2</a><a class="node" href="#assess">تقييم</a><a class="node" href="#ministry">امتحانات</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn"><div class="unitbar">الوحدة الأولى: دور تكنولوجيا المعلومات في حياتنا<small>6 دروس: أدوات الاستكشاف · أجهزة الحاسب · أنظمة التشغيل · التكنولوجيا المساعدة · المشكلات وحلولها · جمع البيانات وتحليلها</small></div>
+<div class="card" id="u1l1">
+<h2>🛰️ الوحدة الأولى · الدرس 1: أدوات الاستكشافات العلمية</h2>
+<div class="sub">إزاي التكنولوجيا بتساعد العلماء يكتشفوا اللي تحت الأرض.</div>
+<ul class="pts"><li>المستكشف بيستخدم أدوات تكنولوجية كتير في عمليات المسح والاستكشاف للبحث عن الأشياء المدفونة تحت سطح الأرض، زي المعادن والآثار والكنوز.</li><li>من الأدوات: الصور اللي بنحصل عليها من الأقمار الصناعية، والطائرات من دون طيار.</li><li>نظام تحديد المواقع العالمي (GPS - Global Positioning System): بيستخدم الاتصال بالأقمار الصناعية عشان يوصلك للأماكن اللي عايز تروحها.</li><li>الرادار المخترق للأرض: بيُستخدم لإيجاد الأجسام المدفونة تحت سطح الأرض.</li><li>مقياس المغناطيسية: جهاز بيقيس المجال المغناطيسي، وبيُستخدم للعثور على المعادن في باطن الأرض.</li><li>جهاز Rover C4: من الأجهزة اللي بتُستخدم في الكشف عن العملات المعدنية والأشياء المعدنية في باطن الأرض.</li><li>الترتيب العملي: بنحدد المكان بـ GPS، وبعدها نبدأ البحث تحت الأرض بمقياس المغناطيسية والرادار المخترق للأرض.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> GPS · الرادار المخترق للأرض · مقياس المغناطيسية · Rover C4 · طائرات بدون طيار</div>
+<div class="qz" data-answer="0" data-star="u1l1-1"><div class="q">الجهاز الذي يقيس المجال المغناطيسي ويُستخدم للعثور على المعادن في باطن الأرض هو ___.</div><div class="opts"><button class="opt" data-v="0">مقياس المغناطيسية</button><button class="opt" data-v="1">الرادار المخترق للأرض</button><button class="opt" data-v="2">GPS</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l1-2"><div class="q">يعتمد نظام تحديد المواقع العالمي GPS على ___ لتحديد الأماكن.</div><div class="opts"><button class="opt" data-v="0">الطائرات الورقية</button><button class="opt" data-v="1">الأقمار الصناعية</button><button class="opt" data-v="2">المجاهر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l1-3"><div class="q">يُستخدم الرادار المخترق للأرض لإيجاد ___.</div><div class="opts"><button class="opt" data-v="0">النجوم</button><button class="opt" data-v="1">الأصوات</button><button class="opt" data-v="2">الأجسام المدفونة تحت سطح الأرض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l1-4"><div class="q">يستخدم المستكشف الطائرات من دون طيار في ___.</div><div class="opts"><button class="opt" data-v="0">المسح والاستكشاف</button><button class="opt" data-v="1">الطبخ</button><button class="opt" data-v="2">الكتابة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1l2">
+<h2>💻 الوحدة الأولى · الدرس 2: أجهزة الحاسب ومكوناتها</h2>
+<div class="sub">الحاسب بيتكون من إيه؟ وإيه الفرق بين البيانات والمعلومات؟</div>
+<ul class="pts"><li>جهاز الحاسب الآلي جهاز إلكتروني بيقوم بتخزين ومعالجة واسترجاع البيانات، ونستخدمه في الكتابة وتصفح الإنترنت والألعاب الإلكترونية وإنشاء العروض التقديمية والفيديوهات.</li><li>أجهزة الحاسب بتيجي بأشكال وأحجام مختلفة: الأجهزة المكتبية، والحواسب المحمولة، والأجهزة اللوحية وأجهزة اللمس.</li><li>عشان تستخدم الحاسب محتاج لوحة مفاتيح للكتابة، وفأرة أو شاشة لمس لتحريك الأشياء، وشاشة ترى عليها اللي بتعمله، وممكن توصّل مكبرات صوت وكاميرا وميكروفون.</li><li>مكونات الحاسب بتقسم إلى: برامج (Software) ومكونات ملموسة (Hardware)، والـ Hardware بتنقسم لأجهزة إدخال وأجهزة إخراج.</li><li>أجهزة الإدخال: الكاميرا، لوحة المفاتيح، شاشة اللمس، الميكروفون.</li><li>أجهزة الإخراج: الطابعة، مكبرات الصوت، الشاشة العادية، جهاز برايل للمكفوفين، مركب الكلام.</li><li>جهاز مركب الكلام بيساعد ذوي الاحتياجات الخاصة «غير الناطقين» على استخدام الحاسب.</li><li>فكرة عمل الحاسب: يستقبل البيانات (Data)، ثم يعالجها، وبعد كده يعرض النتائج (المعلومات).</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> Software · Hardware · أجهزة إدخال · أجهزة إخراج · مركب الكلام · جهاز برايل · Data</div>
+<div class="qz" data-answer="1" data-star="u1l2-1"><div class="q">تُستخدم ___ لإخراج الأصوات من جهاز الكمبيوتر.</div><div class="opts"><button class="opt" data-v="0">الميكروفون</button><button class="opt" data-v="1">مكبرات الصوت</button><button class="opt" data-v="2">لوحة المفاتيح</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l2-2"><div class="q">يُعد ___ من وحدات الإدخال.</div><div class="opts"><button class="opt" data-v="0">مكبر الصوت</button><button class="opt" data-v="1">الطابعة</button><button class="opt" data-v="2">الميكروفون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l2-3"><div class="q">جهاز ___ يساعد الأشخاص غير الناطقين على استخدام الكمبيوتر.</div><div class="opts"><button class="opt" data-v="0">مركب الكلام</button><button class="opt" data-v="1">الميكروفون</button><button class="opt" data-v="2">الطابعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l2-4"><div class="q">الحاسب يستقبل البيانات ثم ___ ثم يعرض النتائج.</div><div class="opts"><button class="opt" data-v="0">يحذفها</button><button class="opt" data-v="1">يعالجها</button><button class="opt" data-v="2">يبيعها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l2-5"><div class="q">المكونات الملموسة من الحاسب تُسمّى ___.</div><div class="opts"><button class="opt" data-v="0">Software</button><button class="opt" data-v="1">Internet</button><button class="opt" data-v="2">Hardware</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l2-6"><div class="q">جهاز برايل من أجهزة ___.</div><div class="opts"><button class="opt" data-v="0">الإخراج</button><button class="opt" data-v="1">الإدخال</button><button class="opt" data-v="2">التخزين الخارجي</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1l3">
+<h2>⚙️ الوحدة الأولى · الدرس 3: أنظمة التشغيل</h2>
+<div class="sub">مين اللي بيشغّل البرامج؟ وإيه دور الـ CPU؟</div>
+<ul class="pts"><li>لو عايز تكتب تقرير للمدرسة، بتفتح برنامج لمعالجة النصوص زي Microsoft Word، وده يُسمّى برنامج (Software).</li><li>من أمثلة البرامج كمان: برنامج الجداول الحسابية Excel، وبرنامج العروض التقديمية PowerPoint.</li><li>البرنامج بيطلب من نظام التشغيل (Operating System) - وهو نوع آخر من البرامج زي Windows - إنه يفتح البرنامج ويشغّله.</li><li>وحدة المعالجة المركزية (CPU) هي اللي بتعالج البيانات.</li><li>الخلاصة: الأجهزة (Hardware) هي اللي بنشوفها ونلمسها، والبرامج (Software) هي التعليمات اللي بتخلي الجهاز يشتغل.</li><li>الفرق بين نظام التشغيل والبرنامج: نظام التشغيل بيدير الجهاز وبيشغّل البرامج التانية، والبرامج بتعمل مهام محددة زي الكتابة أو الجداول أو العروض.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> Operating System · Windows · CPU · Word · Excel · PowerPoint · Software</div>
+<div class="qz" data-answer="1" data-star="u1l3-1"><div class="q">البرنامج الذي يُستخدم لكتابة النصوص وتنسيقها وإدراج الصور هو ___.</div><div class="opts"><button class="opt" data-v="0">Windows</button><button class="opt" data-v="1">Word</button><button class="opt" data-v="2">PowerPoint</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l3-2"><div class="q">يُعد برنامج ___ أحد برامج أنظمة التشغيل.</div><div class="opts"><button class="opt" data-v="0">Word</button><button class="opt" data-v="1">PowerPoint</button><button class="opt" data-v="2">Windows</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l3-3"><div class="q">تقوم وحدة المعالجة المركزية CPU بمعالجة ___.</div><div class="opts"><button class="opt" data-v="0">البيانات</button><button class="opt" data-v="1">الشاشة</button><button class="opt" data-v="2">الفأرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l3-4"><div class="q">البرنامج يطلب من ___ أن يفتحه ويشغّله.</div><div class="opts"><button class="opt" data-v="0">الطابعة</button><button class="opt" data-v="1">نظام التشغيل</button><button class="opt" data-v="2">الميكروفون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l3-5"><div class="q">برنامج العروض التقديمية هو ___.</div><div class="opts"><button class="opt" data-v="0">Excel</button><button class="opt" data-v="1">Word</button><button class="opt" data-v="2">PowerPoint</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l3-6"><div class="q">برنامج الجداول الحسابية هو ___.</div><div class="opts"><button class="opt" data-v="0">Excel</button><button class="opt" data-v="1">Word</button><button class="opt" data-v="2">Windows</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1l4">
+<h2>♿ الوحدة الأولى · الدرس 4: التكنولوجيا المساعدة</h2>
+<div class="sub">تكنولوجيا بتساعد ذوي الاحتياجات الخاصة في المهام الصعبة.</div>
+<ul class="pts"><li>التكنولوجيا المساعدة بتساعد ذوي الاحتياجات الخاصة في أداء المهام اللي يجدون صعوبة في القيام بها.</li><li>برمجيات تكبير الشاشة: برامج بتكبّر كل ما يظهر على شاشة الكمبيوتر من كلمات وصور، وبتساعد الأشخاص ضعاف البصر على التفاعل مع الحاسوب.</li><li>برمجيات التواصل البديلة: بتساعد الأشخاص ذوي صعوبات النطق واللغة على التواصل مع الآخرين، ومن أمثلتها البرامج اللي بتحوّل النص إلى كلام أو الكلام إلى نص.</li><li>سماعات الأذن: بتساعد الأشخاص اللي عندهم صعوبة في السمع، وفي الإصدارات الحديثة ممكن توصيلها بالهواتف.</li><li>الخلاصة: التكنولوجيا مش بس للترفيه، هي كمان وسيلة لإدماج كل الناس في الحياة والمدرسة.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> التكنولوجيا المساعدة · تكبير الشاشة · التواصل البديلة · النص إلى كلام · ضعاف البصر</div>
+<div class="qz" data-answer="1" data-star="u1l4-1"><div class="q">تساعد برمجيات تكبير الشاشة الأشخاص ___.</div><div class="opts"><button class="opt" data-v="0">ضعاف السمع</button><button class="opt" data-v="1">ضعاف البصر</button><button class="opt" data-v="2">غير الناطقين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l4-2"><div class="q">برمجيات التواصل البديلة تساعد الأشخاص ذوي صعوبات ___.</div><div class="opts"><button class="opt" data-v="0">السمع</button><button class="opt" data-v="1">الحركة</button><button class="opt" data-v="2">النطق واللغة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l4-3"><div class="q">سماعات الأذن من الوسائل المساعدة للأشخاص ___.</div><div class="opts"><button class="opt" data-v="0">ضعاف السمع</button><button class="opt" data-v="1">ضعاف البصر</button><button class="opt" data-v="2">المكفوفين</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l4-4"><div class="q">التكنولوجيا المساعدة تمكّن ذوي الاحتياجات الخاصة من ___.</div><div class="opts"><button class="opt" data-v="0">الاعتماد على غيرهم دائمًا</button><button class="opt" data-v="1">أداء المهام الصعبة واستكشاف العالم</button><button class="opt" data-v="2">ترك المدرسة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l4-5"><div class="q">من أمثلة برمجيات التواصل البديلة:</div><div class="opts"><button class="opt" data-v="0">برنامج Excel</button><button class="opt" data-v="1">مكبرات الصوت</button><button class="opt" data-v="2">تحويل النص إلى كلام</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1l5">
+<h2>🛠️ الوحدة الأولى · الدرس 5: المشكلات التكنولوجية الشائعة وحلولها</h2>
+<div class="sub">أشهر المشاكل اللي بتقابلك على الكمبيوتر، وحلولها في ويندوز.</div>
+<ul class="pts"><li>التطبيق لا يفتح: أعد تشغيل جهازك وحاول تاني، ولو ما فتحش تحقق إن البرنامج محدث لآخر إصدار، ولو المشكلة استمرت ألغِ تثبيت التطبيق وأعد تثبيته.</li><li>مؤشر الفأرة لا يعمل: تأكد من توصيل كابل الفأرة في المكان الصحيح في اللوحة الأم، ومن الأفضل إعادة تشغيل الجهاز بعد كده، ولو المشكلة ما اتحلتش ممكن يكون فيه خلل في الفأرة وتحتاج استبدالها.</li><li>الشاشة توقفت عن عرض المعلومات: بندوس مفاتيح Ctrl + Alt + Del مع بعض.</li><li>مشكلة عدم القدرة على الكتابة بلوحة المفاتيح: تأكد من توصيل كابل لوحة المفاتيح.</li><li>ملف مش لاقيه: تحقق من مجلد التنزيلات (Downloads).</li><li>لو المشكلة استمرت: اطلب المساعدة من معلمك أو من أحد أفراد عائلتك.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> إعادة تشغيل · تحديث · إلغاء التثبيت · Ctrl + Alt + Del · Downloads</div>
+<div class="qz" data-answer="0" data-star="u1l5-1"><div class="q">لحل مشكلة توقف الشاشة عن عرض المعلومات نضغط ___.</div><div class="opts"><button class="opt" data-v="0">Ctrl + Alt + Del</button><button class="opt" data-v="1">Alt + F8</button><button class="opt" data-v="2">Alt + Shift</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l5-2"><div class="q">من حلول مشكلة عدم الكتابة بلوحة المفاتيح:</div><div class="opts"><button class="opt" data-v="0">تغيير الفأرة</button><button class="opt" data-v="1">التأكد من توصيل كابل لوحة المفاتيح</button><button class="opt" data-v="2">توصيل سماعات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l5-3"><div class="q">لو التطبيق مش بيفتح، أول خطوة ___.</div><div class="opts"><button class="opt" data-v="0">استبدال الشاشة</button><button class="opt" data-v="1">شراء جهاز جديد</button><button class="opt" data-v="2">إعادة تشغيل الجهاز والمحاولة تاني</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l5-4"><div class="q">الملف اللي نزّلته من الإنترنت تلاقيه في مجلد ___.</div><div class="opts"><button class="opt" data-v="0">Downloads</button><button class="opt" data-v="1">Pictures</button><button class="opt" data-v="2">Windows</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l5-5"><div class="q">لو المشكلة استمرت، الصح إنك ___.</div><div class="opts"><button class="opt" data-v="0">تسيب الجهاز مفتوح طول اليوم</button><button class="opt" data-v="1">تطلب مساعدة معلمك أو أحد أفراد عائلتك</button><button class="opt" data-v="2">تكسر الجهاز</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u1l6">
+<h2>📊 الوحدة الأولى · الدرس 6: مصادر جمع البيانات وتحليلها</h2>
+<div class="sub">منين بنجمع البيانات؟ وإزاي نحلّلها ونعرضها؟</div>
+<ul class="pts"><li>تحليل البيانات معناه مراجعة النتائج وتفسير معناها.</li><li>بنمثّل البيانات بيانيًا ونعبّر عنها من خلال برامج زي برنامج الجداول الحسابية Excel، اللي بيساعدك تفهم البيانات اللي جمعتها وتعرضها بطريقة واضحة وموجزة.</li><li>مثال: لو عايز تقارن عدد السكان في مدينتين، ممكن تستخدم رسم بياني بالأعمدة يوضّح الفرق بينهم بسهولة.</li><li>استطلاعات الرأي من المصادر الأكثر شيوعًا لجمع البيانات.</li><li>المجلات والكتب والمقالات من المصادر الموثوقة في جمع البيانات، أما الفيديوهات الترفيهية والأحاديث الصحفية فمش من المصادر الموثوقة.</li><li>لازم نتأكد من صحة المعلومات اللي بنجمعها عن أي ظاهرة أو مشكلة، والأفضل نعبّر عن البيانات برسم بياني قبل عملية تحليل البيانات.</li><li>برنامج الرسام Paint مش من الأدوات المفيدة في تحليل البيانات والتعبير عنها.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> تحليل البيانات · استطلاعات الرأي · رسم بياني بالأعمدة · Excel · مصادر موثوقة</div>
+<div class="qz" data-answer="2" data-star="u1l6-1"><div class="q">تحليل البيانات يعني ___.</div><div class="opts"><button class="opt" data-v="0">حذف البيانات</button><button class="opt" data-v="1">طباعة الصور</button><button class="opt" data-v="2">مراجعة النتائج وتفسير معناها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l6-2"><div class="q">البرنامج الذي يساعد على تمثيل البيانات بيانيًا هو ___.</div><div class="opts"><button class="opt" data-v="0">Excel</button><button class="opt" data-v="1">Paint</button><button class="opt" data-v="2">Word</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u1l6-3"><div class="q">لمقارنة عدد السكان في مدينتين نستخدم ___.</div><div class="opts"><button class="opt" data-v="0">ملصق إعلاني</button><button class="opt" data-v="1">رسم بياني بالأعمدة</button><button class="opt" data-v="2">مقطع فيديو ترفيهي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u1l6-4"><div class="q">من المصادر الموثوقة لجمع البيانات:</div><div class="opts"><button class="opt" data-v="0">الفيديوهات الترفيهية</button><button class="opt" data-v="1">الأحاديث الصحفية</button><button class="opt" data-v="2">المجلات والكتب والمقالات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u1l6-5"><div class="q">استطلاعات الرأي من المصادر ___ لجمع البيانات.</div><div class="opts"><button class="opt" data-v="0">الأكثر شيوعًا</button><button class="opt" data-v="1">غير الموثوقة</button><button class="opt" data-v="2">الممنوعة</button></div><div class="fb"></div></div>
+</div>
+<div class="unitbar">الوحدة الثانية: احتياطات الأمن والسلامة الرقمية<small>6 دروس: الحماية من المخاطر · الاستخدام الأخلاقي · عمليات البحث · الجهات المسئولة · الأمان الرقمي · مشروع تطبيقي</small></div>
+<div class="card" id="u2l1">
+<h2>🛡️ الوحدة الثانية · الدرس 1: الحماية من مخاطر شبكة الإنترنت</h2>
+<div class="sub">إزاي تحمي بياناتك وأنت على النت.</div>
+<ul class="pts"><li>احمِ بياناتك بحجب الشخص (block)، وتجاهل الرسائل المزعجة (spam).</li><li>الرسائل المزعجة: رسائل إلكترونية تصلك من عنوان بريد إلكتروني غير معروف، وتحتوي على إعلان.</li><li>كن حذرًا مع الآخرين، وما تشاركش أي بيانات شخصية إلا بعد ما تسأل معلمك أو أحد أفراد عائلتك الأول.</li><li>من المهم تكون حذر عند النقر على الروابط؛ ما تضغطش على روابط مش متأكد منها.</li><li>لو دخلت بالخطأ موقع غير آمن أو غير مناسب، ما تقلقش: اترك الموقع وأخبر معلمك أو أحد أفراد عائلتك.</li><li>تحقق من إعدادات الخصوصية في مواقع التواصل الاجتماعي، وتأكد إن أصدقاءك وعائلتك فقط هما اللي يقدروا يشوفوا معلوماتك.</li><li>فكّر كويس قبل ما تنشر أي حاجة، خاصة الصور ومقاطع الفيديو: هل هي مناسبة؟ هل ممكن تسبب لك أو للآخرين إحراج؟</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> block · spam · خصوصية · بيانات شخصية · روابط مشبوهة</div>
+<div class="qz" data-answer="1" data-star="u2l1-1"><div class="q">الرسائل المزعجة spam هي رسائل ___.</div><div class="opts"><button class="opt" data-v="0">من معلمك</button><button class="opt" data-v="1">من عنوان غير معروف وتحتوي إعلانًا</button><button class="opt" data-v="2">من بريد المدرسة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l1-2"><div class="q">لحماية بياناتك من شخص مزعج على الإنترنت يمكنك ___.</div><div class="opts"><button class="opt" data-v="0">الرد عليه</button><button class="opt" data-v="1">إرسال صورك له</button><button class="opt" data-v="2">حجبه (block)</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l1-3"><div class="q">لا تشارك بياناتك الشخصية إلا بعد ___.</div><div class="opts"><button class="opt" data-v="0">سؤال معلمك أو أحد أفراد عائلتك</button><button class="opt" data-v="1">نشرها للجميع</button><button class="opt" data-v="2">إرسالها لغريب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l1-4"><div class="q">إذا دخلت موقعًا غير آمن بالخطأ ___.</div><div class="opts"><button class="opt" data-v="0">اكمل التصفح</button><button class="opt" data-v="1">اتركه وأخبر معلمك أو عائلتك</button><button class="opt" data-v="2">اضغط على كل الروابط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l1-5"><div class="q">قبل نشر صورة على الإنترنت يجب أن ___.</div><div class="opts"><button class="opt" data-v="0">تنشرها بسرعة</button><button class="opt" data-v="1">تكتب عنوانك معها</button><button class="opt" data-v="2">تفكر هل هي مناسبة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2l2">
+<h2>🤝 الوحدة الثانية · الدرس 2: الاستخدام الصحيح والأخلاقي لتكنولوجيا المعلومات</h2>
+<div class="sub">أخلاقيات النت: الإشارة للناس، نسبة المعلومات، والقانون.</div>
+<ul class="pts"><li>لما تنشر حاجة على الإنترنت فكّر: هل بتحترم الأشخاص اللي بتشير إليهم (Tag)؟</li><li>الإشارة (Tag) معناها إنك بتحدد شخص في منشور أو صورة أو فيديو، وأي شخص عنده حق الوصول لحسابك ممكن يشوفه، فاسأل أصدقاءك الأول إذا كانوا موافقين قبل ما تنشر.</li><li>تأكد إنك بتنسب المعلومات إلى مصادرها، سواء كنت بتدور على معلومة عشان تشاركها أو تحطها في عرض تقديمي PowerPoint، فمن المهم إن الآخرين يعرفوا من فين جبت المعلومة.</li><li>فيه قوانين بتجرّم الأفعال غير المسئولة على الإنترنت، منها قانون مكافحة جرائم تقنية المعلومات رقم 175 لسنة 2018، اللي بيجرّم أفعال زي اختراق الحسابات والمواقع، والاعتداء على البيانات، ونشر الشائعات والأخبار الكاذبة.</li><li>قانون حماية البيانات الشخصية رقم 151 لسنة 2020 اهتم بحماية خصوصية الأفراد، وبيعزم الجهات بعدم جمع بياناتهم أو استخدامها بدون حق.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> Tag · نسبة المصادر · قانون 175 لسنة 2018 · قانون 151 لسنة 2020 · خصوصية</div>
+<div class="qz" data-answer="0" data-star="u2l2-1"><div class="q">الإشارة (Tag) لشخص في صورة تعني ___.</div><div class="opts"><button class="opt" data-v="0">تحديده في المنشور ويراه من لديه وصول</button><button class="opt" data-v="1">حذف الصورة</button><button class="opt" data-v="2">إخفاء الصورة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l2-2"><div class="q">قبل الإشارة إلى صديق في منشور يجب أن ___.</div><div class="opts"><button class="opt" data-v="0">تنشر بدون سؤال</button><button class="opt" data-v="1">تسأله إذا كان موافقًا</button><button class="opt" data-v="2">تحذف حسابه</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l2-3"><div class="q">من المهم أن تنسب المعلومات إلى ___.</div><div class="opts"><button class="opt" data-v="0">صديقك</button><button class="opt" data-v="1">نفسك فقط</button><button class="opt" data-v="2">مصادرها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l2-4"><div class="q">قانون مكافحة جرائم تقنية المعلومات رقم ___.</div><div class="opts"><button class="opt" data-v="0">175 لسنة 2018</button><button class="opt" data-v="1">151 لسنة 2020</button><button class="opt" data-v="2">12 لسنة 2000</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l2-5"><div class="q">قانون حماية البيانات الشخصية رقم 151 لسنة 2020 يهتم بـ ___.</div><div class="opts"><button class="opt" data-v="0">تنظيم المرور</button><button class="opt" data-v="1">حماية خصوصية الأفراد</button><button class="opt" data-v="2">أسعار الإنترنت</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2l3">
+<h2>🔎 الوحدة الثانية · الدرس 3: عمليات البحث على شبكة الإنترنت</h2>
+<div class="sub">إزاي تبحث بأمان وتحافظ على وقتك.</div>
+<ul class="pts"><li>لو ظهرت رسالة تحذير، اتكلم مع معلمك أو أحد أفراد أسرتك لحمايتك والتعامل مع الأمر بحكمة، وفي كل الأحوال تجنّب التعامل مرة أخرى مع هذا الموقع.</li><li>بعض المتصفحات المشهورة فيها محركات بحث مخصصة للأطفال، وده بيساعد على عرض نتائج مناسبة للعمر الزمني.</li><li>في المتصفحات دي كمان تطبيق للرقابة الأبوية ونصائح أمان مفيدة للأطفال.</li><li>مشاهدة الفيديوهات أونلاين ممتعة، لكن لازم تختار مواقع مناسبة ليك، وتقدر من خلال خاصية المرشحات (الفلاتر) تتجنب الفيديوهات غير اللائقة.</li><li>اختيار فترات زمنية قصيرة في عمليات البحث على الإنترنت بيساعدك تحقق توازن صحي بين الترفيه وباقي جوانب الحياة؛ الالتزام بوقت محدد بيمنع الإفراط في الاستخدام.</li><li>الإفراط في الاستخدام بيسبب آثار سلبية زي إجهاد العين، وقلة الحركة، وضعف التركيز، والالتزام بالوقت بيشجعك تمارس أنشطة مفيدة زي الرياضة والقراءة.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> محركات بحث للأطفال · الرقابة الأبوية · الفلاتر · إجهاد العين · توازن صحي</div>
+<div class="qz" data-answer="2" data-star="u2l3-1"><div class="q">محركات البحث المخصصة للأطفال تساعد على ___.</div><div class="opts"><button class="opt" data-v="0">إخفاء كل النتائج</button><button class="opt" data-v="1">زيادة الإعلانات</button><button class="opt" data-v="2">عرض نتائج مناسبة للعمر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l3-2"><div class="q">خاصية الفلاتر تساعدك على ___.</div><div class="opts"><button class="opt" data-v="0">تجنب الفيديوهات غير اللائقة</button><button class="opt" data-v="1">تحميل الألعاب</button><button class="opt" data-v="2">زيادة سرعة النت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l3-3"><div class="q">الإفراط في استخدام الإنترنت يسبب ___.</div><div class="opts"><button class="opt" data-v="0">تقوية النظر</button><button class="opt" data-v="1">إجهاد العين وقلة الحركة</button><button class="opt" data-v="2">زيادة التركيز</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l3-4"><div class="q">إذا ظهرت رسالة تحذير يجب أن ___.</div><div class="opts"><button class="opt" data-v="0">تكمل التصفح</button><button class="opt" data-v="1">تضغط على الروابط</button><button class="opt" data-v="2">تتحدث مع معلمك أو أحد أفراد أسرتك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l3-5"><div class="q">الالتزام بوقت محدد للبحث يساعد على ___.</div><div class="opts"><button class="opt" data-v="0">توازن صحي بين الترفيه وباقي الحياة</button><button class="opt" data-v="1">استخدام أطول</button><button class="opt" data-v="2">ترك المدرسة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2l4">
+<h2>🚨 الوحدة الثانية · الدرس 4: الجهات المسئولة عن حل مشكلات الإنترنت</h2>
+<div class="sub">التنمر الإلكتروني والاحتيال: إيه تعمل ومين يساعدك.</div>
+<ul class="pts"><li>التنمر عبر شبكة الإنترنت معناه إن شخصًا ما ينشر أو يرسل إليك رسائل فيها كلام يسيء إليك وبشكل متكرر.</li><li>لو اتعرضت لمضايقات زي دي ما تقلقش: اعمل (block) للشخص اللي بيتنمّر عليك، أو اتوجه لمعلمك أو أحد أفراد أسرتك، وكمان تقدر تتوجه لإدارة مكافحة جرائم الإنترنت لتقديم الشكوى واتخاذ الإجراءات القانونية.</li><li>من أساليب الاحتيال الإلكتروني: التصيد الإلكتروني، حيث بيتم إرسال رسائل مزيفة تبدو وكأنها من جهات موثوقة لخداعك وسرقة بياناتك زي كلمات المرور أو بيانات البطاقات.</li><li>ومن أساليبه كمان: انتحال الهوية، حيث بينتحل بعض الأشخاص شخصية أحد المواطنين أو هيئات معروفة لإقناع الضحية بتحويل أموال أو بيانات.</li><li>القاعدة الذهبية: أي رسالة تطلب منك كلمة مرورك أو بيانات بطاقتك مش موثوقة، حتى لو شكلها من جهة معروفة.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> التنمر الإلكتروني · block · التصيد الإلكتروني · انتحال الهوية · مكافحة جرائم الإنترنت</div>
+<div class="qz" data-answer="1" data-star="u2l4-1"><div class="q">التنمر الإلكتروني يعني ___.</div><div class="opts"><button class="opt" data-v="0">إرسال واجب مدرسي</button><button class="opt" data-v="1">إرسال رسائل مسيئة بشكل متكرر</button><button class="opt" data-v="2">مكالمة فيديو</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l4-2"><div class="q">إذا تعرضت للتنمر الإلكتروني يمكنك ___.</div><div class="opts"><button class="opt" data-v="0">الرد بنفس الأسلوب</button><button class="opt" data-v="1">إرسال بياناتك له</button><button class="opt" data-v="2">حجب الشخص وإبلاغ معلمك أو أسرتك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l4-3"><div class="q">التصيد الإلكتروني هو ___.</div><div class="opts"><button class="opt" data-v="0">رسائل مزيفة تبدو من جهات موثوقة لسرقة بياناتك</button><button class="opt" data-v="1">لعبة إلكترونية</button><button class="opt" data-v="2">برنامج مضاد للفيروسات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l4-4"><div class="q">انتحال الهوية يعني ___.</div><div class="opts"><button class="opt" data-v="0">تغيير كلمة المرور</button><button class="opt" data-v="1">انتحال شخصية شخص أو جهة معروفة</button><button class="opt" data-v="2">تحديث البرامج</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l4-5"><div class="q">الجهة التي تقدم شكوى في جرائم الإنترنت هي ___.</div><div class="opts"><button class="opt" data-v="0">مكتب البريد</button><button class="opt" data-v="1">المتحف</button><button class="opt" data-v="2">إدارة مكافحة جرائم الإنترنت</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2l5">
+<h2>🔐 الوحدة الثانية · الدرس 5: الأمان الرقمي</h2>
+<div class="sub">كلمة المرور القوية، والبرامج المضادة للفيروسات.</div>
+<ul class="pts"><li>كلمة المرور القوية بتكون من 8 أحرف على الأقل، وفيها حروف وأرقام ورموز خاصة.</li><li>ما تستخدمش معلوماتك الشخصية زي اسمك أو تاريخ ميلادك أو عنوانك عند إنشاء كلمة المرور.</li><li>أمثلة على كلمات مرور قوية من الكتاب: Mo5&re2i · Abg65@iu · 9045#@Ta.</li><li>ما تستخدمش نفس كلمة المرور لكل حساباتك، وتقدر تستعين ببرنامج لإدارة كلمات المرور عشان يساعدك في إنشاء وحفظ كلماتك بشكل آمن.</li><li>اختار برنامجًا مضادًا للفيروسات: برامج مكافحة الفيروسات بتكشف الفيروسات والبرامج الضارة، وممكن كمان تصلح الملفات اللي أتلفتها الفيروسات.</li><li>استخدم كلمات مرور قوية ومختلفة لكل حساب وجهاز، وثبّت برنامج حماية من الفيروسات على كل أجهزتك.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> كلمة مرور قوية · رموز خاصة · مدير كلمات المرور · مضاد الفيروسات · برامج ضارة</div>
+<div class="qz" data-answer="0" data-star="u2l5-1"><div class="q">كلمة المرور القوية تتكون من ___ أحرف على الأقل.</div><div class="opts"><button class="opt" data-v="0">8</button><button class="opt" data-v="1">3</button><button class="opt" data-v="2">15</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l5-2"><div class="q">كلمة المرور القوية تحتوي على ___.</div><div class="opts"><button class="opt" data-v="0">حروف فقط</button><button class="opt" data-v="1">حروف وأرقام ورموز خاصة</button><button class="opt" data-v="2">أرقام فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l5-3"><div class="q">من الأشياء التي لا يجب استخدامها في كلمة المرور:</div><div class="opts"><button class="opt" data-v="0">رمز خاص</button><button class="opt" data-v="1">حرف كبير</button><button class="opt" data-v="2">تاريخ ميلادك</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l5-4"><div class="q">من الأفضل استخدام ___ كلمة مرور لكل الحسابات.</div><div class="opts"><button class="opt" data-v="0">كلمات مختلفة</button><button class="opt" data-v="1">نفس</button><button class="opt" data-v="2">بدون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l5-5"><div class="q">برامج مكافحة الفيروسات تقوم بـ ___.</div><div class="opts"><button class="opt" data-v="0">زيادة سرعة الإنترنت</button><button class="opt" data-v="1">الكشف عن الفيروسات وإصلاح الملفات</button><button class="opt" data-v="2">تغيير الشاشة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="u2l6">
+<h2>🎨 الوحدة الثانية · الدرس 6: مشروع تطبيقي</h2>
+<div class="sub">إزاي تعرض تقريرك بأدوات مختلفة.</div>
+<ul class="pts"><li>من أدوات عرض التقرير: العروض التقديمية ببرنامج PowerPoint، ومحادثة عبر الفيديو، وملصق إعلاني (بوستر).</li><li>في برنامج العروض التقديمية PowerPoint تقدر تضيف تأثيرات جميلة على النصوص والصور، ومؤثرات صوتية، وده بيساعدك تعرض معلوماتك بشكل شيق وممتع.</li><li>محادثات الفيديو بتُستخدم لإجراء محادثة فورية بين الأشخاص عبر الأجهزة الملحقة بجهاز الحاسب الآلي زي الكاميرا، وفي أجهزة كتير فيها كاميرا خاصة بها زي الأجهزة المحمولة واللاب توب والهاتف المحمول.</li><li>الملصق الإعلاني (البوستر) ممكن يتضمن التقرير اللي أعدته، لكن لازم يحتوي على ألوان مناسبة ورسومات وصور وقصاصات مع مراعاة التناسق.</li><li>المشروع بيربط كل اللي اتعلمناه: جمع بيانات، تحليلها، وتقديمها بشكل واضح وآمن.</li></ul>
+<div class="words"><b>مصطلحات الدرس:</b> PowerPoint · محادثة فيديو · بوستر · تناسق · مؤثرات صوتية</div>
+<div class="qz" data-answer="2" data-star="u2l6-1"><div class="q">البرنامج الذي نضيف به تأثيرات على النصوص والصور هو ___.</div><div class="opts"><button class="opt" data-v="0">Excel</button><button class="opt" data-v="1">Paint</button><button class="opt" data-v="2">PowerPoint</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="u2l6-2"><div class="q">محادثات الفيديو تُجرى عبر أجهزة ملحقة مثل ___.</div><div class="opts"><button class="opt" data-v="0">الكاميرا</button><button class="opt" data-v="1">الطابعة</button><button class="opt" data-v="2">الميكروفون فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="u2l6-3"><div class="q">الملصق الإعلاني يجب أن يحتوي على ___.</div><div class="opts"><button class="opt" data-v="0">نصوص فقط</button><button class="opt" data-v="1">ألوان مناسبة وصور متناسقة</button><button class="opt" data-v="2">أرقام فقط</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="u2l6-4"><div class="q">من أدوات عرض التقرير:</div><div class="opts"><button class="opt" data-v="0">برنامج مكافحة الفيروسات</button><button class="opt" data-v="1">لوحة المفاتيح</button><button class="opt" data-v="2">العروض التقديمية والملصق الإعلاني</button></div><div class="fb"></div></div>
+</div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدتين: الأدوات التكنولوجية، ومكونات الحاسب، وأنظمة التشغيل، والتكنولوجيا المساعدة، والمشكلات وحلولها، والبيانات، والأمان الرقمي. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="0" data-star="ict4a-1"><div class="q">الجهاز الذي يقيس المجال المغناطيسي هو ___.</div><div class="opts"><button class="opt" data-v="0">مقياس المغناطيسية</button><button class="opt" data-v="1">GPS</button><button class="opt" data-v="2">الرادار المخترق للأرض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-2"><div class="q">يعتمد نظام تحديد المواقع GPS على ___.</div><div class="opts"><button class="opt" data-v="0">الطائرات</button><button class="opt" data-v="1">الأقمار الصناعية</button><button class="opt" data-v="2">المجاهر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-3"><div class="q">يُستخدم الرادار المخترق للأرض لإيجاد ___.</div><div class="opts"><button class="opt" data-v="0">النجوم</button><button class="opt" data-v="1">الأصوات</button><button class="opt" data-v="2">الأجسام المدفونة تحت سطح الأرض</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-4"><div class="q">جهاز الحاسب يستقبل البيانات ثم ___ ثم يعرض النتائج.</div><div class="opts"><button class="opt" data-v="0">يعالجها</button><button class="opt" data-v="1">يحذفها</button><button class="opt" data-v="2">يطبعها مباشرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-5"><div class="q">من أجهزة الإدخال:</div><div class="opts"><button class="opt" data-v="0">الطابعة</button><button class="opt" data-v="1">الميكروفون</button><button class="opt" data-v="2">مكبر الصوت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-6"><div class="q">من أجهزة الإخراج:</div><div class="opts"><button class="opt" data-v="0">الكاميرا</button><button class="opt" data-v="1">لوحة المفاتيح</button><button class="opt" data-v="2">الطابعة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-7"><div class="q">جهاز ___ يساعد غير الناطقين على استخدام الكمبيوتر.</div><div class="opts"><button class="opt" data-v="0">مركب الكلام</button><button class="opt" data-v="1">برايل</button><button class="opt" data-v="2">الميكروفون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-8"><div class="q">المكونات الملموسة تُسمّى ___.</div><div class="opts"><button class="opt" data-v="0">Software</button><button class="opt" data-v="1">Hardware</button><button class="opt" data-v="2">Data</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-9"><div class="q">البرنامج الذي يُستخدم لكتابة النصوص هو ___.</div><div class="opts"><button class="opt" data-v="0">Windows</button><button class="opt" data-v="1">Excel</button><button class="opt" data-v="2">Word</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-10"><div class="q">نظام التشغيل مثل Windows هو ___.</div><div class="opts"><button class="opt" data-v="0">نوع من البرامج</button><button class="opt" data-v="1">جهاز إدخال</button><button class="opt" data-v="2">جهاز إخراج</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-11"><div class="q">وحدة المعالجة المركزية CPU تعالج ___.</div><div class="opts"><button class="opt" data-v="0">الشاشة</button><button class="opt" data-v="1">البيانات</button><button class="opt" data-v="2">الفأرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-12"><div class="q">برمجيات تكبير الشاشة تساعد ___.</div><div class="opts"><button class="opt" data-v="0">ضعاف السمع</button><button class="opt" data-v="1">غير الناطقين</button><button class="opt" data-v="2">ضعاف البصر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-13"><div class="q">برمجيات التواصل البديلة تساعد ذوي صعوبات ___.</div><div class="opts"><button class="opt" data-v="0">النطق واللغة</button><button class="opt" data-v="1">السمع</button><button class="opt" data-v="2">المشي</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-14"><div class="q">سماعات الأذن تساعد الأشخاص الذين لديهم صعوبة في ___.</div><div class="opts"><button class="opt" data-v="0">البصر</button><button class="opt" data-v="1">السمع</button><button class="opt" data-v="2">الكتابة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-15"><div class="q">لحل مشكلة توقف الشاشة نضغط ___.</div><div class="opts"><button class="opt" data-v="0">Alt + F8</button><button class="opt" data-v="1">Alt + Shift</button><button class="opt" data-v="2">Ctrl + Alt + Del</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-16"><div class="q">لو التطبيق لا يفتح، أول حل ___.</div><div class="opts"><button class="opt" data-v="0">إعادة تشغيل الجهاز</button><button class="opt" data-v="1">استبدال الشاشة</button><button class="opt" data-v="2">شراء جهاز جديد</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-17"><div class="q">الملفات المنزّلة تجدها في مجلد ___.</div><div class="opts"><button class="opt" data-v="0">Pictures</button><button class="opt" data-v="1">Downloads</button><button class="opt" data-v="2">Windows</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-18"><div class="q">تحليل البيانات يعني ___.</div><div class="opts"><button class="opt" data-v="0">حذف البيانات</button><button class="opt" data-v="1">طباعة الصور</button><button class="opt" data-v="2">مراجعة النتائج وتفسير معناها</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-19"><div class="q">البرنامج المناسب لتمثيل البيانات بيانيًا هو ___.</div><div class="opts"><button class="opt" data-v="0">Excel</button><button class="opt" data-v="1">Paint</button><button class="opt" data-v="2">Word</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-20"><div class="q">الرسائل المزعجة spam هي رسائل ___.</div><div class="opts"><button class="opt" data-v="0">من معلمك</button><button class="opt" data-v="1">من عنوان غير معروف وتحتوي إعلانًا</button><button class="opt" data-v="2">من بريد المدرسة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-21"><div class="q">قانون مكافحة جرائم تقنية المعلومات رقم ___.</div><div class="opts"><button class="opt" data-v="0">151 لسنة 2020</button><button class="opt" data-v="1">100 لسنة 2010</button><button class="opt" data-v="2">175 لسنة 2018</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-22"><div class="q">قانون حماية البيانات الشخصية رقم ___.</div><div class="opts"><button class="opt" data-v="0">151 لسنة 2020</button><button class="opt" data-v="1">175 لسنة 2018</button><button class="opt" data-v="2">20 لسنة 2000</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ict4a-23"><div class="q">التنمر الإلكتروني يعني ___.</div><div class="opts"><button class="opt" data-v="0">إرسال واجب</button><button class="opt" data-v="1">إرسال رسائل مسيئة بشكل متكرر</button><button class="opt" data-v="2">مكالمة فيديو</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ict4a-24"><div class="q">كلمة المرور القوية تحتوي على ___.</div><div class="opts"><button class="opt" data-v="0">اسمك</button><button class="opt" data-v="1">تاريخ ميلادك</button><button class="opt" data-v="2">حروف وأرقام ورموز خاصة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ict4a-25"><div class="q">من أدوات عرض التقرير في المشروع التطبيقي:</div><div class="opts"><button class="opt" data-v="0">PowerPoint والملصق الإعلاني</button><button class="opt" data-v="1">مضاد الفيروسات</button><button class="opt" data-v="2">لوحة المفاتيح</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">ستة امتحانات على نمط ورقة ICT للصف الرابع: اختار الإجابة الصحيحة، صح وخطأ، أكمل، وصّل، وسؤال عملي على الأدوات والبرامج. كل امتحان باسم محافظة.</div><div class="tip">الامتحانات هتتنزل هنا على التاب ده: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div></div></div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
