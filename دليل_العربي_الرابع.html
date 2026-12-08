@@ -1,140 +1,224 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>دليل اللغة العربية الشامل • الصف الرابع الابتدائي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #8b5cf6;
-      --primary-dark: #6d28d9;
-      --bg: #f8fafc;
-      --text: #0f172a;
-      --border: #e2e8f0;
-      --shadow: 0 10px 25px rgba(0,0,0,0.05);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 80px; }
-    .en { font-family: 'Poppins', sans-serif; direction: ltr; display: inline-block; font-weight: 700; }
-    .container { max-width: 1040px; margin: 0 auto; padding: 15px 20px; }
-    .nav-bar { background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 1000; padding: 12px 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
-    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .nav-brand { font-weight: 900; font-size: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; text-decoration: none; }
-    .btn-nav { text-decoration: none; padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; transition: all 0.2s; }
-    .btn-home { background: #0f172a; color: white; }
-    .btn-portal { background: var(--primary); color: white; }
-    .btn-index { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    .btn-nav:hover { transform: translateY(-2px); opacity: 0.95; }
-    .hero-box { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; border-radius: 24px; padding: 32px 26px; margin: 20px 0 28px; box-shadow: var(--shadow); }
-    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); padding: 4px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 800; margin-bottom: 12px; }
-    .hero-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
-    .hero-sub { font-size: 14.5px; opacity: 0.95; max-width: 860px; }
-    .unit-card { background: white; border-radius: 20px; border: 1.5px solid var(--border); padding: 24px; margin-bottom: 22px; box-shadow: var(--shadow); transition: all 0.25s ease; }
-    .unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
-    .unit-title { font-size: 18px; font-weight: 900; color: var(--primary-dark); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; }
-    .edu-img-wrap { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; overflow: hidden; margin: 14px 0; text-align: center; transition: all 0.3s ease; }
-    .edu-img-wrap:hover { border-color: var(--primary); box-shadow: 0 10px 25px rgba(0,0,0,0.08); transform: translateY(-2px); }
-    .edu-img-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; max-height: 420px; object-fit: contain; }
-    .edu-img-caption { background: #ffffff; padding: 10px 16px; font-size: 13px; font-weight: 800; color: #334155; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-    .unit-actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .btn-action { text-decoration: none; padding: 8px 18px; border-radius: 12px; font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-main { background: var(--primary); color: white; }
-    .btn-sec { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
-    @media (max-width: 768px) { .hero-title { font-size: 21px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اللغة العربية الصف الرابع · الترم الأول · ISK-Learn</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="isk-fun.css?v=8">
+<style>
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:0;z-index:900;background:#f8fbff}
+.tabbtn{border:none;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;padding:10px 20px;border-radius:999px;background:#e2e8f0;color:#334155}
+.tabbtn.on{background:#0f172a;color:#fff;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.examgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.examcard{display:block;text-decoration:none;background:#fff;border:2px solid #e2e8f0;border-radius:20px;padding:18px;color:#0f172a}
+.examcard:hover{border-color:#0284c7}
+.exem{font-size:26px}
+.ext{font-weight:900;font-size:16px;margin-top:6px}
+.exs{font-size:13px;color:#64748b;margin-top:4px;line-height:1.8}
+.exg{font-weight:900;color:#0284c7;font-size:13px;margin-top:10px}
+.card .q{font-family:'Poppins','Cairo',sans-serif}
+.card .blend ul,.card .blend ol,.card .blend p,.card .ex,.card .try,.card .q,.card .opt,.card .blend-sec{direction:ltr;text-align:left}
+.card .blend-head{direction:rtl;text-align:right}
+</style>
+<style>
+.depth{direction:ltr;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin:10px 0}
+.depth h4{margin:14px 0 6px;font-size:15px;color:#0f172a;direction:ltr}
+.depth p{margin:5px 0;font-size:14.5px;line-height:1.65;direction:ltr;text-align:left}
+.depth p.ar{direction:rtl;text-align:right;font-size:14px;color:#334155}
+.depth ul{margin:6px 0 6px 18px;padding:0}
+.depth li{font-size:14.5px;line-height:1.6;margin:3px 0}
+.depth table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.depth th,.depth td{border:1px solid #cbd5e1;padding:6px 8px;direction:ltr;text-align:left}
+.depth td.ar{text-align:right;direction:rtl}
+.depth .fig{background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:10px;margin-top:6px}
+</style>
+<style>
+.paperhead{background:#0f172a;color:#fff;border-radius:16px;padding:14px 18px;margin:6px 0 16px}
+.paperhead .phrow{display:flex;justify-content:space-between;font-weight:900;font-size:15px;flex-wrap:wrap;gap:8px}
+.paperhead .phnote{font-size:12.5px;opacity:.9;margin-top:6px}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:900;display:inline-block}
+.paperq{margin:14px 0}
+.mkline{font-weight:900;font-size:13px;color:#0f172a;margin-bottom:4px;direction:rtl;text-align:right}
+[id^=govpaper] .q,[id^=govpaper] .opt,[id^=govpaper] .opts,[id^=govpaper] .ex,[id^=govpaper] .blend-sec,[id^=govpaper] .pitem{direction:ltr;text-align:left}
+[id^=govpaper] .mkline,[id^=govpaper] .sub{direction:rtl;text-align:right}
+.pitem{margin:8px 0;line-height:1.9}
+</style>
+<style>
+[id^=govpaper] .pitem{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:10px 0}
+[id^=govpaper] .pitem b{flex:0 0 auto;color:#0f172a}
+[id^=govpaper] .pitem .mk{order:9;background:#eef2ff;color:#3730a3}
+[id^=govpaper] .paperq .q{font-weight:800}
+[id^=govpaper] .blend-sec{background:#f8fafc;border-radius:12px;padding:8px 12px;margin-top:18px}
+</style>
+<style>
+.pts{margin:8px 0 10px;padding-inline-start:22px}
+.pts li{margin:6px 0;line-height:1.9}
+.words{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:10px 14px;margin:10px 0}
+.words b{color:#92400e}
+.unitbar{background:linear-gradient(135deg,#7c2d12,#b45309);color:#fff;border-radius:18px;padding:14px 20px;margin:22px 0 8px;font-weight:900;font-size:18px}
+.unitbar small{display:block;font-weight:600;font-size:13px;opacity:.9;margin-top:4px}
+</style>
 </head>
 <body>
-
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-brand"><span>🎓</span><span>المنصة التعليمية المركزية • الصف الرابع الابتدائي</span></a>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a href="index.html" class="btn-nav btn-home">🏠 البوابة الشاملة</a>
-      <a href="بوابة_الصف_الرابع_الابتدائي.html" class="btn-nav btn-portal">📚 بوابة الصف الرابع</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Index.html" class="btn-nav btn-index">📋 فهرس المادة</a>
-    </div>
+<div class="sky"></div>
+<div class="cloud" style="top:8%;animation-duration:70s">☁️</div>
+<div class="wrap">
+<div class="top">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="بوابة_الصف_الرابع_الابتدائي.html">🚪 بوابة الرابع</a>
   </div>
-</nav>
-
-<div class="container">
-  <div class="hero-box">
-    <div class="hero-badge">✨ منهج اللغة العربية المعتمد • الصف الرابع</div>
-    <h1 class="hero-title">دليل اللغة العربية التفاعلي الشامل</h1>
-    <p class="hero-sub">الموضوعات الأربعة كاملة: وطني، فكري عملي، حقوقي وواجباتي، والتطوع وإعادة التدوير، بالنصوص والقواعد وروابط الشرح.</p>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الموضوع 1: وطني</span><span class="en" style="font-size:13px; color:var(--primary);">الموضوع 1</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">حوار د. مجدي يعقوب، قصة مريم ومريم، الاسم وعلاماته، الجملة الاسمية، وكتابة وصف حدث.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الرابع_الابتدائي/images/ar4_watani_migratory_birds.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الرابع_الابتدائي/images/ar4_dr_magdi_yacoub.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit1_Watani.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit1_Watani.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الموضوع 2: فكري عملي</span><span class="en" style="font-size:13px; color:var(--primary);">الموضوع 2</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">ابتكار كرة السرعة، علامات رفع المبتدأ والخبر بالألف والواو، وكتابة نص وصفي.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الرابع_الابتدائي/images/ar4_maryam_astrolabe.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit2_Fekri_Amali.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit2_Fekri_Amali.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الموضوع 3: حقوقي وواجباتي</span><span class="en" style="font-size:13px; color:var(--primary);">الموضوع 3</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">وثيقة حقوق الطفل، الضمائر بأنواعها، أسماء الإشارة، وكتابة رسالة رسمية وغير رسمية.</p>
-  <div class="edu-img-wrap">
-    <img src="ملخصات_اللغة_العربية_الرابع_الابتدائي/images/ar4_grammar_raf_jumla_ismiya.png" alt="من شرح المنهج المصور">
-    <div class="edu-img-caption"><span>📸</span><span>من شرح المنهج المصور</span></div>
-  </div>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit3_Child_Rights.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit3_Child_Rights.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>الموضوع 4: التطوع وإعادة التدوير</span><span class="en" style="font-size:13px; color:var(--primary);">الموضوع 4</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">طائر النورس، وثيقة إعادة التدوير، الجملة الفعلية ورفع الفاعل بالضمة والألف والواو، وكتابة إعلان.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit4_Community_Recycling.html" class="btn-action btn-main">🚀 فتح شرح الدرس التفاعلي</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Unit4_Community_Recycling.pdf" class="btn-action btn-sec" download>📥 تحميل ملخص الدرس PDF</a>
-    </div>
-  </div>
-  <div class="unit-card">
-    <div class="unit-title"><span>📚 ملازم الامتحانات والمراجعات الرسمية</span></div>
-    <p style="font-size:14px; color:#475569; margin-bottom:6px;">كل ملازم الامتحانات والمراجعة النهائية للمادة مع نماذج الإجابة التفصيلية.</p>
-    <div class="unit-actions">
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Monthly_Exams_Arabic_PRIM4.html" class="btn-action btn-sec">📝 امتحانات الشهور مع الحل</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Final_Term_Exams_Arabic_PRIM4.html" class="btn-action btn-sec">🎯 امتحانات نهاية الترم مع الحل</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Final_Revision_Arabic_PRIM4.html" class="btn-action btn-sec">🏆 المراجعة الشاملة ليلة الامتحان</a>
-      <a href="ملخصات_اللغة_العربية_الرابع_الابتدائي/Index.html" class="btn-action btn-main">📖 فهرس المادة الكامل</a>
-    </div>
-  </div>
+  <div class="jar">⭐ <span data-star-count>0</span> نجمة</div>
 </div>
-
-<script>
-function speak(text, lang) {
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'ar-SA';
-    u.rate = 0.9;
-    window.speechSynthesis.speak(u);
-  } else { alert('خاصية النطق غير مدعومة في متصفحك.'); }
-}
-</script>
-<script src="shared-lightbox.js"></script>
+<div class="hero" style="background:linear-gradient(135deg,#7c2d12,#b45309 55%,#fcd34d)">
+  <div class="badge">اللغة العربية · الصف الرابع الابتدائي · الترم الأول</div>
+  <h1>اللغة العربية الصف الرابع ✍️</h1>
+  <p>الوحدات الثلاث بترتيب كتاب الوزارة: أنا وحلمي، أخالقي.. حياتي، رسالة من أطفال مصر.
+  <span style="display:block;font-size:14px;opacity:.95;margin-top:6px">كل درس: أهم أفكاره، وكلماته الجديدة، وقواعده النحوية والإملائية، وتدريب بالنجوم. وفي الآخر تقييم كبير.</span></p>
+  <div class="mascot">✍️</div>
+</div>
+<div class="map"><a class="node" href="#u1">الوحدة 1</a><a class="node" href="#l1">1</a><a class="node" href="#l2">2</a><a class="node" href="#l3">3</a><a class="node" href="#u2">الوحدة 2</a><a class="node" href="#l4">1</a><a class="node" href="#l5">2</a><a class="node" href="#l6">3</a><a class="node" href="#u3">الوحدة 3</a><a class="node" href="#l7">1</a><a class="node" href="#l8">2</a><a class="node" href="#l9">3</a></div>
+<div class="tabs" dir="rtl">
+  <button class="tabbtn on" data-pane="learn">📘 شرح وتدريب</button>
+  <button class="tabbtn" data-pane="assess">🎯 تقييم</button>
+  <button class="tabbtn" data-pane="exams">📝 امتحانات</button>
+</div>
+<div class="tabpane on" id="pane-learn"><div class="card" id="u1"><h2>💭 الوحدة الأولى · أنا وحلمي</h2><div class="sub">أربع دروس: كل منا له حلم (استماع)، صندوق الأحلام، من أنا؟، ونص شعري اسلمي يا مصر. ومعاهم أنواع الكلمة وعلامات الاسم، والمفرد والمثنى والجمع، ودخول فـ/بـ/كـ/لـ على الكلمة المعرفة بـ«ال».</div><div class="blend"><div class="blend-head">🧩 الوحدة كاملة زي ما هي في الكتاب <span class="src-tag">منهج الوزارة</span></div><div class="blend-sec">📚 ترتيب دروس الوحدة (صفحات الكتاب)</div><ol class="blend-sess"><li>الدرس الأول (استماع): كل منا له حلم — ص7</li><li>الدرس الثاني (قراءة): صندوق الأحلام — ص9، والقواعد النحوية: أنواع الكلمة وعلامات الاسم ص15، والإملائية: دخول (فـ - بـ - كـ - لـ) على الكلمة المعرفة بـ(الـ) ص19، والتحدث: شارك حلمك ص20، والكتابة: رسالة شخصية ص21</li><li>الدرس الثالث (قراءة): من أنا؟ — ص26، والقواعد النحوية: المفرد والمثنى والجمع ص32، والإملائية: تطبيقات ص34، والتحدث: التحدي الكبير ص35، والكتابة ص36</li><li>الدرس الرابع (النص الشعري): اسلمي يا مصر — ص41</li><li>تقييم الوحدة الأولى — ص48، وقصة للتوعية: تصرفاتنا مع الآخرين ص50، وعودة للقراءة: جسر الأمل ص52</li></ol><div class="tip">💡 الوحدة بتعلم الطفل إن لكل واحد حلم، وإن الحلم بيتحقق بالخطة والعمل مش بالكلام.</div></div></div>
+<div class="card" id="l1">
+<h2>📻 الدرس الأول (استماع) · كل منا له حلم</h2>
+<div class="sub">نص استماع عن مذيعة مصرية حققت حلمها. (كتاب الوزارة ص7)</div>
+<ul class="pts"><li>البطلة عملت في الإذاعة المصرية، وقدّمت برنامجًا شهيرًا اسمه «غنوة وحدوتة».</li><li>كانت بتحكي للأطفال قصصًا جميلة ومفيدة، وده كان حلمها من صغرها.</li><li>حلمها لسه شغال لحد اليوم: قصصها بتتسمع في كل مكان.</li><li>الدرس بيعلّمنا: الحلم محتاج إصرار واستمرار عشان يتحقق.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> حققْتُ حلمي · الإذاعة المصرية · برنامجي · دروس مفيدة</div>
+<div class="ex"><b>نستخرج الفكرة</b><div>مين؟ مذيعة.</div><div>عملت إيه؟ قدّمت برنامج «غنوة وحدوتة».</div><div>ليه؟ لأن ده كان حلمها.</div><div>النتيجة: قصصها بتوصل لكل الأطفال.</div></div>
+<div class="qz" data-answer="0" data-star="l1-0"><div class="q">البرنامج اللي قدّمته بطلة النص اسمه ...</div><div class="opts"><button class="opt" data-v="0">غنوة وحدوتة</button><button class="opt" data-v="1">صندوق الأحلام</button><button class="opt" data-v="2">رسالة من مصر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l1-1"><div class="q">حلم البطلة كان ...</div><div class="opts"><button class="opt" data-v="0">تشتري سيارة</button><button class="opt" data-v="1">تحكي قصصًا للأطفال</button><button class="opt" data-v="2">تسافر بره مصر</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l2">
+<h2>📦 الدرس الثاني (قراءة) · صندوق الأحلام</h2>
+<div class="sub">الفصل بيتفق على صندوق يكتب فيه كل واحد حلمه. (كتاب الوزارة ص9)</div>
+<ul class="pts"><li>التلاميذ اتفقوا مع معلمهم إن كل واحد يكتب حلمه في ورقة ويحطها في صندوق الأحلام.</li><li>اتواعدوا إنهم ميفتحوش الصندوق غير في آخر يوم من الصف السادس، عشان يشوفوا مين حقق حلمه.</li><li>الراوي حلمه يفوز بالمركز الأول في مسابقة القراءة، وحط خطة يقرأ كتاب كل شهر.</li><li>وائل حلمه مسابقة الجري، وفاطمة التفوق في الرياضيات والمسابقة، وليلى وهنا وشريف الفوز في مسابقة المدرسة.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> أدركتُ = فهمتُ · مضت = مرّت · تواعدنا = اتفقنا · التحاقي بـ = انضمامي إلى · التنمر = السخرية المتعمدة</div>
+<div class="ex"><b>نحلل النص</b><div>1) الفكرة: لكل واحد حلم.</div><div>2) الاتفاق: صندوق يفتح بعد سنين.</div><div>3) خطوة الراوي: خطة قراءة كتاب كل شهر.</div><div>4) الدرس: الحلم + الخطة = تحقيق.</div></div>
+<div class="qz" data-answer="2" data-star="l2-2"><div class="q">الصندوق بيتفتح إمتى؟</div><div class="opts"><button class="opt" data-v="0">آخر الشهر</button><button class="opt" data-v="1">كل يوم</button><button class="opt" data-v="2">آخر يوم من الصف السادس</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l2-3"><div class="q">خطة الراوي لتحقيق حلمه كانت ...</div><div class="opts"><button class="opt" data-v="0">يقرأ كتابًا كل شهر</button><button class="opt" data-v="1">يلعب كل يوم</button><button class="opt" data-v="2">يسافر</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l3">
+<h2>🙋 الدرس الثالث (قراءة) · من أنا؟</h2>
+<div class="sub">نص عن معرفة الذات والقدرات، ومعاه المفرد والمثنى والجمع. (كتاب الوزارة ص26)</div>
+<ul class="pts"><li>النص بيسأل: مين أنا؟ وبيدور على إجابة من خلال اللي بنحبه وبنعمله.</li><li>الطفل بيتعرف على نفسه من مواهبه وأحلامه وأسرته وأصحابه.</li><li>الدرس بيربط بين معرفة الذات والثقة بالنفس.</li><li>ومعاه القواعد: المفرد والمثنى والجمع.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> المفرد · المثنى · الجمع</div>
+<div class="ex"><b>نفكر في السؤال</b><div>1) أنا مين؟ ← اسمي وأسرتي.</div><div>2) بحب إيه؟ ← موهبتي.</div><div>3) عايز أبقى إيه؟ ← حلمي.</div></div>
+<div class="qz" data-answer="1" data-star="l3-4"><div class="q">«من أنا؟» نص بيحكي عن ...</div><div class="opts"><button class="opt" data-v="0">السفر</button><button class="opt" data-v="1">معرفة الذات والموهبة</button><button class="opt" data-v="2">الحيوانات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="l3-5"><div class="q">الثقة بالنفس بتيجي من ...</div><div class="opts"><button class="opt" data-v="0">مقارنة نفسي بالناس</button><button class="opt" data-v="1">السخرية من غيري</button><button class="opt" data-v="2">معرفة قدراتي</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="g1"><h2>🧩 القواعد النحوية · أنواع الكلمة وعلامات الاسم</h2><div class="sub">الكلمة في العربية ثلاثة أنواع: اسم وفعل وحرف. (كتاب الوزارة ص15)</div><ul class="pts"><li>الاسم: بيدل على إنسان أو حيوان أو مكان أو شيء، زي: ولد، قطة، مدرسة، كتاب.</li><li>الفعل: بيدل على عمل حصل في وقت، زي: كتب، يكتب، اكتب.</li><li>الحرف: ملهوش معنى لوحده، زي: في، من، على، و، ثم.</li><li>علامات الاسم: بيقبل «ال» التعريف، والتنوين، وحروف الجر، والنداء.</li></ul><div class="ex"><b>نحدد نوع الكلمة</b><div>1) «القلم» ← اسم (بيقبل الـ).</div><div>2) «يقرأ» ← فعل.</div><div>3) «في» ← حرف.</div></div><div class="qz" data-answer="0" data-star="g1-1"><div class="q">كلمة «مدرسة» نوعها ...</div><div class="opts"><button class="opt" data-v="0">اسم</button><button class="opt" data-v="1">فعل</button><button class="opt" data-v="2">حرف</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="g1-2"><div class="q">كلمة «يكتب» نوعها ...</div><div class="opts"><button class="opt" data-v="0">اسم</button><button class="opt" data-v="1">فعل</button><button class="opt" data-v="2">حرف</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="g1-3"><div class="q">كلمة «على» نوعها ...</div><div class="opts"><button class="opt" data-v="0">اسم</button><button class="opt" data-v="1">فعل</button><button class="opt" data-v="2">حرف</button></div><div class="fb"></div></div></div>
+<div class="card" id="g2"><h2>🧩 القواعد النحوية · المفرد والمثنى والجمع</h2><div class="sub">المفرد واحد، والمثنى اتنين، والجمع تلاتة أو أكثر. (كتاب الوزارة ص32)</div><ul class="pts"><li>المفرد: واحد، زي: كتاب، تلميذ، شجرة.</li><li>المثنى: اتنين، وبيتكون بإضافة «ان» أو «ين»: كتابان / كتابين، تلميذان / تلميذين.</li><li>الجمع: تلاتة أو أكثر، وله أنواع: جمع المذكر السالم (معلمون)، جمع المؤنث السالم (معلمات)، جمع التكسير (كتب).</li></ul><div class="ex"><b>نحول الكلمة</b><div>قلم ← قلمان ← أقلام.</div><div>تلميذ ← تلميذان ← تلاميذ.</div><div>معلمة ← معلمتان ← معلمات.</div></div><div class="qz" data-answer="0" data-star="g2-1"><div class="q">مثنى «كتاب» ...</div><div class="opts"><button class="opt" data-v="0">كتابان</button><button class="opt" data-v="1">كتابون</button><button class="opt" data-v="2">كتب</button></div><div class="fb"></div></div><div class="qz" data-answer="1" data-star="g2-2"><div class="q">جمع «معلم» جمع مذكر سالم ...</div><div class="opts"><button class="opt" data-v="0">معلمان</button><button class="opt" data-v="1">معلمون</button><button class="opt" data-v="2">معالم</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="g2-3"><div class="q">«شجرتان» ...</div><div class="opts"><button class="opt" data-v="0">مفرد</button><button class="opt" data-v="1">جمع</button><button class="opt" data-v="2">مثنى</button></div><div class="fb"></div></div></div>
+<div class="card" id="u2"><h2>🤝 الوحدة الثانية · أخالقي.. حياتي</h2><div class="sub">أربع دروس: قوة الأخلاق في حياتنا (استماع)، الغالي المجاني، فكّر قليلًا.. تربح كثيرًا، ونص شعري طريق السعادة. ومعاهم الضمائر، وعلامات الترقيم، والمبتدأ والخبر.</div><div class="blend"><div class="blend-head">🧩 الوحدة كاملة زي ما هي في الكتاب <span class="src-tag">منهج الوزارة</span></div><div class="blend-sec">📚 ترتيب دروس الوحدة</div><ol class="blend-sess"><li>الدرس الأول (استماع): قوة الأخلاق في حياتنا — ص55</li><li>الدرس الثاني (قراءة): الغالي المجاني — ص57، والقواعد النحوية: الضمائر ص63، والإملائية: علامات الترقيم ص65، والتحدث: موقف لطيف ص66، والكتابة: مناقشة فكرة ص67</li><li>الدرس الثالث (قراءة): فكّر قليلًا.. تربح كثيرًا — ص72، والقواعد النحوية: المبتدأ والخبر ص78، والإملائية: تطبيقات على علامات الترقيم ص81، والتحدث: التحكم في المشاعر ص82</li><li>الدرس الرابع (النص الشعري): طريق السعادة — ص88</li><li>تقييم الوحدة الثانية — ص95، وقصة للتوعية: احترام مشاعر الآخرين ص97</li></ol><div class="tip">💡 الوحدة بتعلم الطفل إن الأخلاق مش كلام: اللطف والتحكم في الغضب أفعال صغيرة بنعملها كل يوم.</div></div></div>
+<div class="card" id="l4">
+<h2>😊 الدرس الثاني (قراءة) · الغالي المجاني</h2>
+<div class="sub">اللطف والتعاطف: أغلى حاجة في الدنيا ومجانية. (كتاب الوزارة ص57)</div>
+<ul class="pts"><li>لما تستقبل زمايلك الجدد بحب وابتسامة، ده لطف وتعاطف.</li><li>لما تسند الباب لحد داخل وراك، ده لطف وتعاطف.</li><li>لما تشيل الأذى من الطريق، ده لطف وتعاطف.</li><li>لما تحافظ على فصلك نضيف عشان متتعبش اللي بينضف، ده لطف وتعاطف.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> اللطف · التعاطف · الأذى · المجاني</div>
+<div class="ex"><b>نطبق اللطف</b><div>1) الابتسامة ← لطف.</div><div>2) سند الباب ← لطف.</div><div>3) إزالة الأذى ← لطف.</div><div>4) الفصل النضيف ← لطف.</div><div>الخلاصة: اللطف مجاني وأغلى حاجة.</div></div>
+<div class="qz" data-answer="0" data-star="l4-12"><div class="q">«الغالي المجاني» المقصود بيه ...</div><div class="opts"><button class="opt" data-v="0">اللطف والتعاطف</button><button class="opt" data-v="1">المال</button><button class="opt" data-v="2">الهدايا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l4-13"><div class="q">سند الباب لحد داخل ...</div><div class="opts"><button class="opt" data-v="0">تقليد</button><button class="opt" data-v="1">لطف وتعاطف</button><button class="opt" data-v="2">واجب دراسي</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l5">
+<h2>🧠 الدرس الثالث (قراءة) · فكّر قليلًا.. تربح كثيرًا</h2>
+<div class="sub">التحكم في المشاعر قبل اتخاذ القرار. (كتاب الوزارة ص72)</div>
+<ul class="pts"><li>الإشارة الحمراء معناها: أنت في حالة اندفاع، قلبي بينبض بسرعة وصوتي الداخلي بيقول «اعملها الآن».</li><li>الخطوة: توقف لحظة، خد نفسًا عميقًا، وفكر في نتائج الفعل قبل ما تعمله.</li><li>الاندفاع بيخلي الواحد ياخد قرارات سريعة يندم عليها بعدين.</li><li>التفكير القليل قبل القرار بيكسبك كثيرًا: هدوء ونتيجة أحسن.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> الاندفاع · إشارة حمراء · نتائج الفعل · ندمت</div>
+<div class="ex"><b>نطبق خطوات التوقف</b><div>1) حسيت إني هزعل؟ ← إشارة حمراء.</div><div>2) توقف وخد نفسًا عميقًا.</div><div>3) اسأل: إيه نتيجة الفعل ده؟</div><div>4) بعدها قرر.</div></div>
+<div class="qz" data-answer="2" data-star="l5-14"><div class="q">الإشارة الحمراء معناها إنك ...</div><div class="opts"><button class="opt" data-v="0">هادئ</button><button class="opt" data-v="1">نعسان</button><button class="opt" data-v="2">في حالة اندفاع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l5-15"><div class="q">قبل القرار السريع نعمل إيه؟</div><div class="opts"><button class="opt" data-v="0">نتوقف ونفكر في النتائج</button><button class="opt" data-v="1">نقرر بسرعة</button><button class="opt" data-v="2">نزعل</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="g3"><h2>🧩 القواعد النحوية · الضمائر</h2><div class="sub">الضمير كلمة بتقوم مقام الاسم. (كتاب الوزارة ص63)</div><ul class="pts"><li>ضمائر المتكلم: أنا، نحن.</li><li>ضمائر المخاطب: أنتَ، أنتِ، أنتما، أنتم، أنتن.</li><li>ضمائر الغائب: هو، هي، هما، هم، هن.</li><li>الضمائر المنفصلة بتتكتب لوحدها، والمتصلة بتتصل بالفعل أو الاسم: كتبتُ، كتابي، كتابه.</li></ul><div class="ex"><b>نستخرج الضمير</b><div>1) «هو يقرأ» ← هو: ضمير غائب.</div><div>2) «نحن نلعب» ← نحن: ضمير متكلم.</div><div>3) «كتابي» ← الياء: ضمير متصل للمتكلم.</div></div><div class="qz" data-answer="1" data-star="g3-1"><div class="q">«هي تكتب» — «هي» ضمير ...</div><div class="opts"><button class="opt" data-v="0">متكلم</button><button class="opt" data-v="1">غائب</button><button class="opt" data-v="2">مخاطب</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="g3-2"><div class="q">«نحن نتعلم» — «نحن» ضمير ...</div><div class="opts"><button class="opt" data-v="0">غائب</button><button class="opt" data-v="1">مخاطب</button><button class="opt" data-v="2">متكلم</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="g3-3"><div class="q">«كتابكَ» — الكاف ضمير ...</div><div class="opts"><button class="opt" data-v="0">مخاطب</button><button class="opt" data-v="1">متكلم</button><button class="opt" data-v="2">غائب</button></div><div class="fb"></div></div></div>
+<div class="card" id="g4"><h2>🧩 القواعد النحوية · المبتدأ والخبر</h2><div class="sub">الجملة الاسمية بتبدأ باسم، وليها ركنان: مبتدأ وخبر. (كتاب الوزارة ص78)</div><ul class="pts"><li>المبتدأ: الاسم اللي بنتكلم عنه، وهو في أول الجملة.</li><li>الخبر: اللي بنقوله عن المبتدأ وبيتمم المعنى.</li><li>الجملة الاسمية: «التلميذ مجتهد» ← التلميذ: مبتدأ، مجتهد: خبر.</li><li>المبتدأ والخبر بيطابقوا في العدد والنوع: التلميذان مجتهدان، التلاميذ مجتهدون.</li></ul><div class="ex"><b>نحدد الأركان</b><div>1) «القمر منير» ← القمر مبتدأ، منير خبر.</div><div>2) «الحديقة واسعة» ← الحديقة مبتدأ، واسعة خبر.</div><div>3) «اللاعبون نشيطون» ← اللاعبون مبتدأ، نشيطون خبر.</div></div><div class="qz" data-answer="1" data-star="g4-1"><div class="q">في «السماء صافية» الخبر ...</div><div class="opts"><button class="opt" data-v="0">السماء</button><button class="opt" data-v="1">صافية</button><button class="opt" data-v="2">مفيش خبر</button></div><div class="fb"></div></div><div class="qz" data-answer="2" data-star="g4-2"><div class="q">في «الكتاب مفيد» المبتدأ ...</div><div class="opts"><button class="opt" data-v="0">مفيد</button><button class="opt" data-v="1">في</button><button class="opt" data-v="2">الكتاب</button></div><div class="fb"></div></div><div class="qz" data-answer="0" data-star="g4-3"><div class="q">«التلميذتان مجتهدتان» — الخبر ...</div><div class="opts"><button class="opt" data-v="0">مجتهدتان</button><button class="opt" data-v="1">التلميذتان</button><button class="opt" data-v="2">تلميذ</button></div><div class="fb"></div></div></div>
+<div class="card" id="u3"><h2>🌳 الوحدة الثالثة · رسالة من أطفال مصر</h2><div class="sub">أربع دروس: رسالة إلى أصدقاء الطبيعة (استماع)، رسالة الشجرة العجوز، أفعال صغيرة ونتائج كبيرة، ونص شعري في البستان. ومعاهم المبتدأ والخبر المثنى، وحروف تُنطق ولا تُكتب.</div><div class="blend"><div class="blend-head">🧩 الوحدة كاملة زي ما هي في الكتاب <span class="src-tag">منهج الوزارة</span></div><div class="blend-sec">📚 ترتيب دروس الوحدة</div><ol class="blend-sess"><li>الدرس الأول (استماع): رسالة إلى أصدقاء الطبيعة — ص102</li><li>الدرس الثاني (قراءة): رسالة الشجرة العجوز — ص104، والقواعد النحوية: المبتدأ والخبر المثنى ص110، والإملائية: حروف تُنطق ولا تُكتب ص112، والتحدث: خطاب إلى الطبيعة ص113، والكتابة ص114</li><li>الدرس الثالث (قراءة): أفعال صغيرة ونتائج كبيرة — ص118، والقواعد النحوية: المبتدأ والخبر جمع المذكر السالم ص124، والإملائية ص126، والتحدث: أنا حارس البيئة ص127</li><li>الدرس الرابع (النص الشعري): في البستان — ص133</li><li>تقييم الوحدة الثالثة — ص140، وقصة للتوعية: أحترم خصوصية زملائي ص142</li></ol><div class="tip">💡 الوحدة بتعلم الطفل إن البيئة مسؤوليتنا: أفعال صغيرة كل يوم بتعمل نتائج كبيرة.</div></div></div>
+<div class="card" id="l7">
+<h2>✉️ الدرس الأول (استماع) · رسالة إلى أصدقاء الطبيعة</h2>
+<div class="sub">نص استماع: رسالة من أطفال مصر للطبيعة. (كتاب الوزارة ص102)</div>
+<ul class="pts"><li>النص رسالة من الأطفال للطبيعة، فيها محبة ووعد بالحفاظ عليها.</li><li>الرسالة بتتكلم عن الشجر والمياه والهوا النضيف كحق للطبيعة علينا.</li><li>بعد سماع النص: نحدد مين اللي كتب الرسالة، ولكل مين، وليه.</li><li>الدرس بيمهد لوحدة البيئة كلها.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> رسالة · أصدقاء الطبيعة · وعد · حفاظ</div>
+<div class="ex"><b>نحلل الرسالة</b><div>مين؟ أطفال مصر.</div><div>لمين؟ للطبيعة.</div><div>ليه؟ محبة ووعد بالحفاظ.</div></div>
+<div class="qz" data-answer="1" data-star="l7-22"><div class="q">الرسالة مكتوبة من ...</div><div class="opts"><button class="opt" data-v="0">المعلمين</button><button class="opt" data-v="1">أطفال مصر</button><button class="opt" data-v="2">الشجرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="l7-23"><div class="q">الرسالة بتحث على ...</div><div class="opts"><button class="opt" data-v="0">السفر</button><button class="opt" data-v="1">اللعب</button><button class="opt" data-v="2">الحفاظ على الطبيعة</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l8">
+<h2>🌳 الدرس الثاني (قراءة) · رسالة الشجرة العجوز</h2>
+<div class="sub">الأطفال قرأوا رسالة الشجرة وحافظوا على البيئة. (كتاب الوزارة ص104)</div>
+<ul class="pts"><li>الأطفال رأوا الأوراق وفهموا مغزى رسالة الشجرة العجوز.</li><li>عزموا على المحافظة على البيئة، فنظّفوا الحديقة، وسقوا الشجرة ورعوها.</li><li>كتبوا لافتات: «لا ترموا القمامة هنا».</li><li>شاركوا في حملات توعية بين أهل القرية عن أهمية الحفاظ على البيئة، وبعد فترة الشجرة بقيت خضراء بأوراق جديدة.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> مغزى · عزموا · رعاية · حملات توعية · نضّارة</div>
+<div class="ex"><b>نرتب أحداث القصة</b><div>1) الأطفال قرأوا رسالة الشجرة.</div><div>2) فهموا المغزى وعزموا يحافظوا على البيئة.</div><div>3) نظفوا الحديقة وسقوا الشجرة.</div><div>4) كتبوا لافتات وعملوا حملات توعية.</div><div>5) الشجرة رجعت خضراء.</div></div>
+<div class="qz" data-answer="0" data-star="l8-24"><div class="q">الأطفال كتبوا على اللافتة ...</div><div class="opts"><button class="opt" data-v="0">لا ترموا القمامة هنا</button><button class="opt" data-v="1">ممنوع اللعب</button><button class="opt" data-v="2">الشجرة ملكنا</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="l8-25"><div class="q">بعد مجهود الأطفال الشجرة ...</div><div class="opts"><button class="opt" data-v="0">ماتت</button><button class="opt" data-v="1">رجعت خضراء</button><button class="opt" data-v="2">مفيش تغيير</button></div><div class="fb"></div></div>
+</div>
+<div class="card" id="l9">
+<h2>💡 الدرس الثالث (قراءة) · أفعال صغيرة ونتائج كبيرة</h2>
+<div class="sub">أفعال بسيطة كل يوم بتحافظ على البيئة. (كتاب الوزارة ص118)</div>
+<ul class="pts"><li>إطفاء الأنوار عند الخروج من الغرفة.</li><li>عدم ترك المياه جارية أثناء غسل الأسنان أو الاستحمام، واستخدام كوب صغير.</li><li>استخدام صفحات الكراسات المتبقية، وعدم رمي الطعام الزائد.</li><li>اتفاق مع الأسرة على استخدام حقيبة قماشية دايمًا بدل الأكياس البلاستيك.</li></ul>
+<div class="words"><b>كلمات جديدة:</b> ترشيد الاستهلاك · الإسراف · حقيبة قماشية · إطفاء</div>
+<div class="ex"><b>نحوّل الفعل لخطة</b><div>1) النور مولّع ومفيش حد ← أطفيه.</div><div>2) الماية شغالة وأنا بغسل سناني ← كوب صغير.</div><div>3) ورقة مستعملة من ناحية ← أكمل فيها.</div><div>4) أكياس بلاستيك ← حقيبة قماشية.</div></div>
+<div class="qz" data-answer="2" data-star="l9-26"><div class="q">من الأفعال الصغيرة اللي بتحافظ على البيئة ...</div><div class="opts"><button class="opt" data-v="0">رمي القمامة في الشارع</button><button class="opt" data-v="1">ترك الماء جاري</button><button class="opt" data-v="2">إطفاء الأنوار</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="l9-27"><div class="q">بدل الكيس البلاستيك نستخدم ...</div><div class="opts"><button class="opt" data-v="0">حقيبة قماشية</button><button class="opt" data-v="1">ورق</button><button class="opt" data-v="2">كرتونة</button></div><div class="fb"></div></div>
+</div></div><div class="tabpane" id="pane-assess"><div class="card" id="assess"><h2>🎯 تقييم شامل على الترم الأول</h2><div class="sub">25 سؤال على الوحدات الثلاث: القراءة والكلمات والقواعد النحوية والإملائية. اختار الإجابة، والنجمة بتظهر أول ما تجيب صح.</div><div class="qz" data-answer="1" data-star="ar4a-1"><div class="q">كلمة «باب» نوعها ...</div><div class="opts"><button class="opt" data-v="0">فعل</button><button class="opt" data-v="1">اسم</button><button class="opt" data-v="2">حرف</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-2"><div class="q">كلمة «يكتب» نوعها ...</div><div class="opts"><button class="opt" data-v="0">اسم</button><button class="opt" data-v="1">حرف</button><button class="opt" data-v="2">فعل</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-3"><div class="q">من علامات الاسم ...</div><div class="opts"><button class="opt" data-v="0">قبول «ال» والتنوين</button><button class="opt" data-v="1">قبول «قد»</button><button class="opt" data-v="2">قبول «سوف»</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-4"><div class="q">مثنى «تلميذ» ...</div><div class="opts"><button class="opt" data-v="0">تلاميذ</button><button class="opt" data-v="1">تلميذان</button><button class="opt" data-v="2">تلميذون</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-5"><div class="q">جمع «معلمة» جمع مؤنث سالم ...</div><div class="opts"><button class="opt" data-v="0">معالم</button><button class="opt" data-v="1">معلمون</button><button class="opt" data-v="2">معلمات</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-6"><div class="q">«هو» ضمير ...</div><div class="opts"><button class="opt" data-v="0">غائب</button><button class="opt" data-v="1">متكلم</button><button class="opt" data-v="2">مخاطب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-7"><div class="q">«نحن» ضمير ...</div><div class="opts"><button class="opt" data-v="0">غائب</button><button class="opt" data-v="1">متكلم</button><button class="opt" data-v="2">مخاطب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-8"><div class="q">في «القمر منير» المبتدأ ...</div><div class="opts"><button class="opt" data-v="0">منير</button><button class="opt" data-v="1">في</button><button class="opt" data-v="2">القمر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-9"><div class="q">في «الحديقة واسعة» الخبر ...</div><div class="opts"><button class="opt" data-v="0">واسعة</button><button class="opt" data-v="1">الحديقة</button><button class="opt" data-v="2">مفيش خبر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-10"><div class="q">«التلميذان مجتهدان» — نوع المبتدأ ...</div><div class="opts"><button class="opt" data-v="0">مفرد</button><button class="opt" data-v="1">مثنى</button><button class="opt" data-v="2">جمع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-11"><div class="q">من علامات الترقيم ...</div><div class="opts"><button class="opt" data-v="0">الألف</button><button class="opt" data-v="1">الشدة</button><button class="opt" data-v="2">الفاصلة (،)</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-12"><div class="q">علامة الاستفهام بتتحط في آخر ...</div><div class="opts"><button class="opt" data-v="0">السؤال</button><button class="opt" data-v="1">الأمر</button><button class="opt" data-v="2">التعجب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-13"><div class="q">«حروف تُنطق ولا تُكتب» مثالها ...</div><div class="opts"><button class="opt" data-v="0">التاء في «بنت»</button><button class="opt" data-v="1">الألف في «هذا»</button><button class="opt" data-v="2">الميم في «معلم»</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-14"><div class="q">حلم الراوي في صندوق الأحلام كان ...</div><div class="opts"><button class="opt" data-v="0">السفر</button><button class="opt" data-v="1">اللعب</button><button class="opt" data-v="2">الفوز بمسابقة القراءة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-15"><div class="q">الصندوق بيتفتح ...</div><div class="opts"><button class="opt" data-v="0">آخر يوم من الصف السادس</button><button class="opt" data-v="1">كل شهر</button><button class="opt" data-v="2">آخر الأسبوع</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-16"><div class="q">«الغالي المجاني» معناه ...</div><div class="opts"><button class="opt" data-v="0">المال</button><button class="opt" data-v="1">اللطف والتعاطف</button><button class="opt" data-v="2">الهدية</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-17"><div class="q">قبل القرار السريع نعمل إيه؟</div><div class="opts"><button class="opt" data-v="0">نقرر فورًا</button><button class="opt" data-v="1">نزعل</button><button class="opt" data-v="2">نتوقف ونفكر في النتائج</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-18"><div class="q">الأطفال في قصة الشجرة العجوز كتبوا لافتة ...</div><div class="opts"><button class="opt" data-v="0">لا ترموا القمامة هنا</button><button class="opt" data-v="1">ممنوع الدخول</button><button class="opt" data-v="2">الشجرة خطر</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-19"><div class="q">من أفعال الحفاظ على البيئة ...</div><div class="opts"><button class="opt" data-v="0">ترك الماء جاري</button><button class="opt" data-v="1">إطفاء الأنوار</button><button class="opt" data-v="2">رمي الطعام</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-20"><div class="q">«أدركتُ» معناها ...</div><div class="opts"><button class="opt" data-v="0">نسيتُ</button><button class="opt" data-v="1">كتبتُ</button><button class="opt" data-v="2">فهمتُ</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-21"><div class="q">«مضت» معناها ...</div><div class="opts"><button class="opt" data-v="0">مرّت</button><button class="opt" data-v="1">وقفت</button><button class="opt" data-v="2">رجعت</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-22"><div class="q">«التنمر» ...</div><div class="opts"><button class="opt" data-v="0">المساعدة</button><button class="opt" data-v="1">السخرية المتعمدة من الآخرين</button><button class="opt" data-v="2">المذاكرة</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="2" data-star="ar4a-23"><div class="q">الضمير المتصل في «كتابي» هو ...</div><div class="opts"><button class="opt" data-v="0">الكاف</button><button class="opt" data-v="1">الهاء</button><button class="opt" data-v="2">الياء</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="0" data-star="ar4a-24"><div class="q">جمع المذكر السالم من «لاعب» ...</div><div class="opts"><button class="opt" data-v="0">لاعبون</button><button class="opt" data-v="1">لاعبان</button><button class="opt" data-v="2">ملاعب</button></div><div class="fb"></div></div>
+<div class="qz" data-answer="1" data-star="ar4a-25"><div class="q">«فكّر قليلًا.. تربح كثيرًا» بيتكلم عن ...</div><div class="opts"><button class="opt" data-v="0">الرياضيات</button><button class="opt" data-v="1">التحكم في المشاعر</button><button class="opt" data-v="2">القراءة</button></div><div class="fb"></div></div><button id="scoreBtn">اعرف نتيجتي ⭐</button><div id="scoreBox" class="scorebox"></div></div></div><div class="tabpane" id="pane-exams"><div class="card" id="ministry"><h2>📝 امتحانات المحافظات</h2><div class="sub">امتحانات كاملة على مواصفات ورقة امتحان اللغة العربية للوزارة، كل امتحان باسم محافظة، والأسئلة متغيرة بينهم.</div><div class="tip">الامتحانات هتتنزل هنا على التاب ده: القاهرة، الجيزة، الإسكندرية، الشرقية، الدقهلية، أسيوط.</div></div></div></div>
+</div>
+<footer>صُنع بحب لعيالنا 💛 · موقع ISK-Learn</footer>
+</div>
+<script src="isk-fun.js?v=7"></script>
 <script src="isk-nav.js?v=2"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tabbtn[data-pane]');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      document.querySelectorAll('.tabpane').forEach(function(p){p.classList.remove('on');});
+      var pane=document.getElementById('pane-'+b.dataset.pane);
+      if(pane) pane.classList.add('on');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  var sb=document.getElementById('scoreBtn');
+  if(sb) sb.addEventListener('click',function(){
+    var pane=document.getElementById('pane-assess');
+    var qs=pane.querySelectorAll('.qz');
+    var right=0;
+    qs.forEach(function(q){ if(q.dataset.done==='1') right++; });
+    var box=document.getElementById('scoreBox');
+    box.style.display='block';
+    var rest=qs.length-right;
+    box.textContent='نتيجتك: '+right+' من '+qs.length+' ⭐'+(rest>0?(' ، فاضل '+rest+' سؤال'):' — كملت كل الأسئلة!');
+  });
+})();
+</script>
 </body>
 </html>
